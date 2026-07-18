@@ -2,13 +2,18 @@ import sqlite3
 import pandas as pd
 import os
 
-DB_PATH = "database/sales.db"
-CSV_PATH = "data/sales_data.csv"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+DB_FOLDER = os.path.join(BASE_DIR, "database")
+DATA_FOLDER = os.path.join(BASE_DIR, "data")
+
+DB_PATH = os.path.join(DB_FOLDER, "sales.db")
+CSV_PATH = os.path.join(DATA_FOLDER, "sales_data.csv")
 
 
 def create_database():
 
-    os.makedirs("database", exist_ok=True)
+    os.makedirs(DB_FOLDER, exist_ok=True)
 
     conn = sqlite3.connect(DB_PATH)
 
@@ -21,14 +26,18 @@ def create_database():
         index=False
     )
 
+    conn.commit()
     conn.close()
 
-    print("Database Created Successfully!")
+    print("Database created.")
+
 
 def execute_query(sql):
-    """
-    Execute a SQL query and return the results as a pandas DataFrame.
-    """
+
+    # Automatically create database if missing
+    if not os.path.exists(DB_PATH):
+        create_database()
+
     conn = sqlite3.connect(DB_PATH)
 
     df = pd.read_sql_query(sql, conn)
@@ -36,5 +45,7 @@ def execute_query(sql):
     conn.close()
 
     return df
+
+
 if __name__ == "__main__":
     create_database()
