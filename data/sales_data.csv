@@ -1,0 +1,2001 @@
+OrderID,Date,Region,Store,Category,Product,Promotion,Discount,UnitsSold,UnitPrice,SalesAmount,InventoryBefore,InventoryAfter
+1,2025-02-10,East,Kolkata Retail,Tea,Black Tea,No,0,106,150,15900.0,541,435
+2,2025-06-03,West,Mumbai Center,Coffee,Instant Coffee,No,0,53,250,13250.0,992,939
+3,2025-07-03,South,Chennai Market,Coffee,Cold Coffee,No,0,105,170,17850.0,429,324
+4,2025-08-21,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,15,194,170,28033.0,821,627
+5,2025-03-20,North,Punjab Store,Soft Drinks,Cola,Yes,15,160,60,8160.0,490,330
+6,2025-05-05,West,Ahmedabad Shop,Tea,Green Tea,No,0,29,180,5220.0,474,445
+7,2025-10-17,West,Mumbai Center,Energy Drinks,Energy Max,No,0,41,170,6970.0,822,781
+8,2025-07-22,West,Mumbai Center,Tea,Black Tea,Yes,25,132,150,14850.0,622,490
+9,2025-05-26,South,Chennai Market,Coffee,Cold Coffee,No,0,68,170,11560.0,597,529
+10,2025-04-27,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,98,55,5390.0,652,554
+11,2025-03-07,East,Assam Outlet,Coffee,Instant Coffee,No,0,28,250,7000.0,962,934
+12,2025-02-27,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,25,138,150,15525.0,454,316
+13,2025-06-01,East,Assam Outlet,Coffee,Instant Coffee,Yes,10,85,250,19125.0,595,510
+14,2025-08-11,South,Chennai Market,Tea,Green Tea,Yes,25,84,180,11340.0,611,527
+15,2025-02-15,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,10,82,55,4059.0,672,590
+16,2025-06-11,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,52,55,2860.0,767,715
+17,2025-09-22,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,58,55,3190.0,990,932
+18,2025-09-21,South,Bangalore Hub,Soft Drinks,Cola,No,0,105,60,6300.0,702,597
+19,2025-06-04,South,Chennai Market,Juices,Apple Juice,No,0,24,110,2640.0,808,784
+20,2025-02-13,North,Delhi Mart,Tea,Black Tea,Yes,15,177,150,22567.5,674,497
+21,2025-01-05,East,Kolkata Retail,Coffee,Instant Coffee,Yes,20,193,250,38600.0,542,349
+22,2025-02-28,North,Delhi Mart,Soft Drinks,Cola,Yes,25,102,60,4590.0,652,550
+23,2025-12-17,South,Chennai Market,Coffee,Instant Coffee,Yes,10,158,250,35550.0,622,464
+24,2025-05-04,South,Bangalore Hub,Tea,Green Tea,Yes,10,190,180,30780.0,687,497
+25,2025-09-09,North,Delhi Mart,Coffee,Instant Coffee,Yes,15,198,250,42075.0,605,407
+26,2025-01-18,West,Mumbai Center,Soft Drinks,Cola,No,0,34,60,2040.0,435,401
+27,2025-02-03,South,Chennai Market,Soft Drinks,Cola,Yes,15,110,60,5610.0,639,529
+28,2025-09-11,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,82,170,13940.0,466,384
+29,2025-02-10,North,Delhi Mart,Juices,Mango Juice,No,0,26,130,3380.0,842,816
+30,2025-09-10,North,Delhi Mart,Energy Drinks,Power Boost,Yes,25,114,150,12825.0,754,640
+31,2025-02-27,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,79,150,11850.0,663,584
+32,2025-03-24,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,20,152,170,20672.0,727,575
+33,2025-01-22,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,39,150,5850.0,503,464
+34,2025-03-11,North,Punjab Store,Energy Drinks,Power Boost,Yes,25,108,150,12150.0,454,346
+35,2025-09-29,South,Bangalore Hub,Tea,Black Tea,Yes,25,136,150,15300.0,950,814
+36,2025-06-30,South,Bangalore Hub,Juices,Apple Juice,Yes,25,194,110,16005.0,739,545
+37,2025-03-01,East,Assam Outlet,Coffee,Instant Coffee,No,0,63,250,15750.0,420,357
+38,2025-09-14,West,Mumbai Center,Coffee,Instant Coffee,No,0,59,250,14750.0,552,493
+39,2025-07-04,North,Delhi Mart,Energy Drinks,Energy Max,No,0,112,170,19040.0,670,558
+40,2025-08-14,East,Assam Outlet,Juices,Orange Juice,Yes,20,137,120,13152.0,951,814
+41,2025-11-01,South,Bangalore Hub,Tea,Green Tea,No,0,41,180,7380.0,777,736
+42,2025-02-17,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,25,166,55,6847.5,518,352
+43,2025-02-07,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,106,60,6360.0,898,792
+44,2025-06-02,East,Assam Outlet,Tea,Green Tea,Yes,20,176,180,25344.0,576,400
+45,2025-01-25,West,Mumbai Center,Juices,Apple Juice,Yes,25,180,110,14850.0,956,776
+46,2025-02-26,South,Bangalore Hub,Juices,Apple Juice,Yes,10,115,110,11385.0,657,542
+47,2025-08-21,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,25,142,170,18105.0,632,490
+48,2025-05-19,East,Assam Outlet,Soft Drinks,Cola,No,0,120,60,7200.0,515,395
+49,2025-08-07,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,68,55,3740.0,683,615
+50,2025-06-15,West,Ahmedabad Shop,Juices,Apple Juice,Yes,15,188,110,17578.0,659,471
+51,2025-04-02,East,Assam Outlet,Juices,Apple Juice,Yes,10,131,110,12969.0,864,733
+52,2025-03-04,West,Ahmedabad Shop,Tea,Green Tea,No,0,113,180,20340.0,529,416
+53,2025-02-05,South,Chennai Market,Juices,Orange Juice,No,0,53,120,6360.0,441,388
+54,2025-08-27,South,Chennai Market,Tea,Green Tea,Yes,25,106,180,14310.0,474,368
+55,2025-03-12,West,Mumbai Center,Juices,Mango Juice,No,0,31,130,4030.0,407,376
+56,2025-02-09,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,28,170,4760.0,879,851
+57,2025-04-12,West,Mumbai Center,Coffee,Cold Coffee,No,0,93,170,15810.0,551,458
+58,2025-09-24,South,Chennai Market,Juices,Apple Juice,No,0,99,110,10890.0,825,726
+59,2025-09-01,South,Bangalore Hub,Coffee,Cold Coffee,Yes,20,89,170,12104.0,668,579
+60,2025-02-15,South,Bangalore Hub,Tea,Black Tea,No,0,114,150,17100.0,571,457
+61,2025-05-09,South,Chennai Market,Soft Drinks,Cola,No,0,111,60,6660.0,476,365
+62,2025-08-27,East,Assam Outlet,Energy Drinks,Power Boost,No,0,92,150,13800.0,674,582
+63,2025-02-10,North,Punjab Store,Coffee,Instant Coffee,No,0,106,250,26500.0,969,863
+64,2025-04-11,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,15,145,55,6778.75,471,326
+65,2025-10-30,West,Ahmedabad Shop,Juices,Mango Juice,No,0,36,130,4680.0,611,575
+66,2025-07-16,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,25,155,55,6393.75,404,249
+67,2025-04-02,North,Delhi Mart,Tea,Green Tea,No,0,77,180,13860.0,651,574
+68,2025-07-02,East,Assam Outlet,Tea,Green Tea,Yes,15,137,180,20961.0,756,619
+69,2025-02-03,South,Chennai Market,Juices,Apple Juice,Yes,25,175,110,14437.5,893,718
+70,2025-03-25,South,Chennai Market,Tea,Green Tea,Yes,25,125,180,16875.0,738,613
+71,2025-09-29,East,Assam Outlet,Energy Drinks,Power Boost,No,0,81,150,12150.0,831,750
+72,2025-04-08,South,Chennai Market,Tea,Black Tea,No,0,93,150,13950.0,881,788
+73,2025-01-14,East,Kolkata Retail,Juices,Apple Juice,Yes,15,142,110,13277.0,560,418
+74,2025-01-18,South,Bangalore Hub,Tea,Black Tea,Yes,20,175,150,21000.0,430,255
+75,2025-12-09,East,Assam Outlet,Coffee,Cold Coffee,Yes,10,197,170,30141.0,819,622
+76,2025-09-30,East,Kolkata Retail,Tea,Green Tea,Yes,25,139,180,18765.0,573,434
+77,2025-12-13,North,Punjab Store,Juices,Mango Juice,Yes,15,100,130,11050.0,559,459
+78,2025-06-11,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,148,55,6919.0,825,677
+79,2025-11-06,North,Punjab Store,Energy Drinks,Energy Max,No,0,98,170,16660.0,951,853
+80,2025-07-13,East,Kolkata Retail,Juices,Orange Juice,No,0,97,120,11640.0,740,643
+81,2025-03-08,North,Punjab Store,Tea,Black Tea,Yes,20,107,150,12840.0,834,727
+82,2025-05-08,West,Ahmedabad Shop,Tea,Black Tea,Yes,10,105,150,14175.0,440,335
+83,2025-02-04,East,Assam Outlet,Energy Drinks,Energy Max,No,0,50,170,8500.0,869,819
+84,2025-04-15,West,Ahmedabad Shop,Juices,Orange Juice,Yes,10,81,120,8748.0,686,605
+85,2025-03-11,South,Chennai Market,Coffee,Cold Coffee,No,0,109,170,18530.0,798,689
+86,2025-04-03,North,Delhi Mart,Soft Drinks,Cola,No,0,90,60,5400.0,553,463
+87,2025-07-05,North,Punjab Store,Coffee,Instant Coffee,No,0,83,250,20750.0,933,850
+88,2025-09-24,East,Assam Outlet,Juices,Mango Juice,Yes,20,174,130,18096.0,405,231
+89,2025-01-30,East,Kolkata Retail,Coffee,Cold Coffee,Yes,15,121,170,17484.5,925,804
+90,2025-10-18,South,Chennai Market,Coffee,Instant Coffee,No,0,118,250,29500.0,693,575
+91,2025-04-19,South,Bangalore Hub,Juices,Orange Juice,Yes,10,101,120,10908.0,943,842
+92,2025-01-19,South,Chennai Market,Tea,Green Tea,No,0,53,180,9540.0,852,799
+93,2025-12-24,East,Assam Outlet,Tea,Black Tea,No,0,33,150,4950.0,417,384
+94,2025-05-04,North,Punjab Store,Tea,Green Tea,No,0,53,180,9540.0,553,500
+95,2025-08-07,East,Assam Outlet,Soft Drinks,Cola,No,0,115,60,6900.0,547,432
+96,2025-01-07,West,Mumbai Center,Coffee,Instant Coffee,No,0,23,250,5750.0,830,807
+97,2025-01-19,North,Delhi Mart,Energy Drinks,Power Boost,Yes,25,98,150,11025.0,458,360
+98,2025-11-29,East,Assam Outlet,Energy Drinks,Power Boost,No,0,91,150,13650.0,553,462
+99,2025-08-31,East,Assam Outlet,Coffee,Cold Coffee,No,0,45,170,7650.0,591,546
+100,2025-02-13,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,25,148,55,6105.0,611,463
+101,2025-12-23,West,Mumbai Center,Juices,Mango Juice,No,0,77,130,10010.0,851,774
+102,2025-05-25,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,111,150,16650.0,799,688
+103,2025-09-08,East,Assam Outlet,Energy Drinks,Power Boost,No,0,83,150,12450.0,681,598
+104,2025-07-11,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,15,187,150,23842.5,934,747
+105,2025-10-07,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,20,60,1200.0,490,470
+106,2025-08-12,South,Bangalore Hub,Juices,Apple Juice,No,0,62,110,6820.0,488,426
+107,2025-12-15,West,Mumbai Center,Coffee,Cold Coffee,No,0,88,170,14960.0,929,841
+108,2025-06-01,North,Delhi Mart,Coffee,Instant Coffee,Yes,10,170,250,38250.0,882,712
+109,2025-07-22,West,Mumbai Center,Energy Drinks,Energy Max,No,0,89,170,15130.0,610,521
+110,2025-01-23,West,Mumbai Center,Juices,Orange Juice,No,0,108,120,12960.0,985,877
+111,2025-08-06,West,Ahmedabad Shop,Tea,Green Tea,Yes,10,83,180,13446.0,722,639
+112,2025-10-21,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,76,55,4180.0,976,900
+113,2025-11-23,South,Chennai Market,Juices,Mango Juice,No,0,102,130,13260.0,541,439
+114,2025-08-14,North,Punjab Store,Tea,Black Tea,No,0,37,150,5550.0,730,693
+115,2025-02-16,North,Delhi Mart,Tea,Black Tea,Yes,10,184,150,24840.0,865,681
+116,2025-12-15,North,Delhi Mart,Coffee,Cold Coffee,Yes,25,141,170,17977.5,836,695
+117,2025-07-04,North,Delhi Mart,Juices,Orange Juice,No,0,66,120,7920.0,705,639
+118,2025-10-22,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,25,103,60,4635.0,611,508
+119,2025-08-21,South,Bangalore Hub,Juices,Apple Juice,Yes,15,113,110,10565.5,556,443
+120,2025-10-10,West,Ahmedabad Shop,Juices,Apple Juice,Yes,25,171,110,14107.5,949,778
+121,2025-08-22,East,Assam Outlet,Energy Drinks,Energy Max,Yes,10,200,170,30600.0,403,203
+122,2025-12-05,East,Kolkata Retail,Energy Drinks,Power Boost,No,0,89,150,13350.0,897,808
+123,2025-09-23,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,59,55,3245.0,809,750
+124,2025-06-26,North,Delhi Mart,Soft Drinks,Cola,No,0,63,60,3780.0,662,599
+125,2025-02-07,North,Punjab Store,Juices,Mango Juice,Yes,15,138,130,15249.0,848,710
+126,2025-02-18,North,Punjab Store,Coffee,Cold Coffee,Yes,10,184,170,28152.0,720,536
+127,2025-03-27,South,Bangalore Hub,Juices,Orange Juice,No,0,49,120,5880.0,805,756
+128,2025-06-16,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,10,83,170,12699.0,498,415
+129,2025-05-29,East,Assam Outlet,Energy Drinks,Power Boost,Yes,20,176,150,21120.0,658,482
+130,2025-03-31,West,Mumbai Center,Juices,Apple Juice,Yes,15,90,110,8415.0,459,369
+131,2025-07-31,West,Mumbai Center,Coffee,Cold Coffee,Yes,20,138,170,18768.0,841,703
+132,2025-12-29,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,20,188,55,8272.0,892,704
+133,2025-01-08,South,Bangalore Hub,Juices,Mango Juice,No,0,75,130,9750.0,850,775
+134,2025-05-28,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,46,250,11500.0,791,745
+135,2025-02-20,West,Ahmedabad Shop,Juices,Mango Juice,Yes,25,113,130,11017.5,528,415
+136,2025-11-23,East,Kolkata Retail,Tea,Green Tea,Yes,25,184,180,24840.0,804,620
+137,2025-01-20,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,75,55,4125.0,780,705
+138,2025-12-09,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,107,55,5885.0,811,704
+139,2025-09-22,North,Delhi Mart,Tea,Black Tea,No,0,89,150,13350.0,508,419
+140,2025-11-24,West,Mumbai Center,Energy Drinks,Energy Max,No,0,45,170,7650.0,873,828
+141,2025-05-25,South,Chennai Market,Tea,Black Tea,Yes,25,88,150,9900.0,538,450
+142,2025-07-11,South,Chennai Market,Coffee,Instant Coffee,No,0,46,250,11500.0,449,403
+143,2025-12-06,South,Chennai Market,Juices,Mango Juice,No,0,40,130,5200.0,907,867
+144,2025-12-14,West,Ahmedabad Shop,Juices,Apple Juice,Yes,10,138,110,13662.0,415,277
+145,2025-09-09,South,Chennai Market,Energy Drinks,Power Boost,Yes,15,116,150,14790.0,668,552
+146,2025-03-04,East,Kolkata Retail,Juices,Mango Juice,No,0,51,130,6630.0,815,764
+147,2025-01-07,North,Punjab Store,Coffee,Instant Coffee,No,0,59,250,14750.0,527,468
+148,2025-08-26,East,Kolkata Retail,Coffee,Instant Coffee,No,0,38,250,9500.0,466,428
+149,2025-05-27,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,84,55,4620.0,615,531
+150,2025-08-28,East,Assam Outlet,Coffee,Cold Coffee,Yes,10,101,170,15453.0,917,816
+151,2025-10-01,West,Mumbai Center,Coffee,Cold Coffee,Yes,20,84,170,11424.0,964,880
+152,2025-04-08,North,Delhi Mart,Juices,Mango Juice,No,0,33,130,4290.0,876,843
+153,2025-09-15,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,10,167,170,25551.0,855,688
+154,2025-09-01,North,Delhi Mart,Energy Drinks,Power Boost,Yes,15,111,150,14152.5,655,544
+155,2025-07-11,North,Delhi Mart,Juices,Apple Juice,Yes,25,184,110,15180.0,883,699
+156,2025-07-22,South,Chennai Market,Juices,Mango Juice,Yes,10,177,130,20709.0,702,525
+157,2025-12-11,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,20,146,55,6424.0,868,722
+158,2025-06-08,North,Delhi Mart,Tea,Black Tea,No,0,102,150,15300.0,897,795
+159,2025-02-27,North,Punjab Store,Tea,Black Tea,No,0,25,150,3750.0,745,720
+160,2025-02-11,East,Assam Outlet,Juices,Apple Juice,No,0,43,110,4730.0,820,777
+161,2025-10-08,West,Ahmedabad Shop,Tea,Black Tea,Yes,10,136,150,18360.0,941,805
+162,2025-05-05,South,Bangalore Hub,Soft Drinks,Cola,No,0,75,60,4500.0,967,892
+163,2025-03-21,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,104,55,5720.0,742,638
+164,2025-08-16,West,Ahmedabad Shop,Juices,Mango Juice,Yes,20,142,130,14768.0,641,499
+165,2025-07-24,West,Ahmedabad Shop,Juices,Orange Juice,No,0,46,120,5520.0,702,656
+166,2025-01-17,South,Bangalore Hub,Soft Drinks,Cola,Yes,10,127,60,6858.0,801,674
+167,2025-08-24,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,15,187,55,8742.25,835,648
+168,2025-12-25,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,112,60,6720.0,959,847
+169,2025-07-30,South,Chennai Market,Tea,Black Tea,Yes,25,145,150,16312.5,936,791
+170,2025-05-24,North,Punjab Store,Juices,Apple Juice,No,0,114,110,12540.0,708,594
+171,2025-11-01,North,Punjab Store,Coffee,Instant Coffee,No,0,114,250,28500.0,761,647
+172,2025-11-01,South,Chennai Market,Coffee,Instant Coffee,No,0,62,250,15500.0,749,687
+173,2025-10-15,East,Kolkata Retail,Juices,Apple Juice,No,0,59,110,6490.0,838,779
+174,2025-11-09,West,Mumbai Center,Juices,Mango Juice,Yes,10,176,130,20592.0,936,760
+175,2025-07-15,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,53,55,2915.0,748,695
+176,2025-10-10,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,68,150,10200.0,812,744
+177,2025-01-13,West,Mumbai Center,Coffee,Cold Coffee,No,0,118,170,20060.0,527,409
+178,2025-06-18,West,Mumbai Center,Juices,Orange Juice,No,0,65,120,7800.0,796,731
+179,2025-05-16,East,Assam Outlet,Energy Drinks,Power Boost,Yes,10,177,150,23895.0,494,317
+180,2025-06-25,East,Assam Outlet,Tea,Green Tea,No,0,111,180,19980.0,870,759
+181,2025-07-07,South,Chennai Market,Coffee,Instant Coffee,No,0,110,250,27500.0,641,531
+182,2025-11-18,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,20,136,170,18496.0,829,693
+183,2025-03-09,North,Punjab Store,Coffee,Instant Coffee,Yes,15,105,250,22312.5,867,762
+184,2025-11-04,North,Punjab Store,Energy Drinks,Power Boost,Yes,25,151,150,16987.5,670,519
+185,2025-12-14,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,75,60,4500.0,431,356
+186,2025-07-09,South,Bangalore Hub,Soft Drinks,Cola,No,0,67,60,4020.0,624,557
+187,2025-11-16,North,Delhi Mart,Tea,Green Tea,Yes,25,171,180,23085.0,626,455
+188,2025-03-21,West,Mumbai Center,Coffee,Cold Coffee,Yes,20,103,170,14008.0,833,730
+189,2025-03-15,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,25,151,55,6228.75,403,252
+190,2025-12-26,West,Mumbai Center,Soft Drinks,Cola,Yes,15,172,60,8772.0,608,436
+191,2025-03-26,South,Chennai Market,Tea,Green Tea,No,0,88,180,15840.0,435,347
+192,2025-11-09,West,Mumbai Center,Tea,Black Tea,Yes,20,155,150,18600.0,792,637
+193,2025-06-28,North,Punjab Store,Energy Drinks,Energy Max,No,0,64,170,10880.0,917,853
+194,2025-04-20,West,Mumbai Center,Energy Drinks,Energy Max,No,0,68,170,11560.0,770,702
+195,2025-05-16,West,Mumbai Center,Energy Drinks,Energy Max,No,0,77,170,13090.0,446,369
+196,2025-04-30,North,Delhi Mart,Juices,Mango Juice,Yes,20,169,130,17576.0,414,245
+197,2025-08-13,East,Kolkata Retail,Coffee,Cold Coffee,Yes,25,179,170,22822.5,616,437
+198,2025-01-27,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,118,55,6490.0,531,413
+199,2025-09-01,North,Delhi Mart,Tea,Green Tea,No,0,30,180,5400.0,632,602
+200,2025-09-17,South,Bangalore Hub,Coffee,Cold Coffee,No,0,118,170,20060.0,671,553
+201,2025-03-19,North,Delhi Mart,Tea,Black Tea,No,0,56,150,8400.0,734,678
+202,2025-01-31,West,Mumbai Center,Tea,Black Tea,Yes,10,133,150,17955.0,582,449
+203,2025-11-14,West,Ahmedabad Shop,Juices,Orange Juice,Yes,20,98,120,9408.0,738,640
+204,2025-01-30,North,Punjab Store,Tea,Black Tea,Yes,10,166,150,22410.0,622,456
+205,2025-12-22,East,Assam Outlet,Tea,Green Tea,No,0,107,180,19260.0,670,563
+206,2025-08-21,South,Chennai Market,Energy Drinks,Energy Max,Yes,25,95,170,12112.5,688,593
+207,2025-10-05,South,Chennai Market,Energy Drinks,Power Boost,Yes,10,156,150,21060.0,480,324
+208,2025-09-25,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,72,170,12240.0,500,428
+209,2025-11-30,East,Assam Outlet,Tea,Green Tea,No,0,76,180,13680.0,593,517
+210,2025-01-07,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,115,55,6325.0,421,306
+211,2025-02-16,South,Bangalore Hub,Juices,Mango Juice,No,0,81,130,10530.0,873,792
+212,2025-06-28,East,Kolkata Retail,Juices,Apple Juice,No,0,38,110,4180.0,818,780
+213,2025-06-29,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,43,55,2365.0,974,931
+214,2025-11-09,West,Mumbai Center,Soft Drinks,Cola,No,0,60,60,3600.0,816,756
+215,2025-09-01,North,Delhi Mart,Coffee,Instant Coffee,No,0,70,250,17500.0,752,682
+216,2025-02-01,East,Kolkata Retail,Tea,Black Tea,No,0,100,150,15000.0,820,720
+217,2025-03-07,East,Assam Outlet,Soft Drinks,Cola,No,0,42,60,2520.0,794,752
+218,2025-06-26,North,Punjab Store,Coffee,Cold Coffee,No,0,34,170,5780.0,870,836
+219,2025-11-08,East,Assam Outlet,Tea,Black Tea,No,0,114,150,17100.0,718,604
+220,2025-12-08,East,Assam Outlet,Soft Drinks,Cola,No,0,21,60,1260.0,522,501
+221,2025-10-03,South,Chennai Market,Tea,Green Tea,Yes,10,152,180,24624.0,934,782
+222,2025-03-22,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,28,55,1540.0,891,863
+223,2025-01-31,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,25,82,150,9225.0,830,748
+224,2025-04-20,North,Punjab Store,Juices,Apple Juice,Yes,15,165,110,15427.5,614,449
+225,2025-08-17,South,Chennai Market,Tea,Green Tea,No,0,42,180,7560.0,501,459
+226,2025-10-08,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,15,104,170,15028.0,503,399
+227,2025-08-04,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,36,150,5400.0,846,810
+228,2025-12-28,West,Mumbai Center,Energy Drinks,Power Boost,No,0,50,150,7500.0,880,830
+229,2025-01-05,South,Chennai Market,Tea,Green Tea,Yes,10,130,180,21060.0,976,846
+230,2025-04-10,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,48,150,7200.0,982,934
+231,2025-06-19,East,Assam Outlet,Juices,Apple Juice,Yes,20,148,110,13024.0,986,838
+232,2025-07-30,North,Delhi Mart,Energy Drinks,Energy Max,Yes,15,87,170,12571.5,497,410
+233,2025-07-01,South,Bangalore Hub,Coffee,Cold Coffee,Yes,20,112,170,15232.0,659,547
+234,2025-11-10,South,Bangalore Hub,Coffee,Instant Coffee,No,0,57,250,14250.0,570,513
+235,2025-12-20,North,Punjab Store,Coffee,Instant Coffee,Yes,10,159,250,35775.0,777,618
+236,2025-06-28,South,Chennai Market,Energy Drinks,Energy Max,No,0,58,170,9860.0,568,510
+237,2025-12-09,North,Punjab Store,Coffee,Instant Coffee,No,0,44,250,11000.0,759,715
+238,2025-11-09,East,Kolkata Retail,Coffee,Cold Coffee,Yes,10,187,170,28611.0,919,732
+239,2025-08-27,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,20,81,55,3564.0,584,503
+240,2025-10-25,North,Delhi Mart,Coffee,Cold Coffee,No,0,78,170,13260.0,853,775
+241,2025-11-12,South,Bangalore Hub,Juices,Orange Juice,Yes,10,121,120,13068.0,757,636
+242,2025-12-30,West,Mumbai Center,Soft Drinks,Cola,Yes,20,123,60,5904.0,624,501
+243,2025-08-16,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,39,55,2145.0,1000,961
+244,2025-06-11,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,25,87,55,3588.75,777,690
+245,2025-09-19,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,15,119,170,17195.5,718,599
+246,2025-10-14,North,Punjab Store,Coffee,Cold Coffee,No,0,85,170,14450.0,520,435
+247,2025-02-08,East,Assam Outlet,Soft Drinks,Cola,Yes,10,111,60,5994.0,816,705
+248,2025-04-24,West,Mumbai Center,Coffee,Cold Coffee,No,0,102,170,17340.0,535,433
+249,2025-11-05,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,10,126,55,6237.0,408,282
+250,2025-12-14,West,Mumbai Center,Tea,Green Tea,Yes,10,94,180,15228.0,553,459
+251,2025-08-29,South,Bangalore Hub,Tea,Black Tea,No,0,108,150,16200.0,624,516
+252,2025-05-11,East,Assam Outlet,Coffee,Instant Coffee,No,0,27,250,6750.0,586,559
+253,2025-08-11,West,Mumbai Center,Energy Drinks,Power Boost,Yes,15,134,150,17085.0,510,376
+254,2025-11-13,West,Ahmedabad Shop,Juices,Orange Juice,Yes,25,183,120,16470.0,892,709
+255,2025-12-07,South,Chennai Market,Juices,Orange Juice,No,0,58,120,6960.0,973,915
+256,2025-06-17,South,Chennai Market,Coffee,Cold Coffee,No,0,106,170,18020.0,647,541
+257,2025-09-07,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,88,55,4840.0,944,856
+258,2025-08-21,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,20,123,55,5412.0,478,355
+259,2025-02-05,South,Bangalore Hub,Tea,Black Tea,No,0,84,150,12600.0,987,903
+260,2025-12-29,West,Mumbai Center,Tea,Green Tea,No,0,25,180,4500.0,912,887
+261,2025-09-13,South,Chennai Market,Energy Drinks,Energy Max,No,0,89,170,15130.0,554,465
+262,2025-09-22,South,Bangalore Hub,Soft Drinks,Cola,No,0,37,60,2220.0,727,690
+263,2025-06-07,South,Chennai Market,Energy Drinks,Power Boost,No,0,101,150,15150.0,959,858
+264,2025-01-03,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,25,97,55,4001.25,637,540
+265,2025-01-08,North,Delhi Mart,Energy Drinks,Power Boost,Yes,20,184,150,22080.0,844,660
+266,2025-11-17,South,Bangalore Hub,Juices,Orange Juice,No,0,109,120,13080.0,615,506
+267,2025-07-06,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,25,162,55,6682.5,580,418
+268,2025-07-26,North,Punjab Store,Juices,Orange Juice,Yes,25,130,120,11700.0,552,422
+269,2025-08-30,South,Chennai Market,Tea,Black Tea,Yes,25,167,150,18787.5,729,562
+270,2025-03-20,North,Delhi Mart,Energy Drinks,Energy Max,Yes,15,152,170,21964.0,844,692
+271,2025-10-19,South,Bangalore Hub,Energy Drinks,Energy Max,No,0,62,170,10540.0,486,424
+272,2025-04-18,South,Bangalore Hub,Soft Drinks,Cola,No,0,100,60,6000.0,511,411
+273,2025-11-24,East,Kolkata Retail,Tea,Black Tea,No,0,109,150,16350.0,730,621
+274,2025-11-15,West,Mumbai Center,Energy Drinks,Energy Max,Yes,20,124,170,16864.0,831,707
+275,2025-01-08,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,15,174,170,25143.0,831,657
+276,2025-05-05,South,Bangalore Hub,Soft Drinks,Cola,No,0,103,60,6180.0,689,586
+277,2025-11-05,South,Chennai Market,Coffee,Cold Coffee,No,0,32,170,5440.0,564,532
+278,2025-09-11,South,Chennai Market,Energy Drinks,Power Boost,No,0,110,150,16500.0,608,498
+279,2025-04-27,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,86,55,4730.0,497,411
+280,2025-05-21,West,Mumbai Center,Tea,Green Tea,Yes,25,175,180,23625.0,886,711
+281,2025-12-06,South,Bangalore Hub,Tea,Black Tea,No,0,94,150,14100.0,943,849
+282,2025-12-29,North,Punjab Store,Juices,Mango Juice,Yes,25,128,130,12480.0,715,587
+283,2025-03-02,West,Mumbai Center,Coffee,Cold Coffee,Yes,20,112,170,15232.0,617,505
+284,2025-01-31,North,Delhi Mart,Coffee,Cold Coffee,Yes,25,148,170,18870.0,988,840
+285,2025-02-13,East,Assam Outlet,Tea,Black Tea,Yes,15,164,150,20910.0,789,625
+286,2025-01-10,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,25,110,170,14025.0,727,617
+287,2025-08-04,East,Kolkata Retail,Tea,Black Tea,No,0,106,150,15900.0,465,359
+288,2025-02-03,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,75,250,18750.0,679,604
+289,2025-04-27,North,Punjab Store,Tea,Black Tea,No,0,27,150,4050.0,840,813
+290,2025-10-28,East,Kolkata Retail,Juices,Apple Juice,No,0,98,110,10780.0,915,817
+291,2025-09-30,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,110,170,18700.0,709,599
+292,2025-11-16,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,71,170,12070.0,608,537
+293,2025-01-17,North,Delhi Mart,Energy Drinks,Energy Max,Yes,10,110,170,16830.0,769,659
+294,2025-07-27,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,105,55,5775.0,697,592
+295,2025-11-17,South,Chennai Market,Soft Drinks,Cola,Yes,20,112,60,5376.0,975,863
+296,2025-02-21,East,Assam Outlet,Energy Drinks,Power Boost,Yes,15,145,150,18487.5,555,410
+297,2025-02-14,South,Chennai Market,Energy Drinks,Power Boost,Yes,25,97,150,10912.5,491,394
+298,2025-08-29,East,Assam Outlet,Juices,Mango Juice,Yes,20,112,130,11648.0,680,568
+299,2025-10-02,West,Mumbai Center,Tea,Black Tea,Yes,15,115,150,14662.5,720,605
+300,2025-09-30,South,Bangalore Hub,Coffee,Cold Coffee,No,0,119,170,20230.0,666,547
+301,2025-09-30,North,Punjab Store,Tea,Green Tea,Yes,20,144,180,20736.0,489,345
+302,2025-04-04,East,Kolkata Retail,Coffee,Cold Coffee,No,0,88,170,14960.0,565,477
+303,2025-10-04,North,Delhi Mart,Juices,Orange Juice,Yes,15,128,120,13056.0,967,839
+304,2025-01-18,East,Kolkata Retail,Coffee,Instant Coffee,No,0,83,250,20750.0,484,401
+305,2025-10-24,West,Mumbai Center,Soft Drinks,Cola,Yes,10,124,60,6696.0,556,432
+306,2025-08-13,South,Chennai Market,Coffee,Cold Coffee,No,0,69,170,11730.0,456,387
+307,2025-12-02,East,Assam Outlet,Coffee,Cold Coffee,Yes,15,122,170,17629.0,537,415
+308,2025-08-03,North,Punjab Store,Tea,Green Tea,No,0,59,180,10620.0,597,538
+309,2025-02-11,East,Kolkata Retail,Juices,Mango Juice,No,0,112,130,14560.0,619,507
+310,2025-01-04,West,Ahmedabad Shop,Tea,Black Tea,Yes,15,172,150,21930.0,853,681
+311,2025-02-13,East,Assam Outlet,Juices,Apple Juice,Yes,20,115,110,10120.0,700,585
+312,2025-11-07,South,Bangalore Hub,Soft Drinks,Cola,Yes,15,90,60,4590.0,662,572
+313,2025-10-05,North,Punjab Store,Juices,Mango Juice,No,0,61,130,7930.0,615,554
+314,2025-10-16,South,Bangalore Hub,Coffee,Cold Coffee,No,0,56,170,9520.0,619,563
+315,2025-12-18,East,Assam Outlet,Juices,Orange Juice,No,0,107,120,12840.0,484,377
+316,2025-03-20,West,Mumbai Center,Tea,Black Tea,Yes,25,193,150,21712.5,934,741
+317,2025-10-14,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,109,55,5995.0,440,331
+318,2025-09-13,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,20,136,250,27200.0,652,516
+319,2025-09-06,South,Bangalore Hub,Tea,Black Tea,Yes,25,194,150,21825.0,560,366
+320,2025-09-19,South,Chennai Market,Tea,Black Tea,Yes,15,150,150,19125.0,674,524
+321,2025-08-17,South,Bangalore Hub,Coffee,Cold Coffee,No,0,73,170,12410.0,668,595
+322,2025-12-03,East,Assam Outlet,Coffee,Cold Coffee,Yes,15,190,170,27455.0,491,301
+323,2025-06-07,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,27,55,1485.0,908,881
+324,2025-09-26,South,Chennai Market,Coffee,Instant Coffee,No,0,115,250,28750.0,570,455
+325,2025-08-07,North,Delhi Mart,Juices,Orange Juice,No,0,98,120,11760.0,643,545
+326,2025-07-22,East,Assam Outlet,Juices,Orange Juice,Yes,25,122,120,10980.0,632,510
+327,2025-02-09,South,Bangalore Hub,Coffee,Cold Coffee,Yes,25,197,170,25117.5,455,258
+328,2025-07-14,North,Punjab Store,Energy Drinks,Power Boost,No,0,36,150,5400.0,960,924
+329,2025-03-01,East,Assam Outlet,Coffee,Cold Coffee,No,0,90,170,15300.0,909,819
+330,2025-11-04,North,Punjab Store,Coffee,Cold Coffee,Yes,25,184,170,23460.0,644,460
+331,2025-01-11,West,Mumbai Center,Coffee,Instant Coffee,No,0,45,250,11250.0,767,722
+332,2025-11-06,East,Assam Outlet,Energy Drinks,Energy Max,No,0,73,170,12410.0,995,922
+333,2025-11-08,West,Mumbai Center,Juices,Apple Juice,Yes,20,158,110,13904.0,552,394
+334,2025-10-10,East,Assam Outlet,Energy Drinks,Energy Max,Yes,10,145,170,22185.0,752,607
+335,2025-04-15,North,Punjab Store,Juices,Mango Juice,No,0,85,130,11050.0,711,626
+336,2025-07-07,South,Chennai Market,Juices,Mango Juice,Yes,15,133,130,14696.5,512,379
+337,2025-07-02,East,Assam Outlet,Tea,Black Tea,Yes,20,127,150,15240.0,610,483
+338,2025-09-12,East,Kolkata Retail,Coffee,Instant Coffee,No,0,48,250,12000.0,417,369
+339,2025-10-01,East,Assam Outlet,Energy Drinks,Power Boost,Yes,10,179,150,24165.0,890,711
+340,2025-09-01,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,72,55,3960.0,611,539
+341,2025-11-07,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,20,182,170,24752.0,864,682
+342,2025-06-07,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,25,133,170,16957.5,853,720
+343,2025-10-09,East,Kolkata Retail,Coffee,Cold Coffee,Yes,20,103,170,14008.0,557,454
+344,2025-06-12,East,Assam Outlet,Energy Drinks,Power Boost,No,0,101,150,15150.0,847,746
+345,2025-05-31,West,Ahmedabad Shop,Tea,Black Tea,Yes,10,83,150,11205.0,912,829
+346,2025-01-05,South,Bangalore Hub,Tea,Black Tea,Yes,10,86,150,11610.0,791,705
+347,2025-06-07,East,Assam Outlet,Tea,Black Tea,No,0,53,150,7950.0,714,661
+348,2025-03-24,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,20,89,55,3916.0,852,763
+349,2025-05-16,South,Bangalore Hub,Coffee,Instant Coffee,Yes,10,177,250,39825.0,926,749
+350,2025-07-30,North,Punjab Store,Juices,Apple Juice,No,0,45,110,4950.0,942,897
+351,2025-01-10,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,20,99,150,11880.0,925,826
+352,2025-09-20,East,Assam Outlet,Energy Drinks,Power Boost,No,0,49,150,7350.0,873,824
+353,2025-12-22,West,Ahmedabad Shop,Tea,Green Tea,Yes,10,108,180,17496.0,543,435
+354,2025-11-20,West,Mumbai Center,Juices,Orange Juice,Yes,15,197,120,20094.0,846,649
+355,2025-02-26,North,Punjab Store,Energy Drinks,Power Boost,Yes,10,127,150,17145.0,668,541
+356,2025-01-13,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,10,160,55,7920.0,607,447
+357,2025-05-13,East,Kolkata Retail,Coffee,Instant Coffee,Yes,10,120,250,27000.0,750,630
+358,2025-01-12,West,Mumbai Center,Tea,Black Tea,Yes,20,187,150,22440.0,763,576
+359,2025-05-02,South,Chennai Market,Juices,Orange Juice,Yes,10,176,120,19008.0,765,589
+360,2025-03-22,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,25,119,150,13387.5,409,290
+361,2025-07-27,North,Delhi Mart,Energy Drinks,Energy Max,Yes,20,127,170,17272.0,824,697
+362,2025-08-14,North,Punjab Store,Energy Drinks,Power Boost,Yes,25,156,150,17550.0,918,762
+363,2025-07-13,West,Mumbai Center,Tea,Green Tea,Yes,20,100,180,14400.0,704,604
+364,2025-08-07,East,Assam Outlet,Energy Drinks,Energy Max,Yes,15,133,170,19218.5,535,402
+365,2025-09-05,South,Bangalore Hub,Coffee,Cold Coffee,Yes,10,180,170,27540.0,624,444
+366,2025-10-29,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,31,170,5270.0,502,471
+367,2025-01-02,West,Mumbai Center,Energy Drinks,Power Boost,Yes,20,159,150,19080.0,575,416
+368,2025-03-05,North,Delhi Mart,Soft Drinks,Cola,No,0,72,60,4320.0,836,764
+369,2025-09-20,West,Mumbai Center,Tea,Black Tea,No,0,22,150,3300.0,830,808
+370,2025-01-22,East,Assam Outlet,Juices,Orange Juice,Yes,25,199,120,17910.0,963,764
+371,2025-08-18,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,25,177,55,7301.25,419,242
+372,2025-02-08,South,Bangalore Hub,Juices,Apple Juice,Yes,15,178,110,16643.0,716,538
+373,2025-03-31,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,92,55,5060.0,406,314
+374,2025-06-11,East,Assam Outlet,Coffee,Cold Coffee,Yes,25,82,170,10455.0,847,765
+375,2025-05-08,South,Chennai Market,Soft Drinks,Cola,No,0,108,60,6480.0,922,814
+376,2025-09-15,North,Delhi Mart,Coffee,Instant Coffee,Yes,15,85,250,18062.5,919,834
+377,2025-05-24,North,Punjab Store,Juices,Apple Juice,Yes,15,109,110,10191.5,595,486
+378,2025-10-21,North,Delhi Mart,Soft Drinks,Cola,Yes,10,145,60,7830.0,972,827
+379,2025-06-30,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,42,250,10500.0,554,512
+380,2025-09-26,West,Ahmedabad Shop,Juices,Apple Juice,No,0,66,110,7260.0,649,583
+381,2025-04-19,South,Bangalore Hub,Juices,Mango Juice,Yes,25,160,130,15600.0,738,578
+382,2025-11-09,South,Bangalore Hub,Tea,Black Tea,No,0,21,150,3150.0,696,675
+383,2025-12-04,West,Mumbai Center,Soft Drinks,Cola,Yes,10,95,60,5130.0,472,377
+384,2025-06-17,North,Punjab Store,Soft Drinks,Cola,Yes,15,182,60,9282.0,579,397
+385,2025-07-01,North,Punjab Store,Soft Drinks,Cola,Yes,10,103,60,5562.0,819,716
+386,2025-07-03,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,72,55,3960.0,572,500
+387,2025-03-18,South,Bangalore Hub,Coffee,Cold Coffee,Yes,15,159,170,22975.5,440,281
+388,2025-01-06,East,Kolkata Retail,Juices,Mango Juice,Yes,25,176,130,17160.0,629,453
+389,2025-04-09,East,Assam Outlet,Coffee,Cold Coffee,No,0,75,170,12750.0,576,501
+390,2025-12-10,South,Chennai Market,Soft Drinks,Cola,Yes,25,158,60,7110.0,501,343
+391,2025-11-14,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,20,138,55,6072.0,623,485
+392,2025-02-23,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,40,55,2200.0,623,583
+393,2025-02-24,North,Delhi Mart,Soft Drinks,Cola,Yes,10,147,60,7938.0,781,634
+394,2025-08-01,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,20,100,55,4400.0,413,313
+395,2025-03-08,North,Delhi Mart,Soft Drinks,Cola,Yes,20,100,60,4800.0,790,690
+396,2025-08-12,South,Bangalore Hub,Juices,Mango Juice,Yes,15,97,130,10718.5,942,845
+397,2025-10-21,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,15,164,55,7667.0,815,651
+398,2025-09-23,East,Kolkata Retail,Juices,Orange Juice,No,0,108,120,12960.0,546,438
+399,2025-12-23,South,Bangalore Hub,Juices,Mango Juice,Yes,10,134,130,15678.0,736,602
+400,2025-11-13,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,81,55,4455.0,992,911
+401,2025-11-16,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,20,175,55,7700.0,661,486
+402,2025-11-08,West,Ahmedabad Shop,Tea,Green Tea,No,0,89,180,16020.0,755,666
+403,2025-01-13,East,Kolkata Retail,Tea,Black Tea,No,0,70,150,10500.0,437,367
+404,2025-09-15,East,Kolkata Retail,Tea,Black Tea,No,0,82,150,12300.0,692,610
+405,2025-05-16,West,Mumbai Center,Juices,Orange Juice,Yes,25,185,120,16650.0,982,797
+406,2025-06-21,West,Ahmedabad Shop,Tea,Black Tea,Yes,10,148,150,19980.0,904,756
+407,2025-07-02,South,Chennai Market,Tea,Black Tea,Yes,20,140,150,16800.0,667,527
+408,2025-08-03,South,Chennai Market,Juices,Mango Juice,Yes,15,200,130,22100.0,959,759
+409,2025-11-20,East,Kolkata Retail,Coffee,Cold Coffee,Yes,10,179,170,27387.0,769,590
+410,2025-10-23,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,99,150,14850.0,458,359
+411,2025-02-10,South,Bangalore Hub,Juices,Orange Juice,Yes,25,192,120,17280.0,577,385
+412,2025-12-05,East,Kolkata Retail,Soft Drinks,Cola,No,0,108,60,6480.0,834,726
+413,2025-10-08,South,Chennai Market,Coffee,Cold Coffee,Yes,15,89,170,12860.5,448,359
+414,2025-11-11,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,15,98,55,4581.5,806,708
+415,2025-05-21,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,38,55,2090.0,933,895
+416,2025-02-22,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,15,125,150,15937.5,908,783
+417,2025-05-28,South,Chennai Market,Juices,Apple Juice,No,0,96,110,10560.0,434,338
+418,2025-09-23,North,Punjab Store,Juices,Apple Juice,Yes,20,158,110,13904.0,1000,842
+419,2025-09-22,South,Chennai Market,Energy Drinks,Power Boost,Yes,10,185,150,24975.0,983,798
+420,2025-04-16,East,Assam Outlet,Tea,Green Tea,No,0,23,180,4140.0,597,574
+421,2025-11-14,North,Punjab Store,Energy Drinks,Power Boost,Yes,15,102,150,13005.0,702,600
+422,2025-12-15,East,Assam Outlet,Coffee,Cold Coffee,No,0,84,170,14280.0,528,444
+423,2025-05-05,South,Bangalore Hub,Tea,Green Tea,No,0,83,180,14940.0,557,474
+424,2025-05-21,East,Assam Outlet,Coffee,Instant Coffee,No,0,42,250,10500.0,834,792
+425,2025-08-09,North,Punjab Store,Energy Drinks,Energy Max,Yes,10,100,170,15300.0,877,777
+426,2025-05-30,South,Bangalore Hub,Energy Drinks,Energy Max,No,0,41,170,6970.0,815,774
+427,2025-01-13,East,Assam Outlet,Juices,Mango Juice,No,0,55,130,7150.0,883,828
+428,2025-09-17,South,Bangalore Hub,Tea,Green Tea,No,0,96,180,17280.0,945,849
+429,2025-03-17,West,Mumbai Center,Tea,Green Tea,No,0,54,180,9720.0,599,545
+430,2025-05-07,West,Mumbai Center,Coffee,Instant Coffee,Yes,10,114,250,25650.0,803,689
+431,2025-12-12,East,Kolkata Retail,Juices,Mango Juice,No,0,114,130,14820.0,720,606
+432,2025-10-19,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,20,163,55,7172.0,607,444
+433,2025-11-17,North,Delhi Mart,Juices,Orange Juice,Yes,15,132,120,13464.0,606,474
+434,2025-04-26,West,Mumbai Center,Coffee,Instant Coffee,No,0,106,250,26500.0,447,341
+435,2025-06-28,East,Assam Outlet,Coffee,Cold Coffee,No,0,94,170,15980.0,515,421
+436,2025-05-01,South,Chennai Market,Coffee,Instant Coffee,Yes,20,190,250,38000.0,729,539
+437,2025-07-22,East,Assam Outlet,Coffee,Cold Coffee,No,0,42,170,7140.0,890,848
+438,2025-10-10,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,74,250,18500.0,729,655
+439,2025-03-27,East,Assam Outlet,Coffee,Instant Coffee,No,0,26,250,6500.0,820,794
+440,2025-07-07,North,Punjab Store,Coffee,Instant Coffee,No,0,71,250,17750.0,931,860
+441,2025-10-16,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,108,55,5940.0,964,856
+442,2025-08-23,North,Punjab Store,Tea,Green Tea,No,0,65,180,11700.0,656,591
+443,2025-08-26,South,Bangalore Hub,Juices,Orange Juice,No,0,61,120,7320.0,527,466
+444,2025-06-16,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,115,55,6325.0,982,867
+445,2025-11-26,West,Mumbai Center,Soft Drinks,Cola,Yes,10,170,60,9180.0,550,380
+446,2025-09-06,North,Delhi Mart,Tea,Green Tea,No,0,49,180,8820.0,975,926
+447,2025-10-20,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,98,170,16660.0,407,309
+448,2025-09-12,West,Mumbai Center,Juices,Orange Juice,No,0,110,120,13200.0,512,402
+449,2025-09-20,West,Mumbai Center,Tea,Green Tea,No,0,23,180,4140.0,969,946
+450,2025-07-04,South,Bangalore Hub,Juices,Orange Juice,Yes,25,163,120,14670.0,969,806
+451,2025-07-13,West,Mumbai Center,Juices,Orange Juice,Yes,20,111,120,10656.0,743,632
+452,2025-06-24,South,Chennai Market,Soft Drinks,Cola,Yes,20,179,60,8592.0,910,731
+453,2025-09-22,East,Kolkata Retail,Tea,Green Tea,No,0,60,180,10800.0,646,586
+454,2025-12-10,North,Punjab Store,Coffee,Cold Coffee,No,0,99,170,16830.0,481,382
+455,2025-09-01,East,Assam Outlet,Coffee,Instant Coffee,Yes,15,81,250,17212.5,417,336
+456,2025-04-04,West,Mumbai Center,Energy Drinks,Power Boost,No,0,28,150,4200.0,846,818
+457,2025-10-28,North,Punjab Store,Coffee,Cold Coffee,No,0,60,170,10200.0,639,579
+458,2025-06-19,North,Punjab Store,Energy Drinks,Energy Max,No,0,113,170,19210.0,942,829
+459,2025-11-30,West,Mumbai Center,Energy Drinks,Power Boost,Yes,20,198,150,23760.0,892,694
+460,2025-09-02,East,Assam Outlet,Juices,Orange Juice,No,0,109,120,13080.0,946,837
+461,2025-10-31,South,Bangalore Hub,Soft Drinks,Cola,No,0,93,60,5580.0,491,398
+462,2025-06-08,North,Delhi Mart,Energy Drinks,Energy Max,No,0,67,170,11390.0,834,767
+463,2025-04-03,South,Chennai Market,Coffee,Instant Coffee,No,0,93,250,23250.0,996,903
+464,2025-09-09,North,Delhi Mart,Tea,Green Tea,No,0,24,180,4320.0,651,627
+465,2025-03-20,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,113,55,5282.75,731,618
+466,2025-10-31,South,Bangalore Hub,Tea,Black Tea,No,0,55,150,8250.0,756,701
+467,2025-05-13,North,Delhi Mart,Energy Drinks,Power Boost,Yes,15,89,150,11347.5,565,476
+468,2025-01-16,North,Punjab Store,Tea,Black Tea,Yes,25,175,150,19687.5,720,545
+469,2025-11-12,North,Delhi Mart,Juices,Mango Juice,No,0,102,130,13260.0,899,797
+470,2025-11-18,North,Punjab Store,Energy Drinks,Power Boost,Yes,15,127,150,16192.5,845,718
+471,2025-02-03,North,Punjab Store,Energy Drinks,Power Boost,Yes,10,83,150,11205.0,430,347
+472,2025-12-17,North,Delhi Mart,Juices,Apple Juice,No,0,97,110,10670.0,753,656
+473,2025-06-17,South,Chennai Market,Juices,Orange Juice,Yes,15,145,120,14790.0,970,825
+474,2025-12-18,North,Delhi Mart,Tea,Green Tea,No,0,38,180,6840.0,631,593
+475,2025-03-19,North,Punjab Store,Energy Drinks,Power Boost,Yes,20,163,150,19560.0,562,399
+476,2025-08-31,South,Chennai Market,Tea,Green Tea,Yes,10,133,180,21546.0,900,767
+477,2025-11-16,South,Chennai Market,Soft Drinks,Cola,Yes,20,174,60,8352.0,833,659
+478,2025-02-22,North,Punjab Store,Juices,Orange Juice,Yes,20,118,120,11328.0,880,762
+479,2025-04-16,North,Punjab Store,Energy Drinks,Energy Max,No,0,108,170,18360.0,821,713
+480,2025-03-22,North,Delhi Mart,Tea,Green Tea,No,0,82,180,14760.0,928,846
+481,2025-10-25,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,25,144,170,18360.0,440,296
+482,2025-09-30,West,Mumbai Center,Juices,Mango Juice,No,0,120,130,15600.0,480,360
+483,2025-09-27,North,Delhi Mart,Juices,Apple Juice,Yes,10,90,110,8910.0,850,760
+484,2025-02-18,North,Punjab Store,Tea,Black Tea,No,0,114,150,17100.0,834,720
+485,2025-01-20,South,Chennai Market,Tea,Green Tea,No,0,80,180,14400.0,570,490
+486,2025-04-17,West,Ahmedabad Shop,Tea,Black Tea,No,0,81,150,12150.0,681,600
+487,2025-08-05,South,Bangalore Hub,Juices,Apple Juice,No,0,106,110,11660.0,817,711
+488,2025-10-10,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,58,55,3190.0,480,422
+489,2025-09-23,South,Bangalore Hub,Juices,Orange Juice,Yes,10,160,120,17280.0,609,449
+490,2025-12-08,West,Ahmedabad Shop,Tea,Black Tea,No,0,36,150,5400.0,718,682
+491,2025-12-08,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,42,55,2310.0,671,629
+492,2025-04-18,East,Kolkata Retail,Tea,Black Tea,No,0,85,150,12750.0,839,754
+493,2025-03-17,South,Chennai Market,Juices,Mango Juice,Yes,20,117,130,12168.0,535,418
+494,2025-03-04,North,Delhi Mart,Juices,Mango Juice,Yes,20,100,130,10400.0,909,809
+495,2025-07-17,North,Delhi Mart,Energy Drinks,Energy Max,No,0,47,170,7990.0,469,422
+496,2025-11-16,East,Assam Outlet,Energy Drinks,Power Boost,Yes,15,165,150,21037.5,739,574
+497,2025-06-17,West,Mumbai Center,Tea,Green Tea,No,0,25,180,4500.0,521,496
+498,2025-04-22,North,Punjab Store,Energy Drinks,Energy Max,No,0,94,170,15980.0,544,450
+499,2025-06-18,North,Delhi Mart,Tea,Green Tea,No,0,89,180,16020.0,622,533
+500,2025-04-28,West,Mumbai Center,Juices,Orange Juice,Yes,20,128,120,12288.0,490,362
+501,2025-07-27,North,Delhi Mart,Soft Drinks,Cola,No,0,43,60,2580.0,563,520
+502,2025-11-30,North,Delhi Mart,Coffee,Instant Coffee,No,0,88,250,22000.0,465,377
+503,2025-03-08,West,Ahmedabad Shop,Juices,Apple Juice,No,0,87,110,9570.0,970,883
+504,2025-02-20,East,Kolkata Retail,Tea,Black Tea,Yes,20,169,150,20280.0,533,364
+505,2025-09-29,North,Punjab Store,Energy Drinks,Energy Max,Yes,25,81,170,10327.5,451,370
+506,2025-08-08,North,Punjab Store,Juices,Apple Juice,No,0,32,110,3520.0,654,622
+507,2025-03-01,South,Chennai Market,Energy Drinks,Power Boost,Yes,25,110,150,12375.0,995,885
+508,2025-03-10,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,74,55,4070.0,961,887
+509,2025-10-26,North,Delhi Mart,Tea,Black Tea,Yes,10,145,150,19575.0,674,529
+510,2025-09-16,East,Kolkata Retail,Juices,Orange Juice,No,0,25,120,3000.0,986,961
+511,2025-06-11,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,20,99,55,4356.0,504,405
+512,2025-02-11,South,Chennai Market,Tea,Green Tea,No,0,93,180,16740.0,959,866
+513,2025-10-02,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,15,199,250,42287.5,458,259
+514,2025-03-28,South,Chennai Market,Soft Drinks,Cola,No,0,45,60,2700.0,882,837
+515,2025-08-19,North,Delhi Mart,Soft Drinks,Cola,Yes,10,84,60,4536.0,459,375
+516,2025-12-17,West,Ahmedabad Shop,Juices,Apple Juice,Yes,15,171,110,15988.5,932,761
+517,2025-03-16,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,50,55,2750.0,863,813
+518,2025-06-03,East,Kolkata Retail,Tea,Green Tea,No,0,76,180,13680.0,862,786
+519,2025-09-29,North,Delhi Mart,Juices,Mango Juice,No,0,56,130,7280.0,499,443
+520,2025-05-04,South,Chennai Market,Energy Drinks,Energy Max,Yes,15,131,170,18929.5,828,697
+521,2025-03-14,South,Chennai Market,Soft Drinks,Cola,Yes,25,160,60,7200.0,400,240
+522,2025-11-12,South,Chennai Market,Tea,Green Tea,No,0,116,180,20880.0,958,842
+523,2025-08-21,South,Chennai Market,Tea,Black Tea,Yes,25,153,150,17212.5,603,450
+524,2025-01-30,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,10,106,170,16218.0,616,510
+525,2025-04-14,South,Bangalore Hub,Coffee,Instant Coffee,Yes,25,141,250,26437.5,570,429
+526,2025-09-10,North,Delhi Mart,Coffee,Instant Coffee,No,0,36,250,9000.0,403,367
+527,2025-02-21,East,Kolkata Retail,Soft Drinks,Cola,No,0,64,60,3840.0,840,776
+528,2025-05-18,South,Chennai Market,Coffee,Instant Coffee,No,0,119,250,29750.0,497,378
+529,2025-12-29,North,Delhi Mart,Juices,Apple Juice,No,0,69,110,7590.0,844,775
+530,2025-06-21,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,69,250,17250.0,726,657
+531,2025-02-02,South,Bangalore Hub,Coffee,Cold Coffee,Yes,10,96,170,14688.0,923,827
+532,2025-01-17,North,Delhi Mart,Coffee,Instant Coffee,Yes,25,180,250,33750.0,401,221
+533,2025-02-14,West,Mumbai Center,Coffee,Instant Coffee,No,0,65,250,16250.0,407,342
+534,2025-04-04,East,Assam Outlet,Tea,Green Tea,Yes,15,139,180,21267.0,464,325
+535,2025-08-10,West,Mumbai Center,Juices,Orange Juice,Yes,10,94,120,10152.0,813,719
+536,2025-08-24,South,Bangalore Hub,Soft Drinks,Cola,Yes,15,158,60,8058.0,502,344
+537,2025-12-31,North,Delhi Mart,Juices,Mango Juice,Yes,25,157,130,15307.5,464,307
+538,2025-04-22,East,Kolkata Retail,Tea,Black Tea,Yes,10,84,150,11340.0,869,785
+539,2025-03-15,East,Assam Outlet,Energy Drinks,Power Boost,Yes,10,98,150,13230.0,468,370
+540,2025-01-17,East,Assam Outlet,Tea,Black Tea,No,0,68,150,10200.0,602,534
+541,2025-08-27,East,Assam Outlet,Coffee,Cold Coffee,No,0,22,170,3740.0,519,497
+542,2025-08-03,South,Chennai Market,Juices,Mango Juice,Yes,15,120,130,13260.0,956,836
+543,2025-11-21,North,Delhi Mart,Juices,Apple Juice,No,0,102,110,11220.0,650,548
+544,2025-02-27,South,Bangalore Hub,Coffee,Cold Coffee,Yes,25,163,170,20782.5,779,616
+545,2025-10-23,West,Ahmedabad Shop,Tea,Green Tea,Yes,15,173,180,26469.0,762,589
+546,2025-08-17,North,Punjab Store,Juices,Apple Juice,Yes,10,174,110,17226.0,994,820
+547,2025-08-06,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,36,150,5400.0,578,542
+548,2025-08-16,North,Delhi Mart,Energy Drinks,Energy Max,No,0,24,170,4080.0,588,564
+549,2025-11-01,West,Ahmedabad Shop,Juices,Orange Juice,No,0,114,120,13680.0,779,665
+550,2025-12-31,South,Chennai Market,Energy Drinks,Energy Max,No,0,24,170,4080.0,415,391
+551,2025-04-17,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,15,179,150,22822.5,825,646
+552,2025-03-11,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,10,134,170,20502.0,587,453
+553,2025-09-22,North,Delhi Mart,Energy Drinks,Energy Max,No,0,90,170,15300.0,462,372
+554,2025-08-29,West,Mumbai Center,Energy Drinks,Energy Max,Yes,15,193,170,27888.5,817,624
+555,2025-08-09,North,Delhi Mart,Juices,Mango Juice,No,0,74,130,9620.0,517,443
+556,2025-03-13,East,Assam Outlet,Juices,Orange Juice,Yes,15,189,120,19278.0,408,219
+557,2025-10-30,East,Kolkata Retail,Juices,Apple Juice,Yes,10,134,110,13266.0,717,583
+558,2025-08-25,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,10,167,150,22545.0,778,611
+559,2025-07-31,North,Punjab Store,Tea,Green Tea,Yes,10,188,180,30456.0,437,249
+560,2025-10-02,East,Kolkata Retail,Tea,Black Tea,No,0,75,150,11250.0,795,720
+561,2025-07-09,East,Kolkata Retail,Tea,Green Tea,Yes,20,120,180,17280.0,676,556
+562,2025-04-24,South,Chennai Market,Tea,Green Tea,No,0,56,180,10080.0,609,553
+563,2025-11-17,South,Chennai Market,Coffee,Instant Coffee,Yes,15,155,250,32937.5,573,418
+564,2025-01-13,West,Mumbai Center,Coffee,Instant Coffee,No,0,117,250,29250.0,755,638
+565,2025-12-23,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,87,55,4785.0,783,696
+566,2025-11-02,North,Punjab Store,Energy Drinks,Energy Max,Yes,20,170,170,23120.0,725,555
+567,2025-04-26,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,92,55,5060.0,611,519
+568,2025-07-07,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,10,80,170,12240.0,598,518
+569,2025-04-27,South,Bangalore Hub,Tea,Black Tea,Yes,25,170,150,19125.0,609,439
+570,2025-12-13,South,Chennai Market,Coffee,Instant Coffee,No,0,27,250,6750.0,810,783
+571,2025-01-27,East,Kolkata Retail,Tea,Black Tea,No,0,90,150,13500.0,728,638
+572,2025-07-20,West,Ahmedabad Shop,Tea,Green Tea,No,0,33,180,5940.0,779,746
+573,2025-10-20,East,Assam Outlet,Juices,Mango Juice,No,0,72,130,9360.0,438,366
+574,2025-05-12,South,Chennai Market,Tea,Black Tea,Yes,25,189,150,21262.5,677,488
+575,2025-04-15,North,Punjab Store,Tea,Green Tea,Yes,15,139,180,21267.0,435,296
+576,2025-04-04,West,Ahmedabad Shop,Tea,Green Tea,No,0,41,180,7380.0,478,437
+577,2025-02-12,North,Punjab Store,Tea,Black Tea,No,0,38,150,5700.0,490,452
+578,2025-12-18,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,48,55,2640.0,893,845
+579,2025-09-04,North,Punjab Store,Soft Drinks,Cola,Yes,20,105,60,5040.0,908,803
+580,2025-05-21,North,Delhi Mart,Juices,Orange Juice,Yes,20,148,120,14208.0,406,258
+581,2025-09-14,North,Punjab Store,Energy Drinks,Energy Max,Yes,25,115,170,14662.5,966,851
+582,2025-07-15,North,Delhi Mart,Energy Drinks,Power Boost,Yes,20,158,150,18960.0,782,624
+583,2025-05-15,East,Kolkata Retail,Soft Drinks,Cola,No,0,40,60,2400.0,526,486
+584,2025-03-02,North,Delhi Mart,Coffee,Cold Coffee,No,0,79,170,13430.0,552,473
+585,2025-05-29,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,10,120,55,5940.0,452,332
+586,2025-11-21,North,Punjab Store,Energy Drinks,Energy Max,No,0,39,170,6630.0,771,732
+587,2025-03-25,South,Bangalore Hub,Energy Drinks,Energy Max,No,0,26,170,4420.0,895,869
+588,2025-08-15,South,Bangalore Hub,Soft Drinks,Cola,Yes,20,164,60,7872.0,833,669
+589,2025-05-26,East,Assam Outlet,Coffee,Instant Coffee,No,0,104,250,26000.0,603,499
+590,2025-04-22,East,Kolkata Retail,Soft Drinks,Cola,Yes,15,105,60,5355.0,984,879
+591,2025-10-28,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,10,130,170,19890.0,427,297
+592,2025-11-19,North,Punjab Store,Energy Drinks,Power Boost,Yes,10,148,150,19980.0,475,327
+593,2025-04-18,East,Assam Outlet,Tea,Black Tea,No,0,116,150,17400.0,873,757
+594,2025-06-14,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,10,195,170,29835.0,478,283
+595,2025-10-10,South,Bangalore Hub,Soft Drinks,Cola,No,0,27,60,1620.0,889,862
+596,2025-05-07,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,10,135,170,20655.0,421,286
+597,2025-01-17,West,Ahmedabad Shop,Tea,Green Tea,No,0,95,180,17100.0,680,585
+598,2025-12-23,North,Punjab Store,Energy Drinks,Energy Max,Yes,15,182,170,26299.0,778,596
+599,2025-10-14,South,Bangalore Hub,Tea,Green Tea,Yes,20,131,180,18864.0,825,694
+600,2025-01-11,East,Kolkata Retail,Soft Drinks,Cola,No,0,24,60,1440.0,888,864
+601,2025-03-03,North,Punjab Store,Coffee,Cold Coffee,No,0,28,170,4760.0,947,919
+602,2025-05-29,West,Mumbai Center,Energy Drinks,Power Boost,Yes,15,147,150,18742.5,723,576
+603,2025-08-02,South,Bangalore Hub,Juices,Orange Juice,No,0,86,120,10320.0,981,895
+604,2025-07-25,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,15,132,150,16830.0,459,327
+605,2025-12-27,North,Delhi Mart,Coffee,Cold Coffee,No,0,68,170,11560.0,961,893
+606,2025-08-16,West,Mumbai Center,Coffee,Instant Coffee,No,0,48,250,12000.0,992,944
+607,2025-03-03,North,Delhi Mart,Soft Drinks,Cola,Yes,15,150,60,7650.0,898,748
+608,2025-08-08,East,Kolkata Retail,Coffee,Instant Coffee,Yes,20,110,250,22000.0,692,582
+609,2025-07-22,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,69,55,3795.0,768,699
+610,2025-09-10,North,Punjab Store,Tea,Green Tea,Yes,15,96,180,14688.0,901,805
+611,2025-05-01,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,25,102,55,4207.5,448,346
+612,2025-12-31,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,61,55,3355.0,453,392
+613,2025-08-31,East,Assam Outlet,Energy Drinks,Power Boost,Yes,10,95,150,12825.0,818,723
+614,2025-10-21,East,Kolkata Retail,Tea,Black Tea,Yes,15,139,150,17722.5,896,757
+615,2025-08-27,South,Bangalore Hub,Coffee,Cold Coffee,Yes,20,96,170,13056.0,482,386
+616,2025-01-16,East,Assam Outlet,Tea,Black Tea,No,0,101,150,15150.0,634,533
+617,2025-10-10,West,Mumbai Center,Energy Drinks,Energy Max,Yes,15,136,170,19652.0,464,328
+618,2025-12-11,West,Ahmedabad Shop,Tea,Green Tea,No,0,109,180,19620.0,699,590
+619,2025-07-04,North,Punjab Store,Coffee,Instant Coffee,Yes,25,131,250,24562.5,618,487
+620,2025-04-24,North,Delhi Mart,Juices,Mango Juice,Yes,20,170,130,17680.0,474,304
+621,2025-03-06,South,Bangalore Hub,Juices,Apple Juice,Yes,25,117,110,9652.5,961,844
+622,2025-03-23,West,Mumbai Center,Coffee,Instant Coffee,Yes,10,103,250,23175.0,973,870
+623,2025-09-10,East,Assam Outlet,Coffee,Cold Coffee,Yes,15,132,170,19074.0,979,847
+624,2025-10-04,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,52,150,7800.0,816,764
+625,2025-04-12,North,Punjab Store,Soft Drinks,Cola,No,0,75,60,4500.0,887,812
+626,2025-03-25,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,20,136,170,18496.0,690,554
+627,2025-12-06,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,20,198,170,26928.0,854,656
+628,2025-12-23,North,Delhi Mart,Juices,Apple Juice,Yes,15,83,110,7760.5,905,822
+629,2025-12-19,West,Mumbai Center,Juices,Apple Juice,Yes,25,178,110,14685.0,953,775
+630,2025-01-09,West,Mumbai Center,Tea,Green Tea,Yes,15,92,180,14076.0,989,897
+631,2025-02-13,South,Chennai Market,Energy Drinks,Power Boost,Yes,10,88,150,11880.0,419,331
+632,2025-03-21,East,Assam Outlet,Tea,Green Tea,Yes,15,199,180,30447.0,875,676
+633,2025-09-03,East,Kolkata Retail,Juices,Orange Juice,No,0,31,120,3720.0,591,560
+634,2025-11-22,East,Assam Outlet,Tea,Green Tea,Yes,20,93,180,13392.0,537,444
+635,2025-09-29,West,Ahmedabad Shop,Tea,Black Tea,No,0,82,150,12300.0,918,836
+636,2025-02-17,East,Kolkata Retail,Coffee,Cold Coffee,Yes,15,151,170,21819.5,876,725
+637,2025-06-29,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,45,170,7650.0,526,481
+638,2025-01-27,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,20,138,170,18768.0,860,722
+639,2025-02-27,East,Kolkata Retail,Coffee,Instant Coffee,No,0,107,250,26750.0,666,559
+640,2025-04-23,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,80,170,13600.0,818,738
+641,2025-10-17,West,Mumbai Center,Juices,Mango Juice,No,0,30,130,3900.0,906,876
+642,2025-12-25,South,Bangalore Hub,Energy Drinks,Energy Max,No,0,64,170,10880.0,793,729
+643,2025-07-07,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,70,150,10500.0,762,692
+644,2025-12-10,East,Assam Outlet,Soft Drinks,Cola,Yes,25,98,60,4410.0,518,420
+645,2025-09-01,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,91,170,15470.0,462,371
+646,2025-03-22,North,Punjab Store,Energy Drinks,Energy Max,No,0,68,170,11560.0,592,524
+647,2025-05-26,South,Bangalore Hub,Tea,Black Tea,Yes,10,122,150,16470.0,465,343
+648,2025-01-31,South,Chennai Market,Tea,Green Tea,No,0,73,180,13140.0,773,700
+649,2025-06-27,North,Delhi Mart,Tea,Black Tea,No,0,97,150,14550.0,736,639
+650,2025-10-29,North,Punjab Store,Juices,Mango Juice,No,0,39,130,5070.0,793,754
+651,2025-01-31,East,Assam Outlet,Soft Drinks,Cola,No,0,56,60,3360.0,760,704
+652,2025-12-01,West,Mumbai Center,Energy Drinks,Power Boost,No,0,36,150,5400.0,426,390
+653,2025-12-13,South,Chennai Market,Soft Drinks,Cola,Yes,15,84,60,4284.0,513,429
+654,2025-10-05,South,Bangalore Hub,Juices,Mango Juice,No,0,115,130,14950.0,792,677
+655,2025-07-06,South,Bangalore Hub,Soft Drinks,Cola,No,0,78,60,4680.0,677,599
+656,2025-01-16,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,25,153,150,17212.5,718,565
+657,2025-06-03,East,Assam Outlet,Juices,Orange Juice,Yes,15,168,120,17136.0,953,785
+658,2025-04-14,South,Chennai Market,Tea,Black Tea,No,0,30,150,4500.0,838,808
+659,2025-09-27,West,Ahmedabad Shop,Tea,Black Tea,No,0,40,150,6000.0,543,503
+660,2025-05-11,East,Kolkata Retail,Juices,Apple Juice,No,0,20,110,2200.0,565,545
+661,2025-12-26,West,Mumbai Center,Energy Drinks,Energy Max,No,0,119,170,20230.0,899,780
+662,2025-09-08,East,Kolkata Retail,Soft Drinks,Cola,No,0,32,60,1920.0,856,824
+663,2025-09-25,North,Delhi Mart,Juices,Orange Juice,No,0,22,120,2640.0,494,472
+664,2025-02-04,East,Assam Outlet,Soft Drinks,Cola,Yes,20,115,60,5520.0,520,405
+665,2025-12-13,North,Punjab Store,Soft Drinks,Cola,No,0,79,60,4740.0,601,522
+666,2025-11-28,East,Assam Outlet,Coffee,Cold Coffee,No,0,56,170,9520.0,886,830
+667,2025-10-14,East,Kolkata Retail,Tea,Black Tea,No,0,42,150,6300.0,644,602
+668,2025-05-25,South,Bangalore Hub,Juices,Orange Juice,Yes,20,118,120,11328.0,575,457
+669,2025-04-14,West,Ahmedabad Shop,Tea,Black Tea,No,0,28,150,4200.0,682,654
+670,2025-05-04,South,Bangalore Hub,Juices,Apple Juice,No,0,55,110,6050.0,623,568
+671,2025-11-28,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,113,55,6215.0,405,292
+672,2025-11-09,East,Kolkata Retail,Soft Drinks,Cola,Yes,15,152,60,7752.0,704,552
+673,2025-09-25,North,Delhi Mart,Coffee,Cold Coffee,Yes,10,170,170,26010.0,952,782
+674,2025-03-04,North,Punjab Store,Tea,Green Tea,No,0,30,180,5400.0,711,681
+675,2025-12-07,East,Assam Outlet,Juices,Orange Juice,Yes,10,115,120,12420.0,692,577
+676,2025-02-26,East,Assam Outlet,Energy Drinks,Power Boost,Yes,20,108,150,12960.0,992,884
+677,2025-05-03,North,Delhi Mart,Tea,Black Tea,Yes,25,96,150,10800.0,611,515
+678,2025-12-27,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,109,150,16350.0,752,643
+679,2025-11-27,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,21,55,1155.0,843,822
+680,2025-06-15,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,32,55,1760.0,808,776
+681,2025-02-04,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,10,197,55,9751.5,690,493
+682,2025-02-12,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,105,170,17850.0,460,355
+683,2025-07-25,North,Punjab Store,Juices,Apple Juice,No,0,81,110,8910.0,415,334
+684,2025-08-12,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,70,170,11900.0,463,393
+685,2025-04-17,North,Punjab Store,Energy Drinks,Energy Max,No,0,42,170,7140.0,506,464
+686,2025-03-02,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,23,60,1380.0,615,592
+687,2025-09-12,South,Chennai Market,Soft Drinks,Cola,Yes,10,134,60,7236.0,710,576
+688,2025-10-22,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,43,170,7310.0,613,570
+689,2025-03-10,South,Chennai Market,Juices,Orange Juice,Yes,15,171,120,17442.0,784,613
+690,2025-03-25,South,Chennai Market,Juices,Orange Juice,No,0,70,120,8400.0,824,754
+691,2025-06-07,North,Delhi Mart,Tea,Green Tea,No,0,23,180,4140.0,570,547
+692,2025-11-11,North,Delhi Mart,Soft Drinks,Cola,No,0,34,60,2040.0,864,830
+693,2025-02-16,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,20,193,60,9264.0,904,711
+694,2025-01-26,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,23,250,5750.0,841,818
+695,2025-01-26,East,Assam Outlet,Soft Drinks,Cola,No,0,80,60,4800.0,614,534
+696,2025-02-14,East,Assam Outlet,Coffee,Instant Coffee,No,0,28,250,7000.0,783,755
+697,2025-01-09,South,Chennai Market,Coffee,Instant Coffee,No,0,59,250,14750.0,804,745
+698,2025-07-24,West,Mumbai Center,Coffee,Cold Coffee,Yes,10,113,170,17289.0,406,293
+699,2025-04-02,East,Kolkata Retail,Juices,Orange Juice,No,0,105,120,12600.0,742,637
+700,2025-04-03,South,Chennai Market,Energy Drinks,Energy Max,No,0,87,170,14790.0,527,440
+701,2025-03-10,East,Assam Outlet,Energy Drinks,Energy Max,No,0,106,170,18020.0,982,876
+702,2025-09-28,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,62,170,10540.0,707,645
+703,2025-09-16,South,Bangalore Hub,Tea,Green Tea,Yes,25,174,180,23490.0,990,816
+704,2025-01-07,West,Ahmedabad Shop,Juices,Orange Juice,No,0,93,120,11160.0,969,876
+705,2025-09-01,West,Mumbai Center,Tea,Black Tea,No,0,92,150,13800.0,580,488
+706,2025-04-13,South,Chennai Market,Tea,Green Tea,No,0,66,180,11880.0,855,789
+707,2025-06-03,East,Assam Outlet,Tea,Black Tea,Yes,25,181,150,20362.5,548,367
+708,2025-10-30,South,Chennai Market,Juices,Mango Juice,Yes,25,151,130,14722.5,419,268
+709,2025-07-31,North,Delhi Mart,Coffee,Cold Coffee,No,0,94,170,15980.0,661,567
+710,2025-01-15,West,Ahmedabad Shop,Tea,Green Tea,No,0,116,180,20880.0,792,676
+711,2025-12-03,West,Mumbai Center,Energy Drinks,Power Boost,Yes,10,89,150,12015.0,893,804
+712,2025-08-01,East,Assam Outlet,Energy Drinks,Energy Max,No,0,47,170,7990.0,915,868
+713,2025-10-26,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,25,120,55,4950.0,984,864
+714,2025-11-24,South,Chennai Market,Tea,Green Tea,No,0,76,180,13680.0,685,609
+715,2025-10-27,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,25,156,150,17550.0,619,463
+716,2025-08-19,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,29,55,1595.0,665,636
+717,2025-03-16,East,Kolkata Retail,Soft Drinks,Cola,Yes,10,87,60,4698.0,453,366
+718,2025-09-22,South,Bangalore Hub,Coffee,Instant Coffee,Yes,20,147,250,29400.0,701,554
+719,2025-11-16,East,Kolkata Retail,Tea,Green Tea,No,0,39,180,7020.0,891,852
+720,2025-08-11,East,Assam Outlet,Tea,Black Tea,No,0,73,150,10950.0,466,393
+721,2025-11-12,East,Assam Outlet,Tea,Green Tea,Yes,10,171,180,27702.0,667,496
+722,2025-09-03,North,Punjab Store,Tea,Green Tea,Yes,25,82,180,11070.0,681,599
+723,2025-02-22,East,Assam Outlet,Coffee,Cold Coffee,Yes,15,122,170,17629.0,900,778
+724,2025-06-07,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,25,180,55,7425.0,956,776
+725,2025-07-23,South,Chennai Market,Coffee,Instant Coffee,No,0,22,250,5500.0,903,881
+726,2025-03-09,North,Punjab Store,Coffee,Instant Coffee,No,0,52,250,13000.0,628,576
+727,2025-07-10,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,61,55,3355.0,802,741
+728,2025-11-11,North,Delhi Mart,Tea,Green Tea,Yes,25,145,180,19575.0,529,384
+729,2025-10-17,South,Bangalore Hub,Juices,Apple Juice,Yes,20,154,110,13552.0,421,267
+730,2025-11-01,South,Chennai Market,Tea,Green Tea,Yes,10,128,180,20736.0,658,530
+731,2025-12-29,North,Punjab Store,Coffee,Cold Coffee,No,0,22,170,3740.0,796,774
+732,2025-07-13,South,Chennai Market,Energy Drinks,Energy Max,Yes,20,181,170,24616.0,580,399
+733,2025-12-15,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,56,150,8400.0,573,517
+734,2025-11-07,North,Delhi Mart,Tea,Black Tea,Yes,20,141,150,16920.0,417,276
+735,2025-12-20,North,Punjab Store,Juices,Apple Juice,No,0,57,110,6270.0,407,350
+736,2025-03-15,East,Assam Outlet,Energy Drinks,Energy Max,Yes,25,167,170,21292.5,563,396
+737,2025-06-24,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,39,170,6630.0,895,856
+738,2025-03-16,West,Mumbai Center,Soft Drinks,Cola,No,0,100,60,6000.0,754,654
+739,2025-02-05,North,Punjab Store,Coffee,Cold Coffee,Yes,25,134,170,17085.0,510,376
+740,2025-05-16,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,87,170,14790.0,596,509
+741,2025-07-20,South,Chennai Market,Coffee,Instant Coffee,Yes,15,154,250,32725.0,769,615
+742,2025-12-31,East,Kolkata Retail,Tea,Green Tea,No,0,30,180,5400.0,792,762
+743,2025-08-06,East,Assam Outlet,Energy Drinks,Power Boost,No,0,40,150,6000.0,939,899
+744,2025-09-23,North,Punjab Store,Coffee,Instant Coffee,No,0,49,250,12250.0,990,941
+745,2025-10-07,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,20,80,55,3520.0,959,879
+746,2025-10-08,North,Delhi Mart,Soft Drinks,Cola,Yes,15,141,60,7191.0,490,349
+747,2025-01-16,East,Kolkata Retail,Juices,Apple Juice,No,0,86,110,9460.0,637,551
+748,2025-11-18,North,Punjab Store,Coffee,Instant Coffee,No,0,75,250,18750.0,992,917
+749,2025-11-02,West,Ahmedabad Shop,Juices,Mango Juice,No,0,74,130,9620.0,468,394
+750,2025-04-24,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,20,89,150,10680.0,709,620
+751,2025-01-15,South,Chennai Market,Tea,Black Tea,No,0,37,150,5550.0,931,894
+752,2025-01-06,North,Delhi Mart,Coffee,Instant Coffee,Yes,10,188,250,42300.0,852,664
+753,2025-08-10,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,15,149,55,6965.75,512,363
+754,2025-01-11,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,10,89,170,13617.0,847,758
+755,2025-11-20,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,20,194,55,8536.0,552,358
+756,2025-01-14,East,Kolkata Retail,Tea,Green Tea,Yes,10,81,180,13122.0,660,579
+757,2025-05-20,West,Mumbai Center,Juices,Apple Juice,No,0,105,110,11550.0,849,744
+758,2025-05-28,North,Punjab Store,Energy Drinks,Energy Max,No,0,105,170,17850.0,476,371
+759,2025-02-22,East,Kolkata Retail,Juices,Apple Juice,No,0,63,110,6930.0,878,815
+760,2025-04-20,East,Assam Outlet,Coffee,Cold Coffee,No,0,80,170,13600.0,813,733
+761,2025-11-09,South,Bangalore Hub,Juices,Mango Juice,Yes,10,166,130,19422.0,810,644
+762,2025-03-10,North,Punjab Store,Juices,Apple Juice,No,0,83,110,9130.0,853,770
+763,2025-01-26,South,Bangalore Hub,Coffee,Instant Coffee,No,0,64,250,16000.0,589,525
+764,2025-08-19,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,99,55,5445.0,632,533
+765,2025-05-06,South,Bangalore Hub,Juices,Apple Juice,Yes,10,185,110,18315.0,445,260
+766,2025-02-04,North,Delhi Mart,Juices,Orange Juice,No,0,56,120,6720.0,871,815
+767,2025-07-19,East,Assam Outlet,Soft Drinks,Cola,No,0,87,60,5220.0,608,521
+768,2025-09-21,East,Kolkata Retail,Tea,Green Tea,No,0,76,180,13680.0,630,554
+769,2025-06-19,East,Assam Outlet,Coffee,Instant Coffee,Yes,20,127,250,25400.0,476,349
+770,2025-03-16,South,Chennai Market,Soft Drinks,Cola,Yes,15,125,60,6375.0,885,760
+771,2025-06-19,North,Punjab Store,Juices,Orange Juice,No,0,66,120,7920.0,904,838
+772,2025-11-19,East,Assam Outlet,Juices,Apple Juice,Yes,20,88,110,7744.0,415,327
+773,2025-09-11,North,Punjab Store,Juices,Apple Juice,No,0,87,110,9570.0,760,673
+774,2025-12-13,North,Delhi Mart,Energy Drinks,Power Boost,No,0,48,150,7200.0,892,844
+775,2025-06-15,East,Kolkata Retail,Juices,Apple Juice,No,0,33,110,3630.0,622,589
+776,2025-11-04,North,Delhi Mart,Tea,Black Tea,No,0,72,150,10800.0,841,769
+777,2025-10-04,West,Ahmedabad Shop,Juices,Mango Juice,Yes,20,130,130,13520.0,927,797
+778,2025-12-02,East,Assam Outlet,Juices,Mango Juice,No,0,51,130,6630.0,624,573
+779,2025-08-14,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,20,121,150,14520.0,416,295
+780,2025-05-01,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,15,128,170,18496.0,880,752
+781,2025-04-25,East,Assam Outlet,Tea,Black Tea,Yes,10,156,150,21060.0,430,274
+782,2025-03-27,North,Delhi Mart,Tea,Green Tea,Yes,10,94,180,15228.0,972,878
+783,2025-10-27,East,Kolkata Retail,Juices,Mango Juice,No,0,37,130,4810.0,889,852
+784,2025-09-01,South,Chennai Market,Coffee,Instant Coffee,Yes,15,109,250,23162.5,739,630
+785,2025-05-04,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,10,106,55,5247.0,588,482
+786,2025-01-15,West,Mumbai Center,Coffee,Cold Coffee,No,0,82,170,13940.0,875,793
+787,2025-07-01,East,Kolkata Retail,Juices,Mango Juice,Yes,25,133,130,12967.5,891,758
+788,2025-12-16,North,Delhi Mart,Energy Drinks,Energy Max,Yes,25,124,170,15810.0,808,684
+789,2025-07-08,South,Chennai Market,Tea,Black Tea,Yes,10,101,150,13635.0,665,564
+790,2025-10-23,West,Mumbai Center,Energy Drinks,Power Boost,No,0,46,150,6900.0,722,676
+791,2025-08-03,South,Bangalore Hub,Juices,Mango Juice,Yes,10,107,130,12519.0,442,335
+792,2025-03-19,East,Kolkata Retail,Juices,Orange Juice,No,0,108,120,12960.0,670,562
+793,2025-10-24,North,Delhi Mart,Energy Drinks,Energy Max,Yes,25,114,170,14535.0,701,587
+794,2025-11-16,North,Punjab Store,Coffee,Cold Coffee,No,0,88,170,14960.0,576,488
+795,2025-08-31,South,Bangalore Hub,Coffee,Cold Coffee,Yes,20,139,170,18904.0,474,335
+796,2025-03-28,West,Mumbai Center,Juices,Mango Juice,No,0,49,130,6370.0,418,369
+797,2025-06-01,South,Chennai Market,Tea,Black Tea,No,0,85,150,12750.0,803,718
+798,2025-11-09,South,Bangalore Hub,Juices,Mango Juice,No,0,49,130,6370.0,606,557
+799,2025-07-23,North,Punjab Store,Energy Drinks,Energy Max,No,0,41,170,6970.0,608,567
+800,2025-04-18,North,Punjab Store,Energy Drinks,Power Boost,No,0,55,150,8250.0,778,723
+801,2025-05-11,East,Kolkata Retail,Juices,Orange Juice,Yes,20,164,120,15744.0,482,318
+802,2025-07-13,West,Mumbai Center,Soft Drinks,Cola,No,0,31,60,1860.0,759,728
+803,2025-12-10,West,Ahmedabad Shop,Juices,Orange Juice,No,0,82,120,9840.0,516,434
+804,2025-12-27,East,Kolkata Retail,Juices,Apple Juice,Yes,15,144,110,13464.0,755,611
+805,2025-03-13,North,Punjab Store,Energy Drinks,Energy Max,Yes,25,193,170,24607.5,586,393
+806,2025-07-06,North,Delhi Mart,Coffee,Cold Coffee,Yes,20,181,170,24616.0,632,451
+807,2025-06-08,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,58,55,3190.0,548,490
+808,2025-02-03,West,Ahmedabad Shop,Juices,Apple Juice,No,0,83,110,9130.0,485,402
+809,2025-07-19,East,Assam Outlet,Energy Drinks,Energy Max,No,0,25,170,4250.0,715,690
+810,2025-08-29,South,Chennai Market,Coffee,Instant Coffee,Yes,25,147,250,27562.5,448,301
+811,2025-09-13,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,25,97,55,4001.25,748,651
+812,2025-04-12,West,Mumbai Center,Juices,Orange Juice,Yes,10,162,120,17496.0,478,316
+813,2025-05-15,East,Assam Outlet,Energy Drinks,Energy Max,Yes,15,85,170,12282.5,688,603
+814,2025-08-30,West,Mumbai Center,Juices,Orange Juice,No,0,65,120,7800.0,685,620
+815,2025-04-13,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,25,87,170,11092.5,602,515
+816,2025-06-16,North,Delhi Mart,Energy Drinks,Energy Max,No,0,44,170,7480.0,837,793
+817,2025-03-22,North,Punjab Store,Energy Drinks,Energy Max,Yes,20,184,170,25024.0,716,532
+818,2025-11-03,South,Bangalore Hub,Coffee,Cold Coffee,Yes,25,162,170,20655.0,911,749
+819,2025-05-03,East,Assam Outlet,Juices,Mango Juice,Yes,15,165,130,18232.5,926,761
+820,2025-12-07,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,15,101,250,21462.5,676,575
+821,2025-11-19,East,Assam Outlet,Coffee,Instant Coffee,No,0,112,250,28000.0,672,560
+822,2025-02-05,West,Ahmedabad Shop,Tea,Black Tea,No,0,26,150,3900.0,852,826
+823,2025-05-25,North,Delhi Mart,Coffee,Instant Coffee,Yes,25,135,250,25312.5,641,506
+824,2025-06-12,North,Delhi Mart,Coffee,Instant Coffee,Yes,25,161,250,30187.5,781,620
+825,2025-10-05,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,49,55,2695.0,481,432
+826,2025-01-29,North,Punjab Store,Energy Drinks,Power Boost,Yes,10,180,150,24300.0,741,561
+827,2025-12-09,South,Bangalore Hub,Tea,Green Tea,No,0,43,180,7740.0,971,928
+828,2025-04-22,North,Delhi Mart,Soft Drinks,Cola,Yes,15,189,60,9639.0,722,533
+829,2025-09-04,North,Delhi Mart,Tea,Green Tea,No,0,36,180,6480.0,903,867
+830,2025-08-14,West,Mumbai Center,Juices,Mango Juice,Yes,15,126,130,13923.0,708,582
+831,2025-04-11,South,Chennai Market,Tea,Black Tea,No,0,54,150,8100.0,887,833
+832,2025-06-26,West,Ahmedabad Shop,Tea,Black Tea,No,0,70,150,10500.0,741,671
+833,2025-01-10,South,Bangalore Hub,Tea,Black Tea,Yes,10,197,150,26595.0,870,673
+834,2025-06-15,South,Chennai Market,Juices,Apple Juice,Yes,20,142,110,12496.0,835,693
+835,2025-04-07,North,Delhi Mart,Tea,Green Tea,No,0,39,180,7020.0,797,758
+836,2025-10-28,South,Bangalore Hub,Juices,Mango Juice,No,0,33,130,4290.0,746,713
+837,2025-06-16,East,Kolkata Retail,Tea,Green Tea,No,0,66,180,11880.0,729,663
+838,2025-04-26,West,Mumbai Center,Tea,Green Tea,Yes,25,86,180,11610.0,726,640
+839,2025-02-16,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,123,55,5750.25,621,498
+840,2025-03-02,West,Ahmedabad Shop,Tea,Black Tea,No,0,83,150,12450.0,768,685
+841,2025-02-03,West,Ahmedabad Shop,Juices,Mango Juice,Yes,15,193,130,21326.5,513,320
+842,2025-07-18,West,Mumbai Center,Soft Drinks,Cola,No,0,56,60,3360.0,791,735
+843,2025-08-25,North,Delhi Mart,Tea,Green Tea,Yes,15,120,180,18360.0,495,375
+844,2025-06-20,West,Ahmedabad Shop,Tea,Green Tea,No,0,84,180,15120.0,587,503
+845,2025-09-19,North,Punjab Store,Juices,Mango Juice,Yes,15,196,130,21658.0,554,358
+846,2025-06-08,West,Mumbai Center,Coffee,Cold Coffee,Yes,10,155,170,23715.0,893,738
+847,2025-02-06,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,20,195,150,23400.0,920,725
+848,2025-10-02,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,10,124,170,18972.0,599,475
+849,2025-12-24,North,Punjab Store,Tea,Black Tea,Yes,10,156,150,21060.0,858,702
+850,2025-06-14,South,Bangalore Hub,Juices,Orange Juice,No,0,102,120,12240.0,586,484
+851,2025-05-25,South,Bangalore Hub,Juices,Mango Juice,Yes,15,144,130,15912.0,561,417
+852,2025-02-28,East,Kolkata Retail,Soft Drinks,Cola,No,0,50,60,3000.0,893,843
+853,2025-07-16,North,Delhi Mart,Tea,Black Tea,No,0,21,150,3150.0,940,919
+854,2025-09-26,North,Delhi Mart,Coffee,Instant Coffee,Yes,25,175,250,32812.5,953,778
+855,2025-10-01,East,Kolkata Retail,Juices,Mango Juice,No,0,41,130,5330.0,857,816
+856,2025-02-19,South,Chennai Market,Energy Drinks,Power Boost,No,0,110,150,16500.0,762,652
+857,2025-04-03,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,15,156,55,7293.0,415,259
+858,2025-01-18,North,Delhi Mart,Tea,Black Tea,Yes,10,129,150,17415.0,562,433
+859,2025-04-04,South,Bangalore Hub,Coffee,Instant Coffee,No,0,28,250,7000.0,611,583
+860,2025-12-11,West,Mumbai Center,Energy Drinks,Energy Max,Yes,10,130,170,19890.0,428,298
+861,2025-10-30,West,Mumbai Center,Juices,Orange Juice,Yes,20,181,120,17376.0,783,602
+862,2025-09-14,West,Ahmedabad Shop,Tea,Green Tea,No,0,118,180,21240.0,636,518
+863,2025-11-26,South,Chennai Market,Soft Drinks,Cola,No,0,81,60,4860.0,709,628
+864,2025-04-05,East,Kolkata Retail,Energy Drinks,Power Boost,No,0,81,150,12150.0,947,866
+865,2025-11-27,North,Delhi Mart,Energy Drinks,Energy Max,No,0,25,170,4250.0,608,583
+866,2025-02-12,North,Delhi Mart,Coffee,Cold Coffee,No,0,109,170,18530.0,567,458
+867,2025-07-18,South,Chennai Market,Tea,Black Tea,No,0,45,150,6750.0,643,598
+868,2025-09-01,North,Delhi Mart,Juices,Apple Juice,Yes,25,145,110,11962.5,549,404
+869,2025-06-06,West,Mumbai Center,Coffee,Instant Coffee,Yes,20,84,250,16800.0,765,681
+870,2025-06-15,North,Delhi Mart,Soft Drinks,Cola,No,0,101,60,6060.0,713,612
+871,2025-10-27,South,Chennai Market,Juices,Apple Juice,Yes,20,194,110,17072.0,864,670
+872,2025-10-04,East,Kolkata Retail,Tea,Black Tea,Yes,15,122,150,15555.0,968,846
+873,2025-09-10,West,Mumbai Center,Juices,Apple Juice,No,0,60,110,6600.0,897,837
+874,2025-05-13,North,Punjab Store,Coffee,Cold Coffee,No,0,42,170,7140.0,775,733
+875,2025-04-06,North,Delhi Mart,Juices,Mango Juice,No,0,63,130,8190.0,417,354
+876,2025-08-05,West,Ahmedabad Shop,Juices,Mango Juice,Yes,15,87,130,9613.5,797,710
+877,2025-04-08,East,Assam Outlet,Tea,Green Tea,Yes,20,85,180,12240.0,908,823
+878,2025-11-17,North,Punjab Store,Soft Drinks,Cola,No,0,65,60,3900.0,870,805
+879,2025-01-11,West,Mumbai Center,Soft Drinks,Cola,No,0,60,60,3600.0,938,878
+880,2025-12-27,South,Chennai Market,Soft Drinks,Cola,Yes,10,124,60,6696.0,810,686
+881,2025-03-20,East,Assam Outlet,Coffee,Cold Coffee,No,0,25,170,4250.0,573,548
+882,2025-04-21,North,Delhi Mart,Energy Drinks,Power Boost,No,0,69,150,10350.0,659,590
+883,2025-02-10,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,25,126,55,5197.5,670,544
+884,2025-09-10,North,Delhi Mart,Coffee,Instant Coffee,No,0,89,250,22250.0,576,487
+885,2025-06-15,South,Bangalore Hub,Coffee,Instant Coffee,Yes,20,143,250,28600.0,799,656
+886,2025-12-27,East,Assam Outlet,Tea,Green Tea,No,0,57,180,10260.0,830,773
+887,2025-09-03,South,Bangalore Hub,Coffee,Instant Coffee,Yes,25,120,250,22500.0,761,641
+888,2025-01-15,West,Mumbai Center,Juices,Mango Juice,No,0,80,130,10400.0,965,885
+889,2025-06-21,North,Delhi Mart,Juices,Mango Juice,No,0,69,130,8970.0,997,928
+890,2025-04-10,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,27,170,4590.0,841,814
+891,2025-12-31,South,Bangalore Hub,Coffee,Cold Coffee,Yes,20,165,170,22440.0,659,494
+892,2025-05-29,South,Chennai Market,Juices,Orange Juice,Yes,15,145,120,14790.0,627,482
+893,2025-02-24,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,94,250,23500.0,879,785
+894,2025-08-22,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,15,195,170,28177.5,774,579
+895,2025-05-16,North,Punjab Store,Juices,Apple Juice,No,0,77,110,8470.0,554,477
+896,2025-04-13,South,Chennai Market,Coffee,Instant Coffee,Yes,20,119,250,23800.0,753,634
+897,2025-10-15,North,Punjab Store,Tea,Green Tea,Yes,15,160,180,24480.0,617,457
+898,2025-05-23,West,Ahmedabad Shop,Tea,Green Tea,No,0,68,180,12240.0,877,809
+899,2025-10-02,North,Delhi Mart,Coffee,Instant Coffee,No,0,107,250,26750.0,783,676
+900,2025-01-02,North,Delhi Mart,Tea,Black Tea,Yes,25,114,150,12825.0,667,553
+901,2025-10-04,East,Assam Outlet,Tea,Black Tea,Yes,15,89,150,11347.5,708,619
+902,2025-08-24,West,Ahmedabad Shop,Tea,Green Tea,Yes,10,111,180,17982.0,763,652
+903,2025-07-29,East,Assam Outlet,Energy Drinks,Energy Max,Yes,15,84,170,12138.0,406,322
+904,2025-05-31,South,Bangalore Hub,Tea,Green Tea,Yes,10,158,180,25596.0,855,697
+905,2025-12-16,North,Delhi Mart,Tea,Green Tea,Yes,25,120,180,16200.0,843,723
+906,2025-02-26,West,Mumbai Center,Juices,Mango Juice,No,0,120,130,15600.0,594,474
+907,2025-02-28,North,Delhi Mart,Coffee,Cold Coffee,No,0,75,170,12750.0,475,400
+908,2025-07-30,East,Kolkata Retail,Juices,Apple Juice,No,0,92,110,10120.0,552,460
+909,2025-02-12,North,Punjab Store,Coffee,Instant Coffee,Yes,20,137,250,27400.0,580,443
+910,2025-07-03,North,Punjab Store,Juices,Mango Juice,Yes,15,190,130,20995.0,498,308
+911,2025-04-01,East,Kolkata Retail,Tea,Green Tea,Yes,10,116,180,18792.0,670,554
+912,2025-06-23,South,Bangalore Hub,Soft Drinks,Cola,Yes,10,108,60,5832.0,665,557
+913,2025-05-05,South,Chennai Market,Juices,Apple Juice,No,0,112,110,12320.0,534,422
+914,2025-04-12,South,Chennai Market,Energy Drinks,Energy Max,Yes,20,173,170,23528.0,889,716
+915,2025-12-07,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,10,181,150,24435.0,651,470
+916,2025-05-31,South,Bangalore Hub,Juices,Apple Juice,Yes,15,105,110,9817.5,907,802
+917,2025-02-19,West,Mumbai Center,Energy Drinks,Power Boost,Yes,15,186,150,23715.0,606,420
+918,2025-08-12,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,15,101,55,4721.75,960,859
+919,2025-10-13,North,Delhi Mart,Energy Drinks,Power Boost,Yes,10,148,150,19980.0,437,289
+920,2025-01-03,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,93,55,5115.0,516,423
+921,2025-05-09,East,Assam Outlet,Energy Drinks,Power Boost,Yes,15,121,150,15427.5,955,834
+922,2025-01-14,North,Punjab Store,Energy Drinks,Energy Max,No,0,54,170,9180.0,545,491
+923,2025-11-07,West,Mumbai Center,Energy Drinks,Energy Max,Yes,10,143,170,21879.0,508,365
+924,2025-08-23,West,Mumbai Center,Tea,Green Tea,No,0,102,180,18360.0,433,331
+925,2025-05-02,East,Kolkata Retail,Juices,Orange Juice,Yes,10,98,120,10584.0,432,334
+926,2025-03-31,East,Assam Outlet,Juices,Orange Juice,Yes,15,159,120,16218.0,571,412
+927,2025-12-19,North,Delhi Mart,Tea,Black Tea,No,0,62,150,9300.0,988,926
+928,2025-05-05,East,Kolkata Retail,Soft Drinks,Cola,No,0,90,60,5400.0,817,727
+929,2025-11-27,East,Assam Outlet,Tea,Green Tea,No,0,113,180,20340.0,566,453
+930,2025-06-02,West,Mumbai Center,Coffee,Cold Coffee,No,0,36,170,6120.0,883,847
+931,2025-03-30,South,Chennai Market,Juices,Orange Juice,No,0,21,120,2520.0,708,687
+932,2025-02-28,South,Chennai Market,Coffee,Cold Coffee,Yes,10,155,170,23715.0,599,444
+933,2025-03-28,South,Chennai Market,Juices,Mango Juice,No,0,56,130,7280.0,989,933
+934,2025-05-22,West,Mumbai Center,Coffee,Cold Coffee,No,0,28,170,4760.0,495,467
+935,2025-04-28,North,Delhi Mart,Energy Drinks,Energy Max,Yes,25,189,170,24097.5,756,567
+936,2025-09-13,South,Bangalore Hub,Juices,Apple Juice,Yes,25,166,110,13695.0,631,465
+937,2025-04-16,West,Mumbai Center,Juices,Mango Juice,No,0,96,130,12480.0,867,771
+938,2025-04-22,West,Ahmedabad Shop,Tea,Black Tea,Yes,25,94,150,10575.0,562,468
+939,2025-10-15,South,Chennai Market,Coffee,Instant Coffee,No,0,71,250,17750.0,833,762
+940,2025-02-15,South,Chennai Market,Energy Drinks,Power Boost,No,0,49,150,7350.0,729,680
+941,2025-05-24,South,Bangalore Hub,Juices,Orange Juice,Yes,20,147,120,14112.0,732,585
+942,2025-01-16,East,Assam Outlet,Soft Drinks,Cola,Yes,20,134,60,6432.0,516,382
+943,2025-09-26,East,Assam Outlet,Soft Drinks,Cola,No,0,58,60,3480.0,666,608
+944,2025-08-23,West,Mumbai Center,Soft Drinks,Cola,No,0,66,60,3960.0,968,902
+945,2025-12-07,North,Punjab Store,Energy Drinks,Energy Max,Yes,10,93,170,14229.0,618,525
+946,2025-07-31,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,58,55,3190.0,890,832
+947,2025-03-31,South,Chennai Market,Soft Drinks,Cola,Yes,20,147,60,7056.0,686,539
+948,2025-07-30,North,Delhi Mart,Juices,Orange Juice,No,0,35,120,4200.0,947,912
+949,2025-03-13,North,Punjab Store,Coffee,Cold Coffee,No,0,39,170,6630.0,594,555
+950,2025-05-06,North,Punjab Store,Coffee,Instant Coffee,No,0,42,250,10500.0,725,683
+951,2025-01-23,East,Assam Outlet,Soft Drinks,Cola,No,0,114,60,6840.0,823,709
+952,2025-02-16,North,Delhi Mart,Juices,Mango Juice,No,0,83,130,10790.0,452,369
+953,2025-07-17,East,Kolkata Retail,Tea,Black Tea,Yes,20,155,150,18600.0,434,279
+954,2025-12-04,South,Bangalore Hub,Juices,Orange Juice,No,0,65,120,7800.0,811,746
+955,2025-09-15,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,15,139,170,20085.5,606,467
+956,2025-05-17,South,Chennai Market,Coffee,Instant Coffee,Yes,25,132,250,24750.0,856,724
+957,2025-01-21,West,Mumbai Center,Energy Drinks,Power Boost,No,0,111,150,16650.0,429,318
+958,2025-04-04,North,Delhi Mart,Tea,Black Tea,Yes,15,153,150,19507.5,699,546
+959,2025-11-04,North,Punjab Store,Tea,Green Tea,Yes,15,153,180,23409.0,710,557
+960,2025-04-11,West,Mumbai Center,Juices,Mango Juice,Yes,20,176,130,18304.0,591,415
+961,2025-12-20,West,Mumbai Center,Coffee,Cold Coffee,No,0,49,170,8330.0,583,534
+962,2025-02-14,West,Mumbai Center,Energy Drinks,Energy Max,No,0,71,170,12070.0,865,794
+963,2025-01-31,South,Chennai Market,Energy Drinks,Energy Max,Yes,20,108,170,14688.0,661,553
+964,2025-04-26,North,Delhi Mart,Tea,Black Tea,No,0,108,150,16200.0,420,312
+965,2025-06-20,South,Chennai Market,Soft Drinks,Cola,No,0,107,60,6420.0,417,310
+966,2025-11-17,East,Kolkata Retail,Juices,Apple Juice,Yes,15,144,110,13464.0,880,736
+967,2025-07-28,East,Kolkata Retail,Tea,Black Tea,No,0,33,150,4950.0,816,783
+968,2025-01-26,West,Mumbai Center,Soft Drinks,Cola,Yes,25,156,60,7020.0,943,787
+969,2025-12-22,East,Assam Outlet,Coffee,Cold Coffee,No,0,106,170,18020.0,542,436
+970,2025-12-07,West,Mumbai Center,Energy Drinks,Power Boost,No,0,46,150,6900.0,414,368
+971,2025-06-23,South,Chennai Market,Coffee,Instant Coffee,No,0,77,250,19250.0,678,601
+972,2025-07-31,South,Chennai Market,Tea,Black Tea,No,0,111,150,16650.0,597,486
+973,2025-12-18,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,21,55,1155.0,436,415
+974,2025-02-15,East,Assam Outlet,Coffee,Instant Coffee,No,0,66,250,16500.0,547,481
+975,2025-11-15,South,Chennai Market,Juices,Orange Juice,Yes,15,132,120,13464.0,981,849
+976,2025-01-15,West,Ahmedabad Shop,Juices,Orange Juice,No,0,104,120,12480.0,670,566
+977,2025-06-20,South,Bangalore Hub,Coffee,Cold Coffee,Yes,20,170,170,23120.0,873,703
+978,2025-11-10,West,Ahmedabad Shop,Tea,Black Tea,Yes,25,100,150,11250.0,909,809
+979,2025-05-13,North,Punjab Store,Juices,Apple Juice,No,0,103,110,11330.0,744,641
+980,2025-07-09,East,Assam Outlet,Coffee,Cold Coffee,No,0,85,170,14450.0,661,576
+981,2025-01-03,East,Kolkata Retail,Tea,Green Tea,Yes,20,89,180,12816.0,436,347
+982,2025-12-29,North,Punjab Store,Coffee,Cold Coffee,Yes,25,141,170,17977.5,516,375
+983,2025-02-17,North,Delhi Mart,Energy Drinks,Power Boost,Yes,10,141,150,19035.0,799,658
+984,2025-09-09,East,Assam Outlet,Juices,Apple Juice,Yes,10,94,110,9306.0,549,455
+985,2025-12-13,West,Mumbai Center,Coffee,Instant Coffee,Yes,20,119,250,23800.0,850,731
+986,2025-01-26,East,Kolkata Retail,Juices,Apple Juice,Yes,20,152,110,13376.0,596,444
+987,2025-12-23,East,Assam Outlet,Energy Drinks,Energy Max,Yes,20,82,170,11152.0,488,406
+988,2025-02-10,North,Delhi Mart,Tea,Black Tea,No,0,114,150,17100.0,491,377
+989,2025-09-18,South,Bangalore Hub,Tea,Black Tea,No,0,64,150,9600.0,900,836
+990,2025-11-18,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,60,55,3300.0,462,402
+991,2025-08-11,East,Kolkata Retail,Juices,Apple Juice,Yes,25,124,110,10230.0,851,727
+992,2025-04-16,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,196,55,9163.0,475,279
+993,2025-10-13,North,Punjab Store,Juices,Mango Juice,No,0,43,130,5590.0,853,810
+994,2025-03-16,North,Punjab Store,Energy Drinks,Power Boost,Yes,25,160,150,18000.0,459,299
+995,2025-10-19,East,Assam Outlet,Tea,Green Tea,Yes,10,188,180,30456.0,494,306
+996,2025-11-11,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,94,55,5170.0,816,722
+997,2025-02-11,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,10,97,55,4801.5,836,739
+998,2025-06-08,East,Kolkata Retail,Coffee,Instant Coffee,Yes,15,128,250,27200.0,530,402
+999,2025-12-17,East,Assam Outlet,Tea,Green Tea,No,0,56,180,10080.0,857,801
+1000,2025-04-04,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,20,183,55,8052.0,481,298
+1001,2025-09-23,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,25,184,55,7590.0,775,591
+1002,2025-08-13,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,25,106,170,13515.0,719,613
+1003,2025-08-27,North,Punjab Store,Tea,Green Tea,Yes,10,94,180,15228.0,820,726
+1004,2025-12-20,West,Mumbai Center,Juices,Mango Juice,Yes,15,95,130,10497.5,800,705
+1005,2025-01-10,West,Mumbai Center,Tea,Black Tea,No,0,34,150,5100.0,461,427
+1006,2025-03-26,South,Bangalore Hub,Tea,Black Tea,Yes,20,117,150,14040.0,472,355
+1007,2025-10-09,East,Assam Outlet,Juices,Orange Juice,Yes,25,183,120,16470.0,603,420
+1008,2025-10-11,East,Kolkata Retail,Tea,Black Tea,Yes,25,169,150,19012.5,822,653
+1009,2025-05-03,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,96,55,5280.0,493,397
+1010,2025-06-12,North,Delhi Mart,Coffee,Cold Coffee,Yes,15,95,170,13727.5,888,793
+1011,2025-08-26,North,Punjab Store,Juices,Orange Juice,Yes,15,109,120,11118.0,410,301
+1012,2025-06-20,North,Delhi Mart,Tea,Green Tea,Yes,10,145,180,23490.0,748,603
+1013,2025-07-28,North,Punjab Store,Juices,Apple Juice,Yes,20,198,110,17424.0,810,612
+1014,2025-12-08,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,20,85,150,10200.0,827,742
+1015,2025-05-23,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,20,177,150,21240.0,699,522
+1016,2025-09-25,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,20,100,55,4400.0,609,509
+1017,2025-08-21,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,10,171,170,26163.0,649,478
+1018,2025-11-30,North,Punjab Store,Coffee,Instant Coffee,Yes,15,168,250,35700.0,907,739
+1019,2025-04-20,East,Assam Outlet,Juices,Mango Juice,No,0,39,130,5070.0,929,890
+1020,2025-05-04,East,Assam Outlet,Juices,Mango Juice,No,0,38,130,4940.0,770,732
+1021,2025-02-12,North,Punjab Store,Juices,Apple Juice,No,0,34,110,3740.0,744,710
+1022,2025-11-07,East,Kolkata Retail,Tea,Green Tea,No,0,65,180,11700.0,555,490
+1023,2025-02-15,East,Kolkata Retail,Juices,Apple Juice,No,0,101,110,11110.0,514,413
+1024,2025-05-01,North,Delhi Mart,Tea,Green Tea,No,0,84,180,15120.0,572,488
+1025,2025-08-16,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,21,55,1155.0,440,419
+1026,2025-05-05,East,Assam Outlet,Coffee,Instant Coffee,No,0,30,250,7500.0,606,576
+1027,2025-08-29,South,Chennai Market,Coffee,Cold Coffee,Yes,25,95,170,12112.5,835,740
+1028,2025-06-13,West,Mumbai Center,Juices,Mango Juice,Yes,15,166,130,18343.0,472,306
+1029,2025-10-10,North,Delhi Mart,Soft Drinks,Cola,No,0,62,60,3720.0,692,630
+1030,2025-01-14,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,25,104,170,13260.0,796,692
+1031,2025-03-07,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,34,60,2040.0,822,788
+1032,2025-06-14,East,Kolkata Retail,Soft Drinks,Cola,No,0,72,60,4320.0,977,905
+1033,2025-01-28,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,10,196,250,44100.0,513,317
+1034,2025-12-21,East,Assam Outlet,Coffee,Instant Coffee,No,0,85,250,21250.0,924,839
+1035,2025-03-01,West,Mumbai Center,Energy Drinks,Energy Max,No,0,73,170,12410.0,967,894
+1036,2025-06-04,North,Punjab Store,Juices,Apple Juice,No,0,118,110,12980.0,982,864
+1037,2025-08-25,East,Kolkata Retail,Tea,Black Tea,No,0,76,150,11400.0,621,545
+1038,2025-07-20,South,Chennai Market,Tea,Green Tea,No,0,67,180,12060.0,542,475
+1039,2025-11-04,North,Punjab Store,Juices,Apple Juice,No,0,87,110,9570.0,941,854
+1040,2025-02-12,West,Ahmedabad Shop,Juices,Orange Juice,No,0,44,120,5280.0,765,721
+1041,2025-09-19,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,111,55,6105.0,563,452
+1042,2025-06-09,East,Kolkata Retail,Coffee,Instant Coffee,Yes,15,103,250,21887.5,953,850
+1043,2025-08-21,West,Mumbai Center,Energy Drinks,Power Boost,Yes,10,156,150,21060.0,997,841
+1044,2025-11-08,West,Mumbai Center,Juices,Orange Juice,Yes,25,180,120,16200.0,508,328
+1045,2025-12-29,West,Ahmedabad Shop,Juices,Apple Juice,Yes,15,158,110,14773.0,854,696
+1046,2025-02-10,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,15,140,55,6545.0,699,559
+1047,2025-05-02,West,Mumbai Center,Energy Drinks,Power Boost,No,0,59,150,8850.0,617,558
+1048,2025-03-30,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,115,55,6325.0,484,369
+1049,2025-03-07,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,47,170,7990.0,483,436
+1050,2025-09-05,South,Bangalore Hub,Coffee,Instant Coffee,No,0,48,250,12000.0,936,888
+1051,2025-09-15,North,Delhi Mart,Coffee,Cold Coffee,No,0,114,170,19380.0,703,589
+1052,2025-12-11,West,Ahmedabad Shop,Tea,Black Tea,Yes,25,173,150,19462.5,713,540
+1053,2025-07-17,West,Mumbai Center,Tea,Black Tea,No,0,50,150,7500.0,458,408
+1054,2025-09-09,East,Kolkata Retail,Tea,Black Tea,No,0,105,150,15750.0,589,484
+1055,2025-09-30,West,Ahmedabad Shop,Tea,Black Tea,No,0,76,150,11400.0,883,807
+1056,2025-12-22,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,30,150,4500.0,852,822
+1057,2025-04-03,East,Kolkata Retail,Coffee,Cold Coffee,Yes,20,148,170,20128.0,707,559
+1058,2025-07-14,South,Chennai Market,Juices,Mango Juice,Yes,10,198,130,23166.0,408,210
+1059,2025-06-25,South,Chennai Market,Tea,Green Tea,No,0,29,180,5220.0,581,552
+1060,2025-11-19,South,Bangalore Hub,Juices,Orange Juice,Yes,25,91,120,8190.0,459,368
+1061,2025-04-21,West,Mumbai Center,Soft Drinks,Cola,Yes,10,93,60,5022.0,422,329
+1062,2025-05-31,West,Mumbai Center,Juices,Mango Juice,No,0,20,130,2600.0,501,481
+1063,2025-11-21,West,Mumbai Center,Energy Drinks,Energy Max,No,0,90,170,15300.0,835,745
+1064,2025-02-25,North,Punjab Store,Coffee,Instant Coffee,Yes,15,162,250,34425.0,694,532
+1065,2025-06-03,East,Assam Outlet,Juices,Apple Juice,Yes,20,100,110,8800.0,462,362
+1066,2025-05-28,West,Ahmedabad Shop,Juices,Mango Juice,No,0,82,130,10660.0,615,533
+1067,2025-08-09,East,Assam Outlet,Soft Drinks,Cola,Yes,10,195,60,10530.0,764,569
+1068,2025-09-03,East,Assam Outlet,Energy Drinks,Power Boost,Yes,25,141,150,15862.5,767,626
+1069,2025-09-16,East,Assam Outlet,Soft Drinks,Cola,Yes,15,157,60,8007.0,630,473
+1070,2025-08-02,North,Delhi Mart,Coffee,Instant Coffee,No,0,83,250,20750.0,882,799
+1071,2025-05-11,West,Mumbai Center,Tea,Black Tea,Yes,25,166,150,18675.0,601,435
+1072,2025-02-14,South,Bangalore Hub,Coffee,Instant Coffee,No,0,28,250,7000.0,935,907
+1073,2025-06-10,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,20,118,55,5192.0,741,623
+1074,2025-01-28,East,Assam Outlet,Tea,Green Tea,No,0,40,180,7200.0,883,843
+1075,2025-05-13,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,20,140,170,19040.0,748,608
+1076,2025-06-01,West,Mumbai Center,Juices,Orange Juice,Yes,10,97,120,10476.0,983,886
+1077,2025-12-27,West,Mumbai Center,Energy Drinks,Power Boost,Yes,25,156,150,17550.0,474,318
+1078,2025-07-14,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,25,156,150,17550.0,912,756
+1079,2025-06-23,West,Mumbai Center,Coffee,Instant Coffee,Yes,20,186,250,37200.0,823,637
+1080,2025-04-18,South,Bangalore Hub,Coffee,Instant Coffee,Yes,15,90,250,19125.0,773,683
+1081,2025-08-06,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,20,134,150,16080.0,776,642
+1082,2025-05-06,South,Bangalore Hub,Energy Drinks,Energy Max,No,0,79,170,13430.0,401,322
+1083,2025-10-14,South,Bangalore Hub,Coffee,Cold Coffee,No,0,73,170,12410.0,905,832
+1084,2025-10-21,West,Ahmedabad Shop,Juices,Orange Juice,No,0,45,120,5400.0,470,425
+1085,2025-12-26,North,Punjab Store,Energy Drinks,Power Boost,Yes,10,144,150,19440.0,713,569
+1086,2025-12-14,East,Kolkata Retail,Tea,Green Tea,No,0,31,180,5580.0,998,967
+1087,2025-03-19,East,Assam Outlet,Tea,Green Tea,Yes,25,107,180,14445.0,769,662
+1088,2025-08-13,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,94,170,15980.0,884,790
+1089,2025-09-25,West,Mumbai Center,Energy Drinks,Energy Max,No,0,45,170,7650.0,870,825
+1090,2025-05-12,South,Chennai Market,Tea,Green Tea,Yes,10,119,180,19278.0,757,638
+1091,2025-11-18,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,86,55,4020.5,721,635
+1092,2025-11-10,East,Assam Outlet,Juices,Apple Juice,No,0,39,110,4290.0,625,586
+1093,2025-04-21,North,Punjab Store,Tea,Green Tea,Yes,25,113,180,15255.0,550,437
+1094,2025-05-16,North,Delhi Mart,Tea,Green Tea,No,0,26,180,4680.0,961,935
+1095,2025-09-27,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,25,155,55,6393.75,488,333
+1096,2025-07-20,South,Chennai Market,Soft Drinks,Cola,Yes,15,118,60,6018.0,982,864
+1097,2025-09-21,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,66,55,3630.0,992,926
+1098,2025-05-22,West,Mumbai Center,Tea,Green Tea,No,0,38,180,6840.0,761,723
+1099,2025-04-28,West,Mumbai Center,Coffee,Instant Coffee,Yes,15,167,250,35487.5,610,443
+1100,2025-04-27,West,Ahmedabad Shop,Tea,Black Tea,Yes,25,143,150,16087.5,790,647
+1101,2025-12-23,West,Mumbai Center,Coffee,Instant Coffee,No,0,32,250,8000.0,582,550
+1102,2025-09-07,West,Ahmedabad Shop,Juices,Mango Juice,Yes,15,92,130,10166.0,424,332
+1103,2025-08-08,West,Mumbai Center,Tea,Black Tea,Yes,10,186,150,25110.0,511,325
+1104,2025-08-02,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,20,173,55,7612.0,948,775
+1105,2025-10-25,West,Mumbai Center,Tea,Green Tea,No,0,62,180,11160.0,902,840
+1106,2025-09-25,West,Ahmedabad Shop,Tea,Green Tea,Yes,10,180,180,29160.0,548,368
+1107,2025-11-06,South,Chennai Market,Soft Drinks,Cola,No,0,95,60,5700.0,718,623
+1108,2025-01-31,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,15,119,55,5563.25,549,430
+1109,2025-09-01,East,Kolkata Retail,Tea,Green Tea,Yes,20,81,180,11664.0,855,774
+1110,2025-09-25,North,Punjab Store,Juices,Apple Juice,No,0,55,110,6050.0,564,509
+1111,2025-05-20,South,Chennai Market,Energy Drinks,Power Boost,Yes,20,111,150,13320.0,675,564
+1112,2025-05-31,East,Assam Outlet,Soft Drinks,Cola,No,0,79,60,4740.0,540,461
+1113,2025-11-05,South,Chennai Market,Tea,Green Tea,Yes,15,117,180,17901.0,589,472
+1114,2025-01-03,West,Ahmedabad Shop,Tea,Green Tea,No,0,48,180,8640.0,741,693
+1115,2025-11-19,West,Ahmedabad Shop,Juices,Apple Juice,No,0,65,110,7150.0,613,548
+1116,2025-01-25,South,Chennai Market,Coffee,Cold Coffee,Yes,25,188,170,23970.0,624,436
+1117,2025-09-23,East,Kolkata Retail,Coffee,Cold Coffee,No,0,21,170,3570.0,750,729
+1118,2025-03-30,East,Assam Outlet,Tea,Black Tea,No,0,42,150,6300.0,553,511
+1119,2025-09-24,South,Bangalore Hub,Tea,Black Tea,No,0,118,150,17700.0,973,855
+1120,2025-11-24,North,Punjab Store,Soft Drinks,Cola,No,0,89,60,5340.0,974,885
+1121,2025-07-16,West,Ahmedabad Shop,Juices,Orange Juice,No,0,26,120,3120.0,477,451
+1122,2025-01-15,West,Mumbai Center,Juices,Apple Juice,No,0,92,110,10120.0,506,414
+1123,2025-11-26,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,10,117,55,5791.5,638,521
+1124,2025-06-23,West,Mumbai Center,Coffee,Instant Coffee,No,0,117,250,29250.0,583,466
+1125,2025-01-04,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,67,170,11390.0,828,761
+1126,2025-06-29,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,20,160,55,7040.0,509,349
+1127,2025-10-07,East,Assam Outlet,Juices,Mango Juice,Yes,10,174,130,20358.0,919,745
+1128,2025-09-23,East,Kolkata Retail,Juices,Orange Juice,Yes,25,126,120,11340.0,971,845
+1129,2025-05-25,West,Mumbai Center,Tea,Black Tea,No,0,37,150,5550.0,470,433
+1130,2025-02-15,North,Delhi Mart,Juices,Apple Juice,Yes,25,119,110,9817.5,993,874
+1131,2025-07-03,South,Bangalore Hub,Tea,Black Tea,Yes,15,190,150,24225.0,848,658
+1132,2025-11-26,West,Mumbai Center,Energy Drinks,Power Boost,Yes,15,81,150,10327.5,418,337
+1133,2025-03-21,North,Punjab Store,Energy Drinks,Power Boost,No,0,48,150,7200.0,931,883
+1134,2025-09-07,South,Chennai Market,Coffee,Instant Coffee,No,0,86,250,21500.0,774,688
+1135,2025-01-08,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,25,157,55,6476.25,880,723
+1136,2025-05-15,East,Assam Outlet,Energy Drinks,Power Boost,Yes,10,86,150,11610.0,949,863
+1137,2025-02-09,West,Ahmedabad Shop,Tea,Green Tea,No,0,102,180,18360.0,450,348
+1138,2025-06-20,West,Mumbai Center,Juices,Mango Juice,Yes,15,87,130,9613.5,649,562
+1139,2025-01-09,West,Mumbai Center,Soft Drinks,Cola,Yes,15,165,60,8415.0,513,348
+1140,2025-09-22,East,Assam Outlet,Juices,Orange Juice,No,0,87,120,10440.0,990,903
+1141,2025-10-15,North,Delhi Mart,Tea,Black Tea,No,0,67,150,10050.0,434,367
+1142,2025-05-28,West,Mumbai Center,Coffee,Instant Coffee,No,0,64,250,16000.0,486,422
+1143,2025-10-28,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,50,170,8500.0,690,640
+1144,2025-02-19,South,Chennai Market,Coffee,Instant Coffee,Yes,15,157,250,33362.5,965,808
+1145,2025-02-27,South,Bangalore Hub,Tea,Green Tea,Yes,20,81,180,11664.0,979,898
+1146,2025-04-13,North,Punjab Store,Coffee,Instant Coffee,Yes,25,156,250,29250.0,533,377
+1147,2025-06-30,West,Mumbai Center,Energy Drinks,Power Boost,No,0,104,150,15600.0,529,425
+1148,2025-01-15,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,10,156,55,7722.0,649,493
+1149,2025-07-03,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,10,180,170,27540.0,672,492
+1150,2025-10-05,East,Assam Outlet,Soft Drinks,Cola,No,0,69,60,4140.0,657,588
+1151,2025-09-01,North,Delhi Mart,Coffee,Cold Coffee,Yes,25,177,170,22567.5,418,241
+1152,2025-11-05,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,10,121,60,6534.0,619,498
+1153,2025-06-28,North,Delhi Mart,Coffee,Cold Coffee,No,0,24,170,4080.0,437,413
+1154,2025-03-14,North,Punjab Store,Energy Drinks,Energy Max,Yes,15,184,170,26588.0,666,482
+1155,2025-02-16,East,Kolkata Retail,Coffee,Cold Coffee,No,0,102,170,17340.0,961,859
+1156,2025-05-09,South,Bangalore Hub,Coffee,Cold Coffee,No,0,101,170,17170.0,618,517
+1157,2025-06-27,North,Delhi Mart,Energy Drinks,Energy Max,No,0,68,170,11560.0,837,769
+1158,2025-09-04,West,Mumbai Center,Juices,Mango Juice,No,0,84,130,10920.0,790,706
+1159,2025-03-29,North,Delhi Mart,Juices,Orange Juice,Yes,15,119,120,12138.0,924,805
+1160,2025-09-06,North,Delhi Mart,Energy Drinks,Power Boost,Yes,10,104,150,14040.0,710,606
+1161,2025-03-12,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,48,55,2640.0,922,874
+1162,2025-07-16,West,Mumbai Center,Juices,Apple Juice,No,0,80,110,8800.0,684,604
+1163,2025-08-27,East,Kolkata Retail,Soft Drinks,Cola,Yes,10,196,60,10584.0,433,237
+1164,2025-03-29,North,Delhi Mart,Energy Drinks,Energy Max,Yes,15,130,170,18785.0,615,485
+1165,2025-02-17,West,Mumbai Center,Energy Drinks,Energy Max,Yes,15,135,170,19507.5,825,690
+1166,2025-01-06,North,Punjab Store,Tea,Green Tea,Yes,25,144,180,19440.0,855,711
+1167,2025-03-26,West,Ahmedabad Shop,Juices,Mango Juice,Yes,15,80,130,8840.0,855,775
+1168,2025-07-21,East,Kolkata Retail,Soft Drinks,Cola,Yes,20,180,60,8640.0,428,248
+1169,2025-06-18,North,Punjab Store,Coffee,Cold Coffee,No,0,79,170,13430.0,721,642
+1170,2025-11-06,East,Kolkata Retail,Tea,Black Tea,Yes,10,176,150,23760.0,801,625
+1171,2025-08-30,East,Kolkata Retail,Juices,Mango Juice,No,0,113,130,14690.0,800,687
+1172,2025-03-28,West,Ahmedabad Shop,Tea,Green Tea,Yes,10,139,180,22518.0,621,482
+1173,2025-07-22,East,Assam Outlet,Tea,Green Tea,No,0,66,180,11880.0,701,635
+1174,2025-08-01,North,Punjab Store,Tea,Black Tea,No,0,65,150,9750.0,792,727
+1175,2025-04-10,East,Kolkata Retail,Soft Drinks,Cola,No,0,62,60,3720.0,941,879
+1176,2025-08-14,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,87,55,4785.0,494,407
+1177,2025-07-28,North,Delhi Mart,Soft Drinks,Cola,No,0,95,60,5700.0,430,335
+1178,2025-05-25,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,10,98,170,14994.0,505,407
+1179,2025-12-23,South,Chennai Market,Coffee,Instant Coffee,No,0,62,250,15500.0,803,741
+1180,2025-01-01,North,Punjab Store,Tea,Black Tea,Yes,25,153,150,17212.5,970,817
+1181,2025-09-15,West,Mumbai Center,Soft Drinks,Cola,Yes,15,167,60,8517.0,866,699
+1182,2025-10-26,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,70,250,17500.0,461,391
+1183,2025-02-05,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,173,55,8087.75,648,475
+1184,2025-11-16,South,Chennai Market,Coffee,Cold Coffee,No,0,38,170,6460.0,927,889
+1185,2025-05-14,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,15,92,170,13294.0,910,818
+1186,2025-11-28,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,187,55,8742.25,714,527
+1187,2025-09-30,South,Bangalore Hub,Tea,Green Tea,No,0,115,180,20700.0,480,365
+1188,2025-01-25,East,Assam Outlet,Energy Drinks,Energy Max,No,0,106,170,18020.0,845,739
+1189,2025-01-24,East,Assam Outlet,Tea,Black Tea,No,0,35,150,5250.0,507,472
+1190,2025-11-10,West,Mumbai Center,Tea,Black Tea,No,0,101,150,15150.0,744,643
+1191,2025-12-29,South,Chennai Market,Coffee,Instant Coffee,Yes,15,160,250,34000.0,636,476
+1192,2025-08-05,West,Ahmedabad Shop,Juices,Orange Juice,No,0,51,120,6120.0,588,537
+1193,2025-11-17,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,90,150,13500.0,493,403
+1194,2025-07-17,East,Assam Outlet,Juices,Mango Juice,No,0,119,130,15470.0,827,708
+1195,2025-03-07,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,15,155,55,7246.25,960,805
+1196,2025-08-27,South,Bangalore Hub,Tea,Green Tea,Yes,15,82,180,12546.0,791,709
+1197,2025-12-22,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,62,170,10540.0,440,378
+1198,2025-12-05,West,Mumbai Center,Tea,Black Tea,No,0,119,150,17850.0,945,826
+1199,2025-07-27,North,Delhi Mart,Coffee,Cold Coffee,No,0,27,170,4590.0,416,389
+1200,2025-09-12,West,Mumbai Center,Energy Drinks,Power Boost,Yes,15,171,150,21802.5,995,824
+1201,2025-05-25,West,Mumbai Center,Juices,Mango Juice,No,0,60,130,7800.0,571,511
+1202,2025-01-21,East,Kolkata Retail,Tea,Black Tea,Yes,15,153,150,19507.5,656,503
+1203,2025-09-15,East,Kolkata Retail,Juices,Apple Juice,Yes,20,82,110,7216.0,422,340
+1204,2025-06-04,North,Delhi Mart,Juices,Mango Juice,Yes,15,87,130,9613.5,780,693
+1205,2025-05-17,East,Assam Outlet,Soft Drinks,Cola,No,0,61,60,3660.0,623,562
+1206,2025-05-05,East,Assam Outlet,Energy Drinks,Energy Max,No,0,46,170,7820.0,556,510
+1207,2025-07-02,South,Bangalore Hub,Soft Drinks,Cola,No,0,46,60,2760.0,508,462
+1208,2025-12-01,North,Punjab Store,Coffee,Cold Coffee,Yes,20,198,170,26928.0,712,514
+1209,2025-02-14,North,Delhi Mart,Energy Drinks,Power Boost,Yes,25,173,150,19462.5,793,620
+1210,2025-09-04,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,20,149,150,17880.0,832,683
+1211,2025-10-19,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,15,125,60,6375.0,799,674
+1212,2025-08-06,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,20,148,55,6512.0,782,634
+1213,2025-09-15,South,Chennai Market,Tea,Green Tea,No,0,60,180,10800.0,992,932
+1214,2025-02-28,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,108,250,27000.0,578,470
+1215,2025-11-19,North,Punjab Store,Tea,Black Tea,No,0,82,150,12300.0,557,475
+1216,2025-05-18,South,Bangalore Hub,Coffee,Cold Coffee,No,0,105,170,17850.0,730,625
+1217,2025-11-02,East,Assam Outlet,Coffee,Cold Coffee,Yes,10,197,170,30141.0,946,749
+1218,2025-11-10,North,Punjab Store,Juices,Orange Juice,No,0,81,120,9720.0,507,426
+1219,2025-03-11,South,Bangalore Hub,Tea,Black Tea,Yes,15,122,150,15555.0,836,714
+1220,2025-06-07,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,110,55,6050.0,746,636
+1221,2025-02-16,South,Bangalore Hub,Tea,Green Tea,No,0,84,180,15120.0,621,537
+1222,2025-10-31,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,15,173,150,22057.5,595,422
+1223,2025-09-12,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,20,154,55,6776.0,795,641
+1224,2025-10-26,South,Chennai Market,Juices,Mango Juice,Yes,20,96,130,9984.0,500,404
+1225,2025-12-15,North,Delhi Mart,Energy Drinks,Power Boost,Yes,25,130,150,14625.0,969,839
+1226,2025-01-08,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,20,126,55,5544.0,899,773
+1227,2025-01-01,East,Assam Outlet,Tea,Green Tea,No,0,47,180,8460.0,493,446
+1228,2025-07-09,South,Chennai Market,Juices,Apple Juice,No,0,103,110,11330.0,645,542
+1229,2025-01-30,West,Ahmedabad Shop,Tea,Green Tea,Yes,20,95,180,13680.0,899,804
+1230,2025-08-22,West,Ahmedabad Shop,Juices,Mango Juice,No,0,53,130,6890.0,716,663
+1231,2025-05-14,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,44,170,7480.0,996,952
+1232,2025-07-28,East,Assam Outlet,Coffee,Instant Coffee,Yes,15,99,250,21037.5,506,407
+1233,2025-10-03,South,Chennai Market,Energy Drinks,Power Boost,No,0,77,150,11550.0,637,560
+1234,2025-09-23,East,Kolkata Retail,Tea,Green Tea,Yes,15,165,180,25245.0,804,639
+1235,2025-07-03,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,15,101,55,4721.75,955,854
+1236,2025-03-04,East,Kolkata Retail,Coffee,Cold Coffee,No,0,107,170,18190.0,831,724
+1237,2025-06-03,West,Mumbai Center,Soft Drinks,Cola,No,0,106,60,6360.0,400,294
+1238,2025-02-27,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,20,156,250,31200.0,812,656
+1239,2025-12-11,West,Mumbai Center,Tea,Green Tea,No,0,70,180,12600.0,484,414
+1240,2025-10-15,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,10,179,55,8860.5,730,551
+1241,2025-09-10,West,Ahmedabad Shop,Juices,Apple Juice,No,0,94,110,10340.0,921,827
+1242,2025-05-08,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,25,100,55,4125.0,760,660
+1243,2025-03-21,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,53,55,2915.0,610,557
+1244,2025-12-06,South,Bangalore Hub,Coffee,Cold Coffee,Yes,15,160,170,23120.0,617,457
+1245,2025-02-26,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,20,55,1100.0,446,426
+1246,2025-07-18,East,Assam Outlet,Energy Drinks,Power Boost,No,0,73,150,10950.0,651,578
+1247,2025-08-31,West,Ahmedabad Shop,Tea,Green Tea,Yes,20,152,180,21888.0,662,510
+1248,2025-05-01,West,Mumbai Center,Juices,Mango Juice,Yes,20,182,130,18928.0,802,620
+1249,2025-01-02,North,Delhi Mart,Juices,Apple Juice,No,0,98,110,10780.0,598,500
+1250,2025-03-30,West,Mumbai Center,Coffee,Instant Coffee,Yes,20,96,250,19200.0,568,472
+1251,2025-06-10,North,Delhi Mart,Energy Drinks,Energy Max,Yes,15,91,170,13149.5,425,334
+1252,2025-07-17,East,Assam Outlet,Energy Drinks,Power Boost,No,0,75,150,11250.0,894,819
+1253,2025-03-12,East,Assam Outlet,Juices,Mango Juice,No,0,117,130,15210.0,930,813
+1254,2025-08-16,South,Chennai Market,Tea,Black Tea,No,0,58,150,8700.0,567,509
+1255,2025-12-21,West,Mumbai Center,Energy Drinks,Energy Max,No,0,74,170,12580.0,403,329
+1256,2025-01-22,East,Kolkata Retail,Soft Drinks,Cola,No,0,82,60,4920.0,934,852
+1257,2025-12-26,West,Ahmedabad Shop,Tea,Green Tea,No,0,56,180,10080.0,997,941
+1258,2025-10-05,East,Assam Outlet,Coffee,Instant Coffee,Yes,25,126,250,23625.0,499,373
+1259,2025-03-10,West,Mumbai Center,Energy Drinks,Energy Max,No,0,96,170,16320.0,744,648
+1260,2025-07-07,East,Assam Outlet,Juices,Apple Juice,Yes,10,106,110,10494.0,541,435
+1261,2025-01-17,South,Chennai Market,Tea,Green Tea,Yes,10,83,180,13446.0,693,610
+1262,2025-10-13,East,Assam Outlet,Coffee,Cold Coffee,Yes,25,124,170,15810.0,709,585
+1263,2025-10-03,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,68,55,3740.0,534,466
+1264,2025-07-22,West,Mumbai Center,Coffee,Instant Coffee,No,0,92,250,23000.0,860,768
+1265,2025-06-22,East,Assam Outlet,Energy Drinks,Energy Max,No,0,98,170,16660.0,889,791
+1266,2025-04-23,North,Delhi Mart,Coffee,Cold Coffee,No,0,61,170,10370.0,958,897
+1267,2025-05-19,West,Ahmedabad Shop,Juices,Apple Juice,No,0,78,110,8580.0,544,466
+1268,2025-10-14,West,Mumbai Center,Juices,Mango Juice,No,0,50,130,6500.0,706,656
+1269,2025-11-30,North,Punjab Store,Soft Drinks,Lemon Soda,Yes,20,118,55,5192.0,429,311
+1270,2025-09-22,East,Kolkata Retail,Juices,Orange Juice,No,0,108,120,12960.0,536,428
+1271,2025-05-31,East,Kolkata Retail,Soft Drinks,Cola,Yes,10,171,60,9234.0,796,625
+1272,2025-03-01,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,20,97,55,4268.0,431,334
+1273,2025-01-08,West,Mumbai Center,Tea,Green Tea,Yes,25,194,180,26190.0,523,329
+1274,2025-10-24,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,83,170,14110.0,606,523
+1275,2025-03-28,North,Punjab Store,Juices,Apple Juice,Yes,15,96,110,8976.0,427,331
+1276,2025-12-24,East,Kolkata Retail,Coffee,Cold Coffee,No,0,83,170,14110.0,684,601
+1277,2025-10-28,South,Chennai Market,Tea,Green Tea,Yes,20,99,180,14256.0,813,714
+1278,2025-05-13,North,Punjab Store,Coffee,Cold Coffee,Yes,10,113,170,17289.0,497,384
+1279,2025-07-08,East,Kolkata Retail,Soft Drinks,Cola,No,0,46,60,2760.0,952,906
+1280,2025-10-23,South,Bangalore Hub,Coffee,Cold Coffee,No,0,89,170,15130.0,793,704
+1281,2025-06-16,North,Punjab Store,Coffee,Instant Coffee,No,0,22,250,5500.0,670,648
+1282,2025-04-24,East,Assam Outlet,Coffee,Cold Coffee,Yes,15,151,170,21819.5,514,363
+1283,2025-04-06,East,Assam Outlet,Coffee,Cold Coffee,No,0,85,170,14450.0,755,670
+1284,2025-03-26,South,Chennai Market,Energy Drinks,Power Boost,No,0,74,150,11100.0,790,716
+1285,2025-03-12,North,Punjab Store,Coffee,Cold Coffee,No,0,53,170,9010.0,792,739
+1286,2025-11-27,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,15,83,170,11993.5,543,460
+1287,2025-10-28,East,Assam Outlet,Juices,Mango Juice,No,0,96,130,12480.0,462,366
+1288,2025-03-01,East,Kolkata Retail,Juices,Mango Juice,No,0,96,130,12480.0,727,631
+1289,2025-11-04,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,25,185,55,7631.25,447,262
+1290,2025-12-28,South,Chennai Market,Coffee,Instant Coffee,Yes,15,141,250,29962.5,740,599
+1291,2025-07-16,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,45,55,2475.0,988,943
+1292,2025-07-26,North,Punjab Store,Energy Drinks,Power Boost,Yes,25,131,150,14737.5,973,842
+1293,2025-05-14,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,109,55,5995.0,570,461
+1294,2025-07-19,South,Chennai Market,Coffee,Cold Coffee,Yes,15,99,170,14305.5,933,834
+1295,2025-07-18,West,Mumbai Center,Soft Drinks,Cola,Yes,20,183,60,8784.0,726,543
+1296,2025-01-06,West,Mumbai Center,Juices,Mango Juice,No,0,70,130,9100.0,770,700
+1297,2025-05-11,North,Punjab Store,Energy Drinks,Energy Max,No,0,83,170,14110.0,983,900
+1298,2025-07-18,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,117,55,6435.0,919,802
+1299,2025-11-30,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,15,113,55,5282.75,943,830
+1300,2025-12-02,South,Chennai Market,Juices,Apple Juice,No,0,80,110,8800.0,688,608
+1301,2025-12-10,North,Delhi Mart,Coffee,Instant Coffee,No,0,44,250,11000.0,556,512
+1302,2025-09-15,North,Punjab Store,Tea,Green Tea,Yes,15,150,180,22950.0,837,687
+1303,2025-02-08,South,Chennai Market,Coffee,Instant Coffee,No,0,113,250,28250.0,976,863
+1304,2025-02-21,South,Chennai Market,Juices,Mango Juice,Yes,25,97,130,9457.5,507,410
+1305,2025-10-14,South,Chennai Market,Juices,Apple Juice,No,0,109,110,11990.0,652,543
+1306,2025-08-27,East,Assam Outlet,Soft Drinks,Cola,No,0,32,60,1920.0,637,605
+1307,2025-05-17,West,Mumbai Center,Juices,Mango Juice,No,0,83,130,10790.0,884,801
+1308,2025-05-16,East,Kolkata Retail,Coffee,Cold Coffee,Yes,10,116,170,17748.0,422,306
+1309,2025-11-26,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,15,122,55,5703.5,561,439
+1310,2025-02-20,West,Ahmedabad Shop,Tea,Green Tea,Yes,15,162,180,24786.0,943,781
+1311,2025-11-15,North,Delhi Mart,Soft Drinks,Cola,Yes,15,112,60,5712.0,837,725
+1312,2025-12-08,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,25,152,150,17100.0,704,552
+1313,2025-10-25,North,Punjab Store,Energy Drinks,Energy Max,Yes,20,162,170,22032.0,828,666
+1314,2025-03-18,South,Bangalore Hub,Juices,Mango Juice,Yes,10,118,130,13806.0,698,580
+1315,2025-01-30,North,Punjab Store,Tea,Black Tea,No,0,30,150,4500.0,978,948
+1316,2025-07-11,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,20,131,55,5764.0,903,772
+1317,2025-07-26,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,76,150,11400.0,748,672
+1318,2025-08-11,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,20,113,55,4972.0,673,560
+1319,2025-10-17,East,Kolkata Retail,Coffee,Instant Coffee,Yes,25,175,250,32812.5,793,618
+1320,2025-03-21,North,Delhi Mart,Soft Drinks,Cola,No,0,73,60,4380.0,939,866
+1321,2025-02-26,North,Punjab Store,Coffee,Instant Coffee,No,0,47,250,11750.0,627,580
+1322,2025-01-24,East,Assam Outlet,Tea,Black Tea,No,0,33,150,4950.0,524,491
+1323,2025-06-30,West,Mumbai Center,Tea,Green Tea,No,0,90,180,16200.0,757,667
+1324,2025-07-08,South,Bangalore Hub,Soft Drinks,Cola,No,0,29,60,1740.0,838,809
+1325,2025-11-27,North,Delhi Mart,Coffee,Cold Coffee,No,0,107,170,18190.0,624,517
+1326,2025-01-11,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,113,150,16950.0,864,751
+1327,2025-04-27,North,Punjab Store,Juices,Mango Juice,Yes,20,191,130,19864.0,638,447
+1328,2025-09-13,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,23,55,1265.0,870,847
+1329,2025-02-21,South,Chennai Market,Tea,Black Tea,Yes,25,158,150,17775.0,937,779
+1330,2025-05-07,East,Assam Outlet,Energy Drinks,Power Boost,Yes,20,152,150,18240.0,837,685
+1331,2025-07-15,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,98,150,14700.0,590,492
+1332,2025-11-08,South,Bangalore Hub,Juices,Orange Juice,Yes,25,186,120,16740.0,941,755
+1333,2025-02-25,East,Assam Outlet,Energy Drinks,Energy Max,No,0,117,170,19890.0,447,330
+1334,2025-06-17,North,Delhi Mart,Juices,Apple Juice,No,0,89,110,9790.0,931,842
+1335,2025-11-09,West,Mumbai Center,Juices,Mango Juice,No,0,42,130,5460.0,708,666
+1336,2025-02-04,East,Assam Outlet,Soft Drinks,Cola,No,0,92,60,5520.0,996,904
+1337,2025-06-11,South,Chennai Market,Coffee,Cold Coffee,Yes,20,123,170,16728.0,923,800
+1338,2025-03-28,West,Mumbai Center,Energy Drinks,Energy Max,No,0,43,170,7310.0,820,777
+1339,2025-03-25,North,Delhi Mart,Coffee,Instant Coffee,No,0,30,250,7500.0,528,498
+1340,2025-03-18,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,100,170,17000.0,578,478
+1341,2025-02-06,East,Assam Outlet,Juices,Apple Juice,Yes,15,138,110,12903.0,926,788
+1342,2025-02-20,North,Punjab Store,Juices,Orange Juice,Yes,20,191,120,18336.0,695,504
+1343,2025-12-10,East,Kolkata Retail,Coffee,Instant Coffee,No,0,93,250,23250.0,973,880
+1344,2025-01-15,South,Chennai Market,Soft Drinks,Cola,No,0,62,60,3720.0,892,830
+1345,2025-05-24,East,Kolkata Retail,Tea,Green Tea,No,0,92,180,16560.0,910,818
+1346,2025-12-21,North,Punjab Store,Juices,Mango Juice,Yes,15,99,130,10939.5,445,346
+1347,2025-05-29,West,Mumbai Center,Tea,Green Tea,Yes,15,172,180,26316.0,503,331
+1348,2025-09-27,West,Mumbai Center,Tea,Black Tea,Yes,15,147,150,18742.5,992,845
+1349,2025-06-25,North,Punjab Store,Juices,Mango Juice,Yes,20,108,130,11232.0,572,464
+1350,2025-12-21,West,Mumbai Center,Juices,Orange Juice,No,0,90,120,10800.0,704,614
+1351,2025-08-07,East,Assam Outlet,Juices,Apple Juice,Yes,15,169,110,15801.5,595,426
+1352,2025-04-04,South,Chennai Market,Juices,Apple Juice,Yes,15,137,110,12809.5,942,805
+1353,2025-05-11,East,Assam Outlet,Tea,Black Tea,Yes,20,107,150,12840.0,651,544
+1354,2025-03-20,East,Assam Outlet,Energy Drinks,Energy Max,Yes,25,181,170,23077.5,754,573
+1355,2025-10-07,North,Delhi Mart,Coffee,Cold Coffee,No,0,86,170,14620.0,614,528
+1356,2025-05-30,North,Delhi Mart,Tea,Green Tea,No,0,39,180,7020.0,602,563
+1357,2025-09-18,East,Kolkata Retail,Tea,Black Tea,Yes,10,124,150,16740.0,665,541
+1358,2025-12-20,East,Assam Outlet,Coffee,Cold Coffee,Yes,15,89,170,12860.5,742,653
+1359,2025-03-10,North,Delhi Mart,Tea,Green Tea,No,0,61,180,10980.0,447,386
+1360,2025-03-01,East,Kolkata Retail,Coffee,Instant Coffee,No,0,44,250,11000.0,524,480
+1361,2025-07-17,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,10,197,55,9751.5,901,704
+1362,2025-11-19,West,Mumbai Center,Soft Drinks,Cola,No,0,112,60,6720.0,594,482
+1363,2025-10-15,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,75,55,4125.0,484,409
+1364,2025-08-06,East,Kolkata Retail,Coffee,Instant Coffee,No,0,108,250,27000.0,576,468
+1365,2025-11-24,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,25,83,170,10582.5,695,612
+1366,2025-08-26,West,Mumbai Center,Coffee,Instant Coffee,No,0,117,250,29250.0,483,366
+1367,2025-02-10,East,Kolkata Retail,Tea,Green Tea,Yes,15,149,180,22797.0,578,429
+1368,2025-11-25,North,Punjab Store,Coffee,Cold Coffee,Yes,20,183,170,24888.0,417,234
+1369,2025-02-08,East,Kolkata Retail,Tea,Black Tea,Yes,15,163,150,20782.5,800,637
+1370,2025-12-05,North,Delhi Mart,Soft Drinks,Cola,No,0,119,60,7140.0,857,738
+1371,2025-06-28,North,Delhi Mart,Tea,Green Tea,No,0,57,180,10260.0,822,765
+1372,2025-09-12,East,Kolkata Retail,Coffee,Instant Coffee,No,0,84,250,21000.0,631,547
+1373,2025-01-23,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,48,170,8160.0,492,444
+1374,2025-07-24,West,Mumbai Center,Energy Drinks,Power Boost,No,0,55,150,8250.0,971,916
+1375,2025-10-31,South,Chennai Market,Energy Drinks,Power Boost,Yes,20,126,150,15120.0,692,566
+1376,2025-06-06,West,Mumbai Center,Tea,Green Tea,Yes,15,166,180,25398.0,842,676
+1377,2025-09-12,North,Punjab Store,Coffee,Instant Coffee,Yes,10,92,250,20700.0,519,427
+1378,2025-05-24,South,Bangalore Hub,Soft Drinks,Lemon Soda,No,0,28,55,1540.0,979,951
+1379,2025-03-08,South,Chennai Market,Coffee,Cold Coffee,No,0,24,170,4080.0,874,850
+1380,2025-09-17,West,Ahmedabad Shop,Juices,Orange Juice,No,0,93,120,11160.0,476,383
+1381,2025-08-05,East,Assam Outlet,Energy Drinks,Power Boost,No,0,26,150,3900.0,500,474
+1382,2025-04-26,West,Ahmedabad Shop,Juices,Orange Juice,No,0,113,120,13560.0,604,491
+1383,2025-10-29,East,Assam Outlet,Juices,Orange Juice,Yes,20,141,120,13536.0,743,602
+1384,2025-04-27,South,Chennai Market,Energy Drinks,Power Boost,No,0,57,150,8550.0,806,749
+1385,2025-11-03,South,Chennai Market,Soft Drinks,Cola,No,0,56,60,3360.0,885,829
+1386,2025-09-18,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,10,158,150,21330.0,856,698
+1387,2025-03-21,West,Mumbai Center,Soft Drinks,Cola,Yes,25,185,60,8325.0,516,331
+1388,2025-08-03,West,Mumbai Center,Tea,Black Tea,No,0,87,150,13050.0,937,850
+1389,2025-09-12,East,Assam Outlet,Coffee,Instant Coffee,Yes,10,169,250,38025.0,464,295
+1390,2025-12-11,South,Bangalore Hub,Coffee,Instant Coffee,Yes,10,169,250,38025.0,728,559
+1391,2025-03-09,North,Punjab Store,Energy Drinks,Energy Max,Yes,15,150,170,21675.0,473,323
+1392,2025-09-29,East,Assam Outlet,Energy Drinks,Energy Max,No,0,22,170,3740.0,953,931
+1393,2025-07-15,East,Kolkata Retail,Coffee,Instant Coffee,No,0,89,250,22250.0,517,428
+1394,2025-05-14,North,Delhi Mart,Juices,Orange Juice,No,0,120,120,14400.0,892,772
+1395,2025-10-30,North,Punjab Store,Tea,Black Tea,Yes,20,85,150,10200.0,863,778
+1396,2025-09-06,North,Punjab Store,Juices,Mango Juice,Yes,20,110,130,11440.0,751,641
+1397,2025-12-07,West,Ahmedabad Shop,Tea,Green Tea,No,0,103,180,18540.0,449,346
+1398,2025-01-02,East,Assam Outlet,Energy Drinks,Power Boost,No,0,31,150,4650.0,951,920
+1399,2025-12-31,South,Bangalore Hub,Coffee,Cold Coffee,Yes,25,153,170,19507.5,438,285
+1400,2025-10-07,East,Assam Outlet,Tea,Green Tea,Yes,20,194,180,27936.0,538,344
+1401,2025-06-13,East,Kolkata Retail,Soft Drinks,Cola,No,0,117,60,7020.0,761,644
+1402,2025-08-31,West,Ahmedabad Shop,Tea,Black Tea,Yes,20,91,150,10920.0,777,686
+1403,2025-03-26,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,25,122,170,15555.0,742,620
+1404,2025-05-14,South,Chennai Market,Energy Drinks,Energy Max,No,0,33,170,5610.0,869,836
+1405,2025-02-06,East,Kolkata Retail,Juices,Mango Juice,Yes,10,185,130,21645.0,577,392
+1406,2025-12-27,West,Mumbai Center,Tea,Green Tea,No,0,88,180,15840.0,780,692
+1407,2025-07-07,West,Mumbai Center,Juices,Mango Juice,No,0,95,130,12350.0,829,734
+1408,2025-09-27,North,Delhi Mart,Soft Drinks,Cola,Yes,15,198,60,10098.0,456,258
+1409,2025-07-03,North,Delhi Mart,Energy Drinks,Energy Max,Yes,20,164,170,22304.0,915,751
+1410,2025-03-16,East,Kolkata Retail,Coffee,Cold Coffee,No,0,92,170,15640.0,834,742
+1411,2025-04-12,South,Chennai Market,Coffee,Instant Coffee,No,0,41,250,10250.0,929,888
+1412,2025-05-09,South,Bangalore Hub,Coffee,Instant Coffee,No,0,112,250,28000.0,974,862
+1413,2025-07-23,North,Punjab Store,Energy Drinks,Energy Max,Yes,20,87,170,11832.0,412,325
+1414,2025-01-31,West,Ahmedabad Shop,Juices,Orange Juice,Yes,25,163,120,14670.0,414,251
+1415,2025-02-07,North,Delhi Mart,Tea,Black Tea,Yes,20,159,150,19080.0,958,799
+1416,2025-09-21,South,Bangalore Hub,Tea,Green Tea,No,0,67,180,12060.0,631,564
+1417,2025-03-19,East,Assam Outlet,Coffee,Instant Coffee,Yes,20,82,250,16400.0,979,897
+1418,2025-02-02,North,Delhi Mart,Coffee,Cold Coffee,Yes,20,118,170,16048.0,579,461
+1419,2025-11-21,South,Chennai Market,Energy Drinks,Power Boost,Yes,10,84,150,11340.0,858,774
+1420,2025-10-01,South,Chennai Market,Tea,Green Tea,Yes,10,105,180,17010.0,665,560
+1421,2025-01-05,East,Assam Outlet,Tea,Green Tea,No,0,113,180,20340.0,845,732
+1422,2025-11-16,West,Mumbai Center,Soft Drinks,Cola,Yes,20,159,60,7632.0,959,800
+1423,2025-03-22,East,Assam Outlet,Tea,Black Tea,No,0,94,150,14100.0,802,708
+1424,2025-07-18,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,20,176,170,23936.0,948,772
+1425,2025-01-31,North,Delhi Mart,Energy Drinks,Power Boost,No,0,67,150,10050.0,452,385
+1426,2025-12-03,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,10,90,55,4455.0,857,767
+1427,2025-04-19,West,Ahmedabad Shop,Juices,Apple Juice,Yes,15,86,110,8041.0,672,586
+1428,2025-01-20,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,36,55,1980.0,891,855
+1429,2025-09-18,South,Chennai Market,Coffee,Instant Coffee,Yes,10,107,250,24075.0,400,293
+1430,2025-01-25,South,Bangalore Hub,Coffee,Cold Coffee,No,0,98,170,16660.0,642,544
+1431,2025-01-02,East,Kolkata Retail,Juices,Apple Juice,Yes,10,192,110,19008.0,721,529
+1432,2025-01-18,East,Assam Outlet,Coffee,Cold Coffee,Yes,15,179,170,25865.5,809,630
+1433,2025-10-11,East,Kolkata Retail,Coffee,Cold Coffee,Yes,10,131,170,20043.0,435,304
+1434,2025-02-14,East,Kolkata Retail,Tea,Green Tea,Yes,10,83,180,13446.0,661,578
+1435,2025-12-13,East,Kolkata Retail,Juices,Orange Juice,No,0,38,120,4560.0,855,817
+1436,2025-03-01,East,Assam Outlet,Juices,Orange Juice,Yes,25,192,120,17280.0,704,512
+1437,2025-02-17,South,Bangalore Hub,Tea,Green Tea,No,0,82,180,14760.0,447,365
+1438,2025-07-06,North,Punjab Store,Coffee,Cold Coffee,Yes,20,181,170,24616.0,506,325
+1439,2025-04-01,East,Assam Outlet,Coffee,Cold Coffee,No,0,115,170,19550.0,471,356
+1440,2025-08-27,South,Bangalore Hub,Tea,Green Tea,No,0,29,180,5220.0,486,457
+1441,2025-01-18,South,Bangalore Hub,Tea,Green Tea,No,0,89,180,16020.0,889,800
+1442,2025-12-12,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,25,175,60,7875.0,573,398
+1443,2025-01-12,South,Bangalore Hub,Coffee,Cold Coffee,No,0,48,170,8160.0,982,934
+1444,2025-04-04,East,Assam Outlet,Coffee,Cold Coffee,No,0,34,170,5780.0,752,718
+1445,2025-05-26,East,Kolkata Retail,Tea,Green Tea,Yes,15,159,180,24327.0,985,826
+1446,2025-01-21,East,Assam Outlet,Juices,Mango Juice,No,0,68,130,8840.0,492,424
+1447,2025-05-21,North,Delhi Mart,Juices,Orange Juice,No,0,60,120,7200.0,489,429
+1448,2025-03-27,North,Punjab Store,Coffee,Instant Coffee,No,0,86,250,21500.0,752,666
+1449,2025-08-11,North,Punjab Store,Juices,Apple Juice,No,0,92,110,10120.0,843,751
+1450,2025-01-19,South,Chennai Market,Coffee,Cold Coffee,Yes,25,131,170,16702.5,413,282
+1451,2025-04-11,North,Delhi Mart,Tea,Green Tea,Yes,20,123,180,17712.0,924,801
+1452,2025-11-09,South,Bangalore Hub,Juices,Orange Juice,Yes,10,196,120,21168.0,678,482
+1453,2025-07-13,East,Kolkata Retail,Juices,Mango Juice,No,0,77,130,10010.0,450,373
+1454,2025-07-11,North,Delhi Mart,Juices,Apple Juice,No,0,50,110,5500.0,766,716
+1455,2025-02-04,South,Chennai Market,Juices,Orange Juice,Yes,25,162,120,14580.0,446,284
+1456,2025-10-12,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,113,150,16950.0,541,428
+1457,2025-05-25,East,Assam Outlet,Juices,Orange Juice,No,0,57,120,6840.0,725,668
+1458,2025-08-05,North,Delhi Mart,Soft Drinks,Cola,Yes,20,102,60,4896.0,818,716
+1459,2025-05-31,South,Bangalore Hub,Juices,Orange Juice,No,0,34,120,4080.0,949,915
+1460,2025-11-28,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,30,60,1800.0,847,817
+1461,2025-05-21,East,Assam Outlet,Coffee,Instant Coffee,No,0,103,250,25750.0,676,573
+1462,2025-05-13,East,Assam Outlet,Coffee,Instant Coffee,No,0,95,250,23750.0,556,461
+1463,2025-08-25,West,Mumbai Center,Tea,Black Tea,Yes,15,128,150,16320.0,548,420
+1464,2025-09-19,North,Delhi Mart,Juices,Apple Juice,No,0,90,110,9900.0,528,438
+1465,2025-10-30,West,Mumbai Center,Coffee,Instant Coffee,Yes,10,162,250,36450.0,779,617
+1466,2025-04-26,West,Ahmedabad Shop,Tea,Black Tea,Yes,10,195,150,26325.0,491,296
+1467,2025-10-12,West,Mumbai Center,Coffee,Cold Coffee,No,0,56,170,9520.0,505,449
+1468,2025-04-01,East,Kolkata Retail,Soft Drinks,Cola,Yes,15,109,60,5559.0,465,356
+1469,2025-10-04,West,Ahmedabad Shop,Coffee,Instant Coffee,No,0,68,250,17000.0,845,777
+1470,2025-06-26,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,73,170,12410.0,904,831
+1471,2025-01-21,West,Ahmedabad Shop,Juices,Mango Juice,Yes,20,138,130,14352.0,916,778
+1472,2025-05-11,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,80,60,4800.0,492,412
+1473,2025-12-27,North,Punjab Store,Coffee,Instant Coffee,No,0,61,250,15250.0,806,745
+1474,2025-08-27,West,Ahmedabad Shop,Tea,Green Tea,Yes,20,94,180,13536.0,886,792
+1475,2025-01-20,South,Chennai Market,Energy Drinks,Energy Max,Yes,15,169,170,24420.5,682,513
+1476,2025-12-21,North,Punjab Store,Coffee,Instant Coffee,Yes,25,108,250,20250.0,474,366
+1477,2025-07-31,East,Assam Outlet,Coffee,Instant Coffee,No,0,67,250,16750.0,984,917
+1478,2025-08-30,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,112,150,16800.0,500,388
+1479,2025-08-04,South,Bangalore Hub,Tea,Black Tea,No,0,63,150,9450.0,852,789
+1480,2025-08-03,North,Delhi Mart,Tea,Black Tea,No,0,32,150,4800.0,480,448
+1481,2025-02-18,East,Assam Outlet,Coffee,Cold Coffee,Yes,25,84,170,10710.0,700,616
+1482,2025-12-25,South,Bangalore Hub,Juices,Mango Juice,No,0,21,130,2730.0,939,918
+1483,2025-08-25,East,Kolkata Retail,Juices,Apple Juice,Yes,10,200,110,19800.0,681,481
+1484,2025-06-04,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,20,157,250,31400.0,929,772
+1485,2025-06-11,South,Bangalore Hub,Juices,Apple Juice,No,0,59,110,6490.0,909,850
+1486,2025-10-19,North,Punjab Store,Tea,Black Tea,Yes,25,117,150,13162.5,457,340
+1487,2025-05-29,East,Kolkata Retail,Juices,Mango Juice,No,0,91,130,11830.0,829,738
+1488,2025-02-16,South,Chennai Market,Tea,Green Tea,Yes,10,172,180,27864.0,582,410
+1489,2025-11-11,East,Kolkata Retail,Juices,Mango Juice,No,0,57,130,7410.0,903,846
+1490,2025-05-29,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,15,136,150,17340.0,435,299
+1491,2025-06-15,North,Punjab Store,Juices,Mango Juice,No,0,50,130,6500.0,449,399
+1492,2025-08-20,West,Mumbai Center,Tea,Green Tea,No,0,41,180,7380.0,948,907
+1493,2025-05-03,North,Delhi Mart,Coffee,Cold Coffee,Yes,10,157,170,24021.0,784,627
+1494,2025-12-18,East,Kolkata Retail,Coffee,Instant Coffee,No,0,37,250,9250.0,774,737
+1495,2025-09-24,South,Chennai Market,Soft Drinks,Cola,Yes,20,163,60,7824.0,902,739
+1496,2025-10-14,East,Kolkata Retail,Tea,Black Tea,Yes,25,195,150,21937.5,659,464
+1497,2025-05-14,East,Kolkata Retail,Coffee,Instant Coffee,Yes,25,155,250,29062.5,528,373
+1498,2025-06-30,North,Punjab Store,Coffee,Cold Coffee,Yes,25,84,170,10710.0,649,565
+1499,2025-09-05,West,Mumbai Center,Energy Drinks,Energy Max,No,0,105,170,17850.0,929,824
+1500,2025-05-06,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,56,150,8400.0,744,688
+1501,2025-11-16,South,Chennai Market,Tea,Black Tea,Yes,10,173,150,23355.0,948,775
+1502,2025-05-21,North,Delhi Mart,Energy Drinks,Power Boost,No,0,45,150,6750.0,738,693
+1503,2025-09-24,North,Punjab Store,Coffee,Cold Coffee,No,0,50,170,8500.0,538,488
+1504,2025-08-18,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,79,150,11850.0,407,328
+1505,2025-04-26,South,Bangalore Hub,Coffee,Instant Coffee,No,0,76,250,19000.0,604,528
+1506,2025-09-28,East,Kolkata Retail,Coffee,Cold Coffee,Yes,10,147,170,22491.0,602,455
+1507,2025-08-31,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,10,168,170,25704.0,880,712
+1508,2025-05-22,South,Bangalore Hub,Tea,Black Tea,Yes,10,106,150,14310.0,918,812
+1509,2025-04-19,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,25,85,55,3506.25,662,577
+1510,2025-07-08,North,Punjab Store,Soft Drinks,Cola,Yes,20,188,60,9024.0,855,667
+1511,2025-01-21,West,Ahmedabad Shop,Tea,Black Tea,Yes,20,98,150,11760.0,469,371
+1512,2025-08-18,North,Delhi Mart,Juices,Mango Juice,No,0,49,130,6370.0,721,672
+1513,2025-06-27,West,Ahmedabad Shop,Tea,Green Tea,No,0,90,180,16200.0,523,433
+1514,2025-02-22,North,Delhi Mart,Soft Drinks,Cola,No,0,115,60,6900.0,737,622
+1515,2025-06-04,East,Kolkata Retail,Tea,Green Tea,No,0,55,180,9900.0,531,476
+1516,2025-05-03,North,Delhi Mart,Energy Drinks,Power Boost,No,0,99,150,14850.0,789,690
+1517,2025-01-26,West,Mumbai Center,Juices,Mango Juice,Yes,15,107,130,11823.5,571,464
+1518,2025-07-07,North,Delhi Mart,Juices,Orange Juice,Yes,10,152,120,16416.0,594,442
+1519,2025-02-07,North,Punjab Store,Coffee,Cold Coffee,No,0,47,170,7990.0,509,462
+1520,2025-05-03,East,Assam Outlet,Soft Drinks,Cola,No,0,47,60,2820.0,746,699
+1521,2025-09-26,East,Assam Outlet,Coffee,Cold Coffee,Yes,10,196,170,29988.0,685,489
+1522,2025-10-10,West,Mumbai Center,Coffee,Instant Coffee,Yes,25,178,250,33375.0,999,821
+1523,2025-10-19,West,Mumbai Center,Juices,Apple Juice,Yes,15,186,110,17391.0,695,509
+1524,2025-01-24,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,10,184,55,9108.0,999,815
+1525,2025-11-18,North,Delhi Mart,Energy Drinks,Energy Max,Yes,25,132,170,16830.0,483,351
+1526,2025-03-15,East,Assam Outlet,Soft Drinks,Cola,No,0,29,60,1740.0,490,461
+1527,2025-05-18,South,Bangalore Hub,Tea,Black Tea,Yes,20,152,150,18240.0,704,552
+1528,2025-12-28,North,Punjab Store,Energy Drinks,Energy Max,Yes,20,191,170,25976.0,832,641
+1529,2025-09-19,East,Kolkata Retail,Coffee,Instant Coffee,No,0,99,250,24750.0,403,304
+1530,2025-12-17,West,Ahmedabad Shop,Juices,Apple Juice,Yes,10,123,110,12177.0,471,348
+1531,2025-04-08,North,Delhi Mart,Tea,Green Tea,No,0,98,180,17640.0,817,719
+1532,2025-06-12,South,Chennai Market,Tea,Green Tea,Yes,25,178,180,24030.0,467,289
+1533,2025-04-30,South,Chennai Market,Juices,Orange Juice,Yes,15,100,120,10200.0,600,500
+1534,2025-10-31,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,15,178,60,9078.0,802,624
+1535,2025-12-18,East,Kolkata Retail,Soft Drinks,Cola,Yes,20,138,60,6624.0,741,603
+1536,2025-07-21,South,Chennai Market,Coffee,Cold Coffee,No,0,119,170,20230.0,907,788
+1537,2025-08-14,West,Mumbai Center,Soft Drinks,Cola,No,0,21,60,1260.0,946,925
+1538,2025-12-11,East,Kolkata Retail,Tea,Green Tea,Yes,20,125,180,18000.0,936,811
+1539,2025-03-30,South,Chennai Market,Tea,Black Tea,No,0,82,150,12300.0,837,755
+1540,2025-05-19,South,Chennai Market,Energy Drinks,Energy Max,No,0,34,170,5780.0,564,530
+1541,2025-12-14,South,Bangalore Hub,Tea,Green Tea,No,0,42,180,7560.0,576,534
+1542,2025-12-17,South,Chennai Market,Juices,Mango Juice,No,0,21,130,2730.0,581,560
+1543,2025-11-23,South,Chennai Market,Juices,Apple Juice,Yes,10,191,110,18909.0,930,739
+1544,2025-09-29,North,Punjab Store,Coffee,Instant Coffee,No,0,80,250,20000.0,711,631
+1545,2025-12-04,South,Chennai Market,Tea,Green Tea,No,0,39,180,7020.0,982,943
+1546,2025-11-03,West,Mumbai Center,Tea,Green Tea,No,0,116,180,20880.0,995,879
+1547,2025-10-27,South,Bangalore Hub,Juices,Orange Juice,No,0,24,120,2880.0,918,894
+1548,2025-05-10,West,Mumbai Center,Coffee,Instant Coffee,No,0,42,250,10500.0,522,480
+1549,2025-03-22,West,Ahmedabad Shop,Juices,Orange Juice,No,0,91,120,10920.0,681,590
+1550,2025-06-21,North,Delhi Mart,Coffee,Cold Coffee,No,0,102,170,17340.0,495,393
+1551,2025-04-19,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,15,178,170,25721.0,610,432
+1552,2025-10-02,North,Punjab Store,Juices,Apple Juice,Yes,25,93,110,7672.5,673,580
+1553,2025-01-09,East,Kolkata Retail,Soft Drinks,Cola,No,0,25,60,1500.0,1000,975
+1554,2025-02-04,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,25,93,250,17437.5,626,533
+1555,2025-02-02,North,Punjab Store,Tea,Green Tea,No,0,60,180,10800.0,540,480
+1556,2025-09-02,South,Chennai Market,Energy Drinks,Power Boost,Yes,15,152,150,19380.0,753,601
+1557,2025-08-01,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,10,101,150,13635.0,556,455
+1558,2025-01-07,West,Mumbai Center,Energy Drinks,Power Boost,Yes,10,99,150,13365.0,973,874
+1559,2025-09-30,East,Assam Outlet,Energy Drinks,Energy Max,Yes,20,120,170,16320.0,454,334
+1560,2025-04-17,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,15,130,55,6077.5,598,468
+1561,2025-09-18,East,Assam Outlet,Coffee,Cold Coffee,No,0,46,170,7820.0,673,627
+1562,2025-06-15,North,Delhi Mart,Tea,Black Tea,Yes,15,179,150,22822.5,669,490
+1563,2025-01-20,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,67,55,3685.0,515,448
+1564,2025-08-03,North,Delhi Mart,Soft Drinks,Cola,No,0,82,60,4920.0,871,789
+1565,2025-09-20,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,15,115,55,5376.25,475,360
+1566,2025-05-24,North,Delhi Mart,Energy Drinks,Power Boost,No,0,106,150,15900.0,756,650
+1567,2025-04-07,East,Assam Outlet,Coffee,Instant Coffee,Yes,15,176,250,37400.0,600,424
+1568,2025-12-23,East,Assam Outlet,Coffee,Cold Coffee,No,0,76,170,12920.0,533,457
+1569,2025-10-16,West,Ahmedabad Shop,Juices,Apple Juice,No,0,36,110,3960.0,968,932
+1570,2025-03-10,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,15,192,250,40800.0,473,281
+1571,2025-07-19,North,Punjab Store,Tea,Green Tea,No,0,92,180,16560.0,991,899
+1572,2025-11-13,East,Assam Outlet,Tea,Black Tea,No,0,89,150,13350.0,726,637
+1573,2025-12-13,East,Assam Outlet,Tea,Black Tea,Yes,20,148,150,17760.0,583,435
+1574,2025-10-12,North,Punjab Store,Energy Drinks,Power Boost,Yes,15,94,150,11985.0,927,833
+1575,2025-06-24,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,10,108,55,5346.0,586,478
+1576,2025-08-12,South,Bangalore Hub,Tea,Black Tea,No,0,23,150,3450.0,574,551
+1577,2025-03-08,East,Kolkata Retail,Soft Drinks,Cola,Yes,20,110,60,5280.0,652,542
+1578,2025-09-15,East,Kolkata Retail,Juices,Orange Juice,No,0,101,120,12120.0,579,478
+1579,2025-09-18,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,49,60,2940.0,448,399
+1580,2025-07-18,North,Delhi Mart,Juices,Mango Juice,Yes,10,162,130,18954.0,529,367
+1581,2025-07-19,North,Delhi Mart,Tea,Green Tea,No,0,48,180,8640.0,423,375
+1582,2025-09-09,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,96,150,14400.0,966,870
+1583,2025-01-07,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,113,55,6215.0,942,829
+1584,2025-01-19,North,Punjab Store,Energy Drinks,Energy Max,Yes,15,181,170,26154.5,435,254
+1585,2025-02-17,North,Delhi Mart,Soft Drinks,Cola,No,0,107,60,6420.0,739,632
+1586,2025-10-16,North,Punjab Store,Energy Drinks,Power Boost,Yes,15,127,150,16192.5,862,735
+1587,2025-04-24,North,Punjab Store,Juices,Apple Juice,Yes,20,172,110,15136.0,815,643
+1588,2025-09-10,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,54,55,2970.0,831,777
+1589,2025-03-05,North,Delhi Mart,Soft Drinks,Cola,Yes,25,128,60,5760.0,466,338
+1590,2025-07-20,South,Chennai Market,Coffee,Cold Coffee,Yes,20,80,170,10880.0,989,909
+1591,2025-11-21,East,Assam Outlet,Juices,Apple Juice,Yes,15,134,110,12529.0,864,730
+1592,2025-10-13,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,85,170,14450.0,908,823
+1593,2025-03-07,South,Chennai Market,Energy Drinks,Energy Max,No,0,27,170,4590.0,661,634
+1594,2025-07-30,South,Bangalore Hub,Juices,Orange Juice,Yes,25,197,120,17730.0,610,413
+1595,2025-05-25,South,Chennai Market,Juices,Apple Juice,No,0,26,110,2860.0,740,714
+1596,2025-11-19,South,Bangalore Hub,Coffee,Cold Coffee,Yes,25,104,170,13260.0,758,654
+1597,2025-06-14,South,Bangalore Hub,Juices,Mango Juice,Yes,15,184,130,20332.0,629,445
+1598,2025-04-07,West,Mumbai Center,Soft Drinks,Cola,Yes,20,125,60,6000.0,907,782
+1599,2025-01-08,North,Punjab Store,Energy Drinks,Power Boost,Yes,25,137,150,15412.5,914,777
+1600,2025-12-19,East,Kolkata Retail,Coffee,Instant Coffee,Yes,15,120,250,25500.0,999,879
+1601,2025-03-12,West,Mumbai Center,Soft Drinks,Cola,No,0,118,60,7080.0,607,489
+1602,2025-11-08,North,Delhi Mart,Juices,Orange Juice,Yes,20,100,120,9600.0,877,777
+1603,2025-02-21,South,Chennai Market,Energy Drinks,Power Boost,Yes,15,102,150,13005.0,957,855
+1604,2025-04-26,East,Kolkata Retail,Coffee,Instant Coffee,No,0,107,250,26750.0,813,706
+1605,2025-05-24,South,Chennai Market,Coffee,Cold Coffee,Yes,20,103,170,14008.0,885,782
+1606,2025-10-09,West,Ahmedabad Shop,Tea,Black Tea,No,0,67,150,10050.0,559,492
+1607,2025-11-20,West,Ahmedabad Shop,Juices,Orange Juice,No,0,113,120,13560.0,458,345
+1608,2025-07-02,North,Punjab Store,Juices,Mango Juice,Yes,25,132,130,12870.0,452,320
+1609,2025-03-25,East,Assam Outlet,Juices,Orange Juice,No,0,55,120,6600.0,856,801
+1610,2025-10-25,West,Mumbai Center,Juices,Mango Juice,No,0,35,130,4550.0,935,900
+1611,2025-12-08,East,Assam Outlet,Tea,Green Tea,No,0,27,180,4860.0,718,691
+1612,2025-04-11,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,112,60,6720.0,841,729
+1613,2025-01-02,South,Bangalore Hub,Juices,Mango Juice,Yes,15,115,130,12707.5,935,820
+1614,2025-06-07,North,Delhi Mart,Soft Drinks,Lemon Soda,Yes,15,165,55,7713.75,584,419
+1615,2025-04-27,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,49,55,2695.0,544,495
+1616,2025-10-13,West,Mumbai Center,Energy Drinks,Power Boost,Yes,10,125,150,16875.0,647,522
+1617,2025-07-29,West,Ahmedabad Shop,Tea,Green Tea,Yes,15,147,180,22491.0,900,753
+1618,2025-09-09,North,Delhi Mart,Energy Drinks,Power Boost,No,0,72,150,10800.0,599,527
+1619,2025-07-25,West,Ahmedabad Shop,Tea,Green Tea,No,0,117,180,21060.0,992,875
+1620,2025-02-18,South,Chennai Market,Juices,Orange Juice,Yes,10,96,120,10368.0,908,812
+1621,2025-06-12,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,93,55,5115.0,916,823
+1622,2025-04-13,East,Kolkata Retail,Juices,Apple Juice,Yes,10,113,110,11187.0,886,773
+1623,2025-09-04,South,Chennai Market,Tea,Green Tea,Yes,20,171,180,24624.0,793,622
+1624,2025-08-02,North,Punjab Store,Juices,Mango Juice,Yes,25,167,130,16282.5,753,586
+1625,2025-07-12,South,Chennai Market,Coffee,Instant Coffee,Yes,20,171,250,34200.0,481,310
+1626,2025-09-17,North,Punjab Store,Juices,Mango Juice,No,0,72,130,9360.0,958,886
+1627,2025-08-29,East,Kolkata Retail,Juices,Apple Juice,No,0,53,110,5830.0,550,497
+1628,2025-05-04,East,Assam Outlet,Juices,Apple Juice,Yes,25,127,110,10477.5,929,802
+1629,2025-05-24,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,35,55,1925.0,587,552
+1630,2025-06-02,North,Delhi Mart,Coffee,Cold Coffee,Yes,20,149,170,20264.0,582,433
+1631,2025-04-17,South,Bangalore Hub,Coffee,Cold Coffee,Yes,15,191,170,27599.5,470,279
+1632,2025-08-13,North,Punjab Store,Juices,Orange Juice,Yes,10,104,120,11232.0,688,584
+1633,2025-06-16,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,15,192,150,24480.0,774,582
+1634,2025-10-13,North,Delhi Mart,Juices,Mango Juice,No,0,48,130,6240.0,730,682
+1635,2025-04-21,South,Bangalore Hub,Coffee,Cold Coffee,Yes,25,82,170,10455.0,473,391
+1636,2025-11-25,North,Punjab Store,Juices,Apple Juice,Yes,15,151,110,14118.5,950,799
+1637,2025-08-03,North,Punjab Store,Coffee,Cold Coffee,No,0,32,170,5440.0,517,485
+1638,2025-06-29,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,20,154,150,18480.0,494,340
+1639,2025-05-04,South,Bangalore Hub,Tea,Green Tea,Yes,25,104,180,14040.0,535,431
+1640,2025-06-16,East,Assam Outlet,Juices,Orange Juice,Yes,20,163,120,15648.0,681,518
+1641,2025-10-19,North,Punjab Store,Soft Drinks,Cola,Yes,25,149,60,6705.0,889,740
+1642,2025-12-04,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,25,103,170,13132.5,847,744
+1643,2025-02-02,West,Mumbai Center,Tea,Black Tea,Yes,20,108,150,12960.0,495,387
+1644,2025-09-06,West,Mumbai Center,Energy Drinks,Power Boost,Yes,25,121,150,13612.5,846,725
+1645,2025-11-04,West,Mumbai Center,Soft Drinks,Cola,No,0,87,60,5220.0,804,717
+1646,2025-10-12,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,82,60,4920.0,843,761
+1647,2025-12-30,West,Mumbai Center,Tea,Black Tea,No,0,101,150,15150.0,485,384
+1648,2025-07-30,East,Kolkata Retail,Energy Drinks,Power Boost,No,0,32,150,4800.0,606,574
+1649,2025-08-28,North,Delhi Mart,Coffee,Cold Coffee,Yes,15,119,170,17195.5,724,605
+1650,2025-09-07,West,Ahmedabad Shop,Juices,Mango Juice,No,0,32,130,4160.0,410,378
+1651,2025-05-04,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,32,170,5440.0,689,657
+1652,2025-03-26,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,20,177,170,24072.0,637,460
+1653,2025-03-03,East,Kolkata Retail,Juices,Orange Juice,Yes,10,88,120,9504.0,624,536
+1654,2025-03-16,East,Kolkata Retail,Coffee,Instant Coffee,Yes,15,167,250,35487.5,859,692
+1655,2025-05-11,North,Delhi Mart,Energy Drinks,Energy Max,Yes,10,82,170,12546.0,786,704
+1656,2025-02-24,North,Punjab Store,Tea,Green Tea,No,0,67,180,12060.0,441,374
+1657,2025-05-29,South,Bangalore Hub,Coffee,Instant Coffee,No,0,97,250,24250.0,527,430
+1658,2025-05-20,West,Mumbai Center,Energy Drinks,Power Boost,No,0,102,150,15300.0,932,830
+1659,2025-12-24,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,80,55,4400.0,412,332
+1660,2025-01-29,East,Kolkata Retail,Juices,Orange Juice,No,0,45,120,5400.0,773,728
+1661,2025-05-28,South,Bangalore Hub,Tea,Black Tea,Yes,15,86,150,10965.0,896,810
+1662,2025-06-25,South,Chennai Market,Coffee,Instant Coffee,Yes,25,160,250,30000.0,537,377
+1663,2025-08-30,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,26,55,1430.0,470,444
+1664,2025-12-03,East,Assam Outlet,Juices,Apple Juice,No,0,61,110,6710.0,983,922
+1665,2025-05-24,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,22,55,1210.0,986,964
+1666,2025-08-07,North,Delhi Mart,Juices,Orange Juice,Yes,10,158,120,17064.0,653,495
+1667,2025-05-25,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,25,104,250,19500.0,428,324
+1668,2025-05-10,South,Chennai Market,Soft Drinks,Cola,No,0,53,60,3180.0,523,470
+1669,2025-06-10,South,Bangalore Hub,Tea,Black Tea,No,0,29,150,4350.0,607,578
+1670,2025-03-21,North,Delhi Mart,Coffee,Cold Coffee,No,0,84,170,14280.0,620,536
+1671,2025-02-11,West,Ahmedabad Shop,Tea,Black Tea,No,0,88,150,13200.0,439,351
+1672,2025-01-01,North,Delhi Mart,Energy Drinks,Energy Max,Yes,20,106,170,14416.0,524,418
+1673,2025-07-24,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,21,55,1155.0,854,833
+1674,2025-11-24,South,Chennai Market,Energy Drinks,Power Boost,Yes,25,187,150,21037.5,980,793
+1675,2025-03-18,South,Chennai Market,Tea,Black Tea,No,0,46,150,6900.0,925,879
+1676,2025-07-24,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,116,150,17400.0,919,803
+1677,2025-07-16,West,Ahmedabad Shop,Tea,Green Tea,No,0,101,180,18180.0,570,469
+1678,2025-01-29,East,Kolkata Retail,Coffee,Cold Coffee,Yes,15,89,170,12860.5,842,753
+1679,2025-02-05,South,Bangalore Hub,Coffee,Instant Coffee,Yes,10,165,250,37125.0,431,266
+1680,2025-09-12,South,Chennai Market,Tea,Black Tea,No,0,49,150,7350.0,736,687
+1681,2025-12-28,South,Chennai Market,Energy Drinks,Energy Max,No,0,59,170,10030.0,678,619
+1682,2025-05-02,South,Chennai Market,Juices,Orange Juice,Yes,25,168,120,15120.0,568,400
+1683,2025-08-28,West,Mumbai Center,Coffee,Cold Coffee,No,0,63,170,10710.0,990,927
+1684,2025-06-06,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,10,129,150,17415.0,867,738
+1685,2025-01-18,East,Assam Outlet,Energy Drinks,Energy Max,No,0,112,170,19040.0,441,329
+1686,2025-02-23,South,Bangalore Hub,Tea,Green Tea,No,0,62,180,11160.0,754,692
+1687,2025-12-24,South,Chennai Market,Tea,Black Tea,Yes,20,162,150,19440.0,445,283
+1688,2025-11-11,South,Bangalore Hub,Soft Drinks,Cola,No,0,65,60,3900.0,800,735
+1689,2025-12-20,East,Kolkata Retail,Tea,Green Tea,Yes,15,89,180,13617.0,497,408
+1690,2025-09-20,East,Assam Outlet,Coffee,Instant Coffee,No,0,84,250,21000.0,499,415
+1691,2025-10-05,East,Kolkata Retail,Soft Drinks,Lemon Soda,Yes,25,132,55,5445.0,694,562
+1692,2025-12-04,South,Chennai Market,Tea,Green Tea,No,0,46,180,8280.0,725,679
+1693,2025-12-07,North,Punjab Store,Tea,Green Tea,Yes,15,91,180,13923.0,488,397
+1694,2025-03-02,North,Punjab Store,Energy Drinks,Power Boost,Yes,10,193,150,26055.0,787,594
+1695,2025-01-15,South,Chennai Market,Coffee,Instant Coffee,Yes,10,131,250,29475.0,580,449
+1696,2025-12-19,North,Punjab Store,Tea,Black Tea,No,0,64,150,9600.0,792,728
+1697,2025-12-18,West,Mumbai Center,Soft Drinks,Cola,No,0,23,60,1380.0,724,701
+1698,2025-12-24,South,Bangalore Hub,Soft Drinks,Lemon Soda,Yes,25,124,55,5115.0,641,517
+1699,2025-02-18,South,Bangalore Hub,Coffee,Instant Coffee,Yes,15,169,250,35912.5,446,277
+1700,2025-08-02,West,Mumbai Center,Coffee,Instant Coffee,No,0,27,250,6750.0,429,402
+1701,2025-10-12,West,Mumbai Center,Juices,Mango Juice,No,0,21,130,2730.0,657,636
+1702,2025-06-12,North,Delhi Mart,Coffee,Cold Coffee,No,0,63,170,10710.0,642,579
+1703,2025-04-25,South,Bangalore Hub,Tea,Green Tea,Yes,25,121,180,16335.0,778,657
+1704,2025-08-03,East,Kolkata Retail,Coffee,Cold Coffee,No,0,111,170,18870.0,676,565
+1705,2025-11-18,East,Kolkata Retail,Soft Drinks,Cola,No,0,79,60,4740.0,663,584
+1706,2025-07-03,North,Delhi Mart,Juices,Mango Juice,Yes,25,96,130,9360.0,914,818
+1707,2025-03-24,West,Mumbai Center,Juices,Mango Juice,No,0,30,130,3900.0,764,734
+1708,2025-07-21,South,Chennai Market,Tea,Green Tea,Yes,20,121,180,17424.0,572,451
+1709,2025-05-03,South,Chennai Market,Coffee,Instant Coffee,No,0,71,250,17750.0,976,905
+1710,2025-04-24,North,Punjab Store,Juices,Orange Juice,No,0,87,120,10440.0,646,559
+1711,2025-01-18,East,Kolkata Retail,Juices,Apple Juice,Yes,10,153,110,15147.0,502,349
+1712,2025-10-27,East,Kolkata Retail,Juices,Apple Juice,No,0,84,110,9240.0,831,747
+1713,2025-03-15,East,Kolkata Retail,Juices,Mango Juice,No,0,85,130,11050.0,864,779
+1714,2025-10-29,East,Kolkata Retail,Energy Drinks,Power Boost,No,0,119,150,17850.0,819,700
+1715,2025-10-16,East,Assam Outlet,Coffee,Instant Coffee,No,0,105,250,26250.0,700,595
+1716,2025-10-11,East,Assam Outlet,Coffee,Instant Coffee,Yes,20,108,250,21600.0,927,819
+1717,2025-08-22,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,10,110,55,5445.0,657,547
+1718,2025-10-24,East,Kolkata Retail,Coffee,Cold Coffee,No,0,20,170,3400.0,739,719
+1719,2025-07-30,North,Delhi Mart,Tea,Green Tea,No,0,78,180,14040.0,784,706
+1720,2025-10-20,North,Punjab Store,Coffee,Cold Coffee,No,0,68,170,11560.0,476,408
+1721,2025-05-02,North,Punjab Store,Coffee,Cold Coffee,Yes,25,102,170,13005.0,457,355
+1722,2025-06-23,East,Assam Outlet,Coffee,Instant Coffee,Yes,25,85,250,15937.5,591,506
+1723,2025-12-01,East,Assam Outlet,Soft Drinks,Cola,No,0,94,60,5640.0,458,364
+1724,2025-12-08,West,Mumbai Center,Energy Drinks,Power Boost,Yes,15,93,150,11857.5,745,652
+1725,2025-04-04,North,Delhi Mart,Coffee,Cold Coffee,Yes,10,146,170,22338.0,439,293
+1726,2025-08-09,South,Bangalore Hub,Soft Drinks,Cola,Yes,25,125,60,5625.0,617,492
+1727,2025-09-19,South,Bangalore Hub,Juices,Orange Juice,No,0,54,120,6480.0,439,385
+1728,2025-03-08,West,Ahmedabad Shop,Tea,Black Tea,Yes,15,182,150,23205.0,807,625
+1729,2025-11-28,West,Mumbai Center,Coffee,Instant Coffee,Yes,10,107,250,24075.0,443,336
+1730,2025-08-24,South,Chennai Market,Coffee,Instant Coffee,No,0,78,250,19500.0,780,702
+1731,2025-01-17,West,Mumbai Center,Coffee,Instant Coffee,No,0,99,250,24750.0,449,350
+1732,2025-01-28,North,Punjab Store,Tea,Green Tea,No,0,81,180,14580.0,906,825
+1733,2025-06-16,North,Punjab Store,Tea,Black Tea,Yes,15,136,150,17340.0,673,537
+1734,2025-07-01,East,Assam Outlet,Juices,Apple Juice,No,0,115,110,12650.0,780,665
+1735,2025-07-26,West,Ahmedabad Shop,Juices,Mango Juice,Yes,20,140,130,14560.0,527,387
+1736,2025-11-22,East,Assam Outlet,Energy Drinks,Energy Max,Yes,10,89,170,13617.0,847,758
+1737,2025-11-06,South,Chennai Market,Coffee,Instant Coffee,Yes,10,122,250,27450.0,612,490
+1738,2025-02-14,West,Ahmedabad Shop,Tea,Green Tea,No,0,86,180,15480.0,497,411
+1739,2025-02-07,West,Mumbai Center,Coffee,Cold Coffee,Yes,10,164,170,25092.0,859,695
+1740,2025-05-13,West,Mumbai Center,Juices,Orange Juice,No,0,99,120,11880.0,993,894
+1741,2025-02-02,East,Kolkata Retail,Energy Drinks,Power Boost,No,0,101,150,15150.0,439,338
+1742,2025-08-28,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,25,189,55,7796.25,916,727
+1743,2025-09-27,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,15,118,55,5516.5,449,331
+1744,2025-04-10,East,Kolkata Retail,Juices,Apple Juice,Yes,25,117,110,9652.5,973,856
+1745,2025-10-31,East,Assam Outlet,Energy Drinks,Power Boost,No,0,20,150,3000.0,413,393
+1746,2025-07-23,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,90,55,4950.0,886,796
+1747,2025-10-22,East,Assam Outlet,Energy Drinks,Power Boost,Yes,25,140,150,15750.0,868,728
+1748,2025-08-07,South,Chennai Market,Energy Drinks,Energy Max,Yes,10,125,170,19125.0,542,417
+1749,2025-01-08,East,Assam Outlet,Energy Drinks,Energy Max,Yes,20,124,170,16864.0,501,377
+1750,2025-05-12,South,Bangalore Hub,Juices,Apple Juice,Yes,25,141,110,11632.5,738,597
+1751,2025-12-18,West,Ahmedabad Shop,Tea,Black Tea,No,0,87,150,13050.0,593,506
+1752,2025-05-17,South,Bangalore Hub,Soft Drinks,Cola,No,0,95,60,5700.0,840,745
+1753,2025-02-27,North,Punjab Store,Coffee,Instant Coffee,No,0,92,250,23000.0,765,673
+1754,2025-02-21,North,Delhi Mart,Soft Drinks,Cola,Yes,10,110,60,5940.0,749,639
+1755,2025-12-17,North,Punjab Store,Juices,Mango Juice,No,0,38,130,4940.0,558,520
+1756,2025-10-29,South,Chennai Market,Tea,Green Tea,Yes,20,91,180,13104.0,968,877
+1757,2025-09-21,West,Mumbai Center,Juices,Apple Juice,Yes,15,101,110,9443.5,746,645
+1758,2025-11-26,West,Ahmedabad Shop,Juices,Apple Juice,No,0,77,110,8470.0,919,842
+1759,2025-06-10,West,Mumbai Center,Tea,Black Tea,Yes,20,121,150,14520.0,749,628
+1760,2025-11-04,West,Ahmedabad Shop,Juices,Mango Juice,No,0,81,130,10530.0,584,503
+1761,2025-09-20,East,Assam Outlet,Coffee,Instant Coffee,No,0,38,250,9500.0,664,626
+1762,2025-01-10,West,Ahmedabad Shop,Juices,Mango Juice,No,0,24,130,3120.0,642,618
+1763,2025-04-13,South,Chennai Market,Energy Drinks,Power Boost,Yes,15,194,150,24735.0,439,245
+1764,2025-06-22,North,Delhi Mart,Coffee,Instant Coffee,No,0,112,250,28000.0,781,669
+1765,2025-07-28,South,Chennai Market,Energy Drinks,Power Boost,No,0,73,150,10950.0,452,379
+1766,2025-10-30,North,Delhi Mart,Juices,Orange Juice,No,0,66,120,7920.0,649,583
+1767,2025-12-18,South,Chennai Market,Coffee,Instant Coffee,No,0,96,250,24000.0,742,646
+1768,2025-05-09,West,Mumbai Center,Juices,Orange Juice,No,0,22,120,2640.0,700,678
+1769,2025-02-04,North,Punjab Store,Tea,Green Tea,No,0,112,180,20160.0,763,651
+1770,2025-05-27,East,Kolkata Retail,Tea,Black Tea,Yes,10,142,150,19170.0,490,348
+1771,2025-11-06,North,Delhi Mart,Juices,Orange Juice,Yes,25,158,120,14220.0,628,470
+1772,2025-06-08,East,Kolkata Retail,Juices,Mango Juice,Yes,25,151,130,14722.5,481,330
+1773,2025-05-30,South,Bangalore Hub,Tea,Black Tea,No,0,41,150,6150.0,446,405
+1774,2025-08-25,North,Delhi Mart,Juices,Mango Juice,Yes,15,191,130,21105.5,960,769
+1775,2025-01-23,West,Mumbai Center,Energy Drinks,Power Boost,Yes,20,158,150,18960.0,991,833
+1776,2025-06-26,West,Mumbai Center,Coffee,Cold Coffee,No,0,50,170,8500.0,905,855
+1777,2025-09-07,East,Kolkata Retail,Tea,Black Tea,Yes,20,126,150,15120.0,966,840
+1778,2025-05-23,East,Kolkata Retail,Juices,Apple Juice,Yes,10,193,110,19107.0,917,724
+1779,2025-10-01,East,Assam Outlet,Tea,Black Tea,No,0,98,150,14700.0,829,731
+1780,2025-04-01,West,Mumbai Center,Tea,Black Tea,No,0,34,150,5100.0,572,538
+1781,2025-12-21,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,15,111,55,5189.25,665,554
+1782,2025-08-28,South,Bangalore Hub,Coffee,Cold Coffee,Yes,15,127,170,18351.5,770,643
+1783,2025-09-29,East,Assam Outlet,Energy Drinks,Power Boost,No,0,21,150,3150.0,458,437
+1784,2025-01-29,West,Mumbai Center,Energy Drinks,Power Boost,No,0,102,150,15300.0,458,356
+1785,2025-10-09,South,Chennai Market,Soft Drinks,Cola,No,0,82,60,4920.0,480,398
+1786,2025-07-30,East,Kolkata Retail,Tea,Black Tea,No,0,114,150,17100.0,992,878
+1787,2025-09-16,West,Ahmedabad Shop,Energy Drinks,Energy Max,Yes,15,113,170,16328.5,440,327
+1788,2025-10-31,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,Yes,25,87,55,3588.75,429,342
+1789,2025-08-24,East,Assam Outlet,Tea,Green Tea,Yes,20,162,180,23328.0,404,242
+1790,2025-04-21,East,Kolkata Retail,Juices,Apple Juice,Yes,20,193,110,16984.0,478,285
+1791,2025-01-10,North,Delhi Mart,Juices,Mango Juice,No,0,63,130,8190.0,772,709
+1792,2025-07-17,East,Assam Outlet,Soft Drinks,Lemon Soda,Yes,15,109,55,5095.75,819,710
+1793,2025-05-18,East,Assam Outlet,Juices,Apple Juice,No,0,111,110,12210.0,670,559
+1794,2025-12-23,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,15,107,170,15461.5,882,775
+1795,2025-07-09,South,Bangalore Hub,Coffee,Instant Coffee,Yes,15,114,250,24225.0,711,597
+1796,2025-01-09,West,Mumbai Center,Tea,Green Tea,No,0,37,180,6660.0,769,732
+1797,2025-07-08,West,Mumbai Center,Soft Drinks,Cola,No,0,30,60,1800.0,463,433
+1798,2025-11-10,East,Kolkata Retail,Tea,Green Tea,Yes,25,194,180,26190.0,792,598
+1799,2025-04-14,East,Assam Outlet,Juices,Mango Juice,No,0,52,130,6760.0,533,481
+1800,2025-08-01,East,Assam Outlet,Energy Drinks,Energy Max,Yes,15,161,170,23264.5,726,565
+1801,2025-07-19,North,Delhi Mart,Energy Drinks,Power Boost,No,0,65,150,9750.0,432,367
+1802,2025-02-16,South,Bangalore Hub,Juices,Orange Juice,Yes,25,156,120,14040.0,792,636
+1803,2025-09-24,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,112,170,19040.0,598,486
+1804,2025-10-02,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,79,55,4345.0,960,881
+1805,2025-11-29,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,66,150,9900.0,950,884
+1806,2025-11-09,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,10,126,60,6804.0,401,275
+1807,2025-10-15,East,Assam Outlet,Tea,Green Tea,No,0,96,180,17280.0,905,809
+1808,2025-04-19,West,Ahmedabad Shop,Tea,Black Tea,Yes,15,184,150,23460.0,594,410
+1809,2025-08-17,South,Chennai Market,Soft Drinks,Lemon Soda,Yes,25,171,55,7053.75,629,458
+1810,2025-03-05,East,Kolkata Retail,Coffee,Cold Coffee,No,0,50,170,8500.0,642,592
+1811,2025-09-17,North,Delhi Mart,Coffee,Cold Coffee,Yes,15,93,170,13438.5,521,428
+1812,2025-08-19,West,Mumbai Center,Energy Drinks,Power Boost,No,0,112,150,16800.0,964,852
+1813,2025-04-03,East,Assam Outlet,Tea,Green Tea,Yes,25,86,180,11610.0,499,413
+1814,2025-07-08,East,Kolkata Retail,Juices,Orange Juice,Yes,20,192,120,18432.0,828,636
+1815,2025-10-10,South,Chennai Market,Energy Drinks,Energy Max,Yes,25,108,170,13770.0,700,592
+1816,2025-01-24,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,48,170,8160.0,903,855
+1817,2025-02-26,South,Chennai Market,Juices,Mango Juice,No,0,119,130,15470.0,843,724
+1818,2025-03-25,North,Delhi Mart,Tea,Green Tea,Yes,10,99,180,16038.0,868,769
+1819,2025-12-26,East,Assam Outlet,Coffee,Instant Coffee,Yes,25,123,250,23062.5,615,492
+1820,2025-06-22,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,10,97,60,5238.0,986,889
+1821,2025-06-22,North,Delhi Mart,Juices,Orange Juice,Yes,25,199,120,17910.0,530,331
+1822,2025-08-22,West,Ahmedabad Shop,Soft Drinks,Cola,No,0,86,60,5160.0,534,448
+1823,2025-03-17,North,Delhi Mart,Tea,Black Tea,No,0,74,150,11100.0,917,843
+1824,2025-05-21,West,Ahmedabad Shop,Tea,Black Tea,No,0,42,150,6300.0,557,515
+1825,2025-01-09,West,Mumbai Center,Juices,Orange Juice,Yes,15,183,120,18666.0,467,284
+1826,2025-06-04,West,Ahmedabad Shop,Juices,Mango Juice,Yes,25,177,130,17257.5,614,437
+1827,2025-11-05,West,Mumbai Center,Coffee,Instant Coffee,No,0,100,250,25000.0,959,859
+1828,2025-04-16,North,Delhi Mart,Soft Drinks,Cola,Yes,15,199,60,10149.0,542,343
+1829,2025-05-12,West,Mumbai Center,Energy Drinks,Energy Max,No,0,88,170,14960.0,400,312
+1830,2025-05-10,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,93,55,5115.0,544,451
+1831,2025-12-11,South,Chennai Market,Soft Drinks,Cola,Yes,15,154,60,7854.0,780,626
+1832,2025-02-15,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,54,55,2970.0,820,766
+1833,2025-11-05,North,Punjab Store,Juices,Mango Juice,Yes,25,122,130,11895.0,544,422
+1834,2025-07-25,South,Bangalore Hub,Juices,Orange Juice,Yes,10,117,120,12636.0,757,640
+1835,2025-02-13,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,25,199,150,22387.5,497,298
+1836,2025-10-02,East,Assam Outlet,Tea,Black Tea,No,0,86,150,12900.0,610,524
+1837,2025-11-26,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,10,182,170,27846.0,768,586
+1838,2025-11-13,North,Punjab Store,Soft Drinks,Cola,Yes,15,194,60,9894.0,826,632
+1839,2025-01-19,West,Ahmedabad Shop,Tea,Green Tea,Yes,10,171,180,27702.0,451,280
+1840,2025-09-24,North,Delhi Mart,Tea,Green Tea,No,0,64,180,11520.0,446,382
+1841,2025-08-31,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,77,55,4235.0,587,510
+1842,2025-01-02,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,60,170,10200.0,989,929
+1843,2025-03-08,West,Ahmedabad Shop,Tea,Green Tea,Yes,25,191,180,25785.0,404,213
+1844,2025-04-07,East,Assam Outlet,Energy Drinks,Power Boost,Yes,20,175,150,21000.0,591,416
+1845,2025-10-13,North,Punjab Store,Tea,Green Tea,Yes,25,91,180,12285.0,944,853
+1846,2025-09-23,West,Ahmedabad Shop,Juices,Mango Juice,No,0,52,130,6760.0,861,809
+1847,2025-03-07,South,Bangalore Hub,Coffee,Instant Coffee,No,0,70,250,17500.0,620,550
+1848,2025-12-25,East,Assam Outlet,Coffee,Cold Coffee,No,0,115,170,19550.0,816,701
+1849,2025-05-30,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,20,91,60,4368.0,746,655
+1850,2025-06-24,East,Assam Outlet,Soft Drinks,Lemon Soda,No,0,98,55,5390.0,597,499
+1851,2025-10-11,West,Mumbai Center,Juices,Mango Juice,Yes,15,111,130,12265.5,532,421
+1852,2025-05-04,North,Punjab Store,Soft Drinks,Cola,No,0,52,60,3120.0,763,711
+1853,2025-03-05,North,Delhi Mart,Tea,Green Tea,No,0,84,180,15120.0,742,658
+1854,2025-12-13,East,Kolkata Retail,Juices,Apple Juice,No,0,53,110,5830.0,551,498
+1855,2025-10-23,East,Assam Outlet,Tea,Black Tea,No,0,100,150,15000.0,858,758
+1856,2025-06-13,South,Chennai Market,Juices,Orange Juice,Yes,20,161,120,15456.0,707,546
+1857,2025-12-20,East,Assam Outlet,Tea,Green Tea,No,0,110,180,19800.0,955,845
+1858,2025-03-06,North,Punjab Store,Energy Drinks,Energy Max,No,0,47,170,7990.0,587,540
+1859,2025-11-20,South,Chennai Market,Soft Drinks,Lemon Soda,No,0,64,55,3520.0,709,645
+1860,2025-07-21,East,Kolkata Retail,Juices,Mango Juice,No,0,102,130,13260.0,728,626
+1861,2025-01-05,North,Delhi Mart,Juices,Mango Juice,No,0,69,130,8970.0,832,763
+1862,2025-05-11,East,Assam Outlet,Tea,Green Tea,No,0,28,180,5040.0,488,460
+1863,2025-03-05,West,Ahmedabad Shop,Tea,Green Tea,No,0,22,180,3960.0,491,469
+1864,2025-01-07,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,15,119,170,17195.5,600,481
+1865,2025-08-12,West,Ahmedabad Shop,Soft Drinks,Lemon Soda,No,0,63,55,3465.0,461,398
+1866,2025-12-21,West,Mumbai Center,Energy Drinks,Energy Max,Yes,10,106,170,16218.0,587,481
+1867,2025-06-09,East,Kolkata Retail,Coffee,Cold Coffee,No,0,95,170,16150.0,410,315
+1868,2025-01-13,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,67,150,10050.0,780,713
+1869,2025-03-09,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,76,150,11400.0,403,327
+1870,2025-06-11,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,10,137,170,20961.0,953,816
+1871,2025-06-16,North,Punjab Store,Juices,Apple Juice,No,0,81,110,8910.0,686,605
+1872,2025-11-06,East,Kolkata Retail,Juices,Orange Juice,Yes,25,104,120,9360.0,476,372
+1873,2025-04-22,South,Chennai Market,Juices,Orange Juice,Yes,10,167,120,18036.0,902,735
+1874,2025-01-10,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,60,55,3300.0,692,632
+1875,2025-07-22,North,Delhi Mart,Juices,Apple Juice,No,0,30,110,3300.0,941,911
+1876,2025-07-25,North,Delhi Mart,Energy Drinks,Power Boost,Yes,15,114,150,14535.0,848,734
+1877,2025-01-13,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,10,122,170,18666.0,632,510
+1878,2025-02-14,East,Assam Outlet,Coffee,Instant Coffee,Yes,25,198,250,37125.0,431,233
+1879,2025-11-15,North,Delhi Mart,Coffee,Cold Coffee,No,0,79,170,13430.0,733,654
+1880,2025-02-27,South,Bangalore Hub,Juices,Apple Juice,No,0,69,110,7590.0,525,456
+1881,2025-04-24,North,Delhi Mart,Juices,Mango Juice,No,0,115,130,14950.0,648,533
+1882,2025-10-30,North,Punjab Store,Juices,Orange Juice,No,0,39,120,4680.0,482,443
+1883,2025-05-16,East,Assam Outlet,Juices,Mango Juice,No,0,65,130,8450.0,583,518
+1884,2025-01-03,North,Delhi Mart,Coffee,Instant Coffee,Yes,15,101,250,21462.5,463,362
+1885,2025-09-19,West,Mumbai Center,Energy Drinks,Power Boost,Yes,20,144,150,17280.0,547,403
+1886,2025-08-29,South,Chennai Market,Coffee,Cold Coffee,Yes,15,180,170,26010.0,440,260
+1887,2025-09-01,West,Ahmedabad Shop,Coffee,Cold Coffee,Yes,10,124,170,18972.0,435,311
+1888,2025-02-14,West,Mumbai Center,Energy Drinks,Power Boost,No,0,42,150,6300.0,824,782
+1889,2025-06-14,South,Bangalore Hub,Soft Drinks,Cola,Yes,25,191,60,8595.0,552,361
+1890,2025-02-11,West,Ahmedabad Shop,Juices,Apple Juice,Yes,20,160,110,14080.0,520,360
+1891,2025-11-11,East,Assam Outlet,Energy Drinks,Power Boost,No,0,24,150,3600.0,517,493
+1892,2025-11-12,East,Assam Outlet,Coffee,Instant Coffee,No,0,60,250,15000.0,884,824
+1893,2025-12-25,South,Chennai Market,Coffee,Cold Coffee,No,0,68,170,11560.0,764,696
+1894,2025-07-24,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,25,83,150,9337.5,870,787
+1895,2025-12-19,South,Chennai Market,Soft Drinks,Cola,No,0,79,60,4740.0,980,901
+1896,2025-03-06,West,Ahmedabad Shop,Energy Drinks,Power Boost,Yes,20,173,150,20760.0,771,598
+1897,2025-04-15,West,Ahmedabad Shop,Juices,Orange Juice,Yes,25,174,120,15660.0,680,506
+1898,2025-02-14,West,Ahmedabad Shop,Energy Drinks,Energy Max,No,0,105,170,17850.0,688,583
+1899,2025-09-13,North,Punjab Store,Juices,Orange Juice,Yes,20,164,120,15744.0,1000,836
+1900,2025-07-17,East,Kolkata Retail,Energy Drinks,Power Boost,Yes,15,116,150,14790.0,442,326
+1901,2025-04-23,East,Assam Outlet,Energy Drinks,Energy Max,Yes,25,180,170,22950.0,661,481
+1902,2025-03-09,South,Bangalore Hub,Tea,Black Tea,No,0,72,150,10800.0,818,746
+1903,2025-03-25,North,Punjab Store,Soft Drinks,Lemon Soda,No,0,52,55,2860.0,898,846
+1904,2025-06-17,South,Chennai Market,Juices,Mango Juice,Yes,10,87,130,10179.0,658,571
+1905,2025-10-05,North,Punjab Store,Soft Drinks,Cola,Yes,10,124,60,6696.0,912,788
+1906,2025-07-12,East,Kolkata Retail,Energy Drinks,Energy Max,Yes,15,187,170,27021.5,486,299
+1907,2025-10-15,North,Delhi Mart,Juices,Apple Juice,Yes,10,200,110,19800.0,705,505
+1908,2025-01-27,South,Bangalore Hub,Soft Drinks,Cola,Yes,10,98,60,5292.0,794,696
+1909,2025-11-04,East,Assam Outlet,Coffee,Instant Coffee,No,0,74,250,18500.0,703,629
+1910,2025-10-13,West,Mumbai Center,Tea,Green Tea,No,0,87,180,15660.0,604,517
+1911,2025-03-24,South,Bangalore Hub,Tea,Green Tea,Yes,20,179,180,25776.0,906,727
+1912,2025-06-18,West,Ahmedabad Shop,Tea,Green Tea,Yes,10,96,180,15552.0,844,748
+1913,2025-08-01,North,Punjab Store,Juices,Orange Juice,Yes,10,134,120,14472.0,875,741
+1914,2025-01-26,East,Assam Outlet,Soft Drinks,Cola,No,0,47,60,2820.0,696,649
+1915,2025-06-18,North,Delhi Mart,Soft Drinks,Cola,Yes,25,84,60,3780.0,401,317
+1916,2025-11-05,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,10,84,150,11340.0,800,716
+1917,2025-03-15,West,Mumbai Center,Soft Drinks,Lemon Soda,Yes,25,137,55,5651.25,519,382
+1918,2025-11-09,North,Delhi Mart,Juices,Mango Juice,No,0,101,130,13130.0,950,849
+1919,2025-09-07,West,Mumbai Center,Coffee,Instant Coffee,Yes,10,85,250,19125.0,434,349
+1920,2025-03-30,East,Kolkata Retail,Tea,Black Tea,Yes,15,133,150,16957.5,840,707
+1921,2025-11-05,North,Punjab Store,Juices,Orange Juice,Yes,10,198,120,21384.0,836,638
+1922,2025-09-13,South,Bangalore Hub,Energy Drinks,Energy Max,Yes,25,184,170,23460.0,830,646
+1923,2025-12-26,West,Mumbai Center,Tea,Black Tea,No,0,110,150,16500.0,504,394
+1924,2025-02-20,West,Ahmedabad Shop,Tea,Black Tea,Yes,15,187,150,23842.5,861,674
+1925,2025-04-04,North,Punjab Store,Soft Drinks,Cola,Yes,15,181,60,9231.0,482,301
+1926,2025-08-21,West,Ahmedabad Shop,Soft Drinks,Cola,Yes,25,141,60,6345.0,409,268
+1927,2025-09-15,North,Punjab Store,Tea,Green Tea,Yes,20,134,180,19296.0,508,374
+1928,2025-10-25,South,Chennai Market,Juices,Mango Juice,No,0,73,130,9490.0,960,887
+1929,2025-01-08,West,Ahmedabad Shop,Tea,Black Tea,Yes,15,171,150,21802.5,874,703
+1930,2025-01-17,East,Assam Outlet,Juices,Apple Juice,Yes,10,125,110,12375.0,892,767
+1931,2025-12-14,West,Mumbai Center,Soft Drinks,Cola,Yes,25,150,60,6750.0,449,299
+1932,2025-03-25,North,Punjab Store,Soft Drinks,Cola,Yes,20,151,60,7248.0,485,334
+1933,2025-09-03,South,Chennai Market,Energy Drinks,Energy Max,No,0,106,170,18020.0,585,479
+1934,2025-07-24,South,Bangalore Hub,Soft Drinks,Cola,No,0,51,60,3060.0,737,686
+1935,2025-12-10,South,Chennai Market,Juices,Orange Juice,No,0,60,120,7200.0,618,558
+1936,2025-04-25,South,Bangalore Hub,Tea,Black Tea,No,0,55,150,8250.0,402,347
+1937,2025-12-29,West,Mumbai Center,Energy Drinks,Energy Max,Yes,25,137,170,17467.5,751,614
+1938,2025-03-15,West,Ahmedabad Shop,Energy Drinks,Power Boost,No,0,117,150,17550.0,567,450
+1939,2025-12-27,South,Chennai Market,Energy Drinks,Power Boost,Yes,25,195,150,21937.5,921,726
+1940,2025-05-18,West,Ahmedabad Shop,Juices,Apple Juice,No,0,26,110,2860.0,659,633
+1941,2025-05-23,West,Ahmedabad Shop,Juices,Mango Juice,Yes,10,106,130,12402.0,640,534
+1942,2025-02-01,North,Punjab Store,Juices,Apple Juice,No,0,50,110,5500.0,414,364
+1943,2025-09-19,South,Bangalore Hub,Energy Drinks,Energy Max,No,0,120,170,20400.0,774,654
+1944,2025-09-03,South,Chennai Market,Energy Drinks,Energy Max,No,0,47,170,7990.0,443,396
+1945,2025-03-10,North,Punjab Store,Soft Drinks,Cola,Yes,15,119,60,6069.0,411,292
+1946,2025-12-25,North,Punjab Store,Coffee,Cold Coffee,Yes,15,189,170,27310.5,937,748
+1947,2025-10-18,North,Punjab Store,Coffee,Instant Coffee,No,0,112,250,28000.0,826,714
+1948,2025-08-10,East,Assam Outlet,Juices,Orange Juice,Yes,20,168,120,16128.0,689,521
+1949,2025-06-27,South,Bangalore Hub,Tea,Green Tea,No,0,30,180,5400.0,771,741
+1950,2025-06-20,North,Punjab Store,Juices,Mango Juice,Yes,25,134,130,13065.0,432,298
+1951,2025-02-18,North,Delhi Mart,Tea,Black Tea,No,0,55,150,8250.0,429,374
+1952,2025-04-27,North,Delhi Mart,Juices,Orange Juice,Yes,15,147,120,14994.0,641,494
+1953,2025-12-17,South,Bangalore Hub,Energy Drinks,Power Boost,No,0,63,150,9450.0,761,698
+1954,2025-03-16,East,Kolkata Retail,Soft Drinks,Lemon Soda,No,0,101,55,5555.0,598,497
+1955,2025-05-25,West,Mumbai Center,Tea,Green Tea,No,0,80,180,14400.0,517,437
+1956,2025-03-23,West,Ahmedabad Shop,Juices,Orange Juice,No,0,104,120,12480.0,840,736
+1957,2025-01-15,North,Punjab Store,Energy Drinks,Power Boost,Yes,10,122,150,16470.0,474,352
+1958,2025-04-14,North,Punjab Store,Juices,Mango Juice,No,0,41,130,5330.0,738,697
+1959,2025-12-31,West,Mumbai Center,Juices,Apple Juice,No,0,27,110,2970.0,539,512
+1960,2025-06-28,North,Punjab Store,Soft Drinks,Cola,No,0,28,60,1680.0,874,846
+1961,2025-09-09,East,Kolkata Retail,Coffee,Cold Coffee,Yes,10,83,170,12699.0,994,911
+1962,2025-08-18,South,Bangalore Hub,Juices,Mango Juice,Yes,25,193,130,18817.5,706,513
+1963,2025-02-17,West,Ahmedabad Shop,Juices,Apple Juice,No,0,119,110,13090.0,927,808
+1964,2025-03-25,East,Assam Outlet,Juices,Apple Juice,No,0,74,110,8140.0,790,716
+1965,2025-10-09,North,Delhi Mart,Soft Drinks,Lemon Soda,No,0,52,55,2860.0,496,444
+1966,2025-10-23,North,Delhi Mart,Juices,Mango Juice,Yes,10,185,130,21645.0,510,325
+1967,2025-07-16,North,Punjab Store,Coffee,Instant Coffee,No,0,68,250,17000.0,545,477
+1968,2025-03-07,South,Bangalore Hub,Coffee,Cold Coffee,No,0,56,170,9520.0,556,500
+1969,2025-12-08,West,Ahmedabad Shop,Coffee,Cold Coffee,No,0,32,170,5440.0,999,967
+1970,2025-09-19,South,Chennai Market,Coffee,Instant Coffee,Yes,10,171,250,38475.0,534,363
+1971,2025-04-16,West,Mumbai Center,Juices,Mango Juice,No,0,92,130,11960.0,596,504
+1972,2025-04-17,East,Kolkata Retail,Juices,Orange Juice,Yes,10,193,120,20844.0,712,519
+1973,2025-09-25,North,Delhi Mart,Soft Drinks,Cola,No,0,97,60,5820.0,852,755
+1974,2025-01-07,North,Delhi Mart,Tea,Green Tea,Yes,20,190,180,27360.0,670,480
+1975,2025-10-03,North,Punjab Store,Coffee,Cold Coffee,Yes,25,159,170,20272.5,742,583
+1976,2025-10-24,West,Ahmedabad Shop,Juices,Mango Juice,Yes,15,104,130,11492.0,504,400
+1977,2025-07-10,South,Bangalore Hub,Soft Drinks,Cola,No,0,65,60,3900.0,808,743
+1978,2025-10-10,West,Mumbai Center,Soft Drinks,Lemon Soda,No,0,86,55,4730.0,950,864
+1979,2025-02-21,East,Kolkata Retail,Soft Drinks,Cola,Yes,25,141,60,6345.0,889,748
+1980,2025-08-13,North,Delhi Mart,Energy Drinks,Energy Max,Yes,15,192,170,27744.0,962,770
+1981,2025-05-24,South,Chennai Market,Juices,Apple Juice,No,0,109,110,11990.0,969,860
+1982,2025-11-11,West,Mumbai Center,Tea,Green Tea,Yes,25,167,180,22545.0,756,589
+1983,2025-01-06,South,Chennai Market,Energy Drinks,Energy Max,Yes,20,83,170,11288.0,747,664
+1984,2025-08-27,West,Ahmedabad Shop,Juices,Orange Juice,No,0,50,120,6000.0,485,435
+1985,2025-06-01,North,Punjab Store,Coffee,Cold Coffee,No,0,45,170,7650.0,559,514
+1986,2025-02-10,South,Bangalore Hub,Energy Drinks,Power Boost,Yes,10,109,150,14715.0,719,610
+1987,2025-08-07,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,15,108,250,22950.0,612,504
+1988,2025-11-10,West,Ahmedabad Shop,Coffee,Instant Coffee,Yes,10,102,250,22950.0,758,656
+1989,2025-02-03,North,Delhi Mart,Juices,Orange Juice,No,0,57,120,6840.0,408,351
+1990,2025-01-23,North,Punjab Store,Coffee,Cold Coffee,No,0,50,170,8500.0,855,805
+1991,2025-03-28,East,Kolkata Retail,Energy Drinks,Energy Max,No,0,51,170,8670.0,529,478
+1992,2025-11-24,North,Punjab Store,Coffee,Cold Coffee,No,0,66,170,11220.0,881,815
+1993,2025-07-27,South,Bangalore Hub,Tea,Green Tea,Yes,20,178,180,25632.0,500,322
+1994,2025-03-01,South,Bangalore Hub,Coffee,Cold Coffee,No,0,30,170,5100.0,557,527
+1995,2025-07-15,North,Delhi Mart,Coffee,Cold Coffee,Yes,20,174,170,23664.0,916,742
+1996,2025-03-18,East,Assam Outlet,Tea,Black Tea,Yes,25,162,150,18225.0,749,587
+1997,2025-01-01,South,Chennai Market,Juices,Mango Juice,Yes,25,186,130,18135.0,639,453
+1998,2025-09-20,North,Punjab Store,Energy Drinks,Power Boost,Yes,25,93,150,10462.5,472,379
+1999,2025-01-10,West,Mumbai Center,Juices,Orange Juice,No,0,86,120,10320.0,831,745
+2000,2025-06-30,East,Kolkata Retail,Tea,Green Tea,Yes,20,188,180,27072.0,958,770
